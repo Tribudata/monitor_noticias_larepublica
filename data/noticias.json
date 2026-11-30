@@ -1,9 +1,16 @@
 {
   "fuente": "https://www.larepublica.co/",
-  "actualizado": "2026-11-29T15:43:52-05:00",
-  "nuevos_en_esta_corrida": 0,
+  "actualizado": "2026-11-29T21:16:25-05:00",
+  "nuevos_en_esta_corrida": 2,
   "etiquetas": {
     "Hacienda": [
+      {
+        "titulo": "Más de US$100 millones destinará el fondo público de Noruega a Colombia",
+        "url": "https://www.larepublica.co/economia/fondo-publico-de-noruega-invertira-mas-de-us-100-millones-en-colombia-4536335",
+        "fecha_portada": "29/11/2026",
+        "titulo_fuente": "Fondo público de Noruega invertirá más de US$100 millones en Colombia",
+        "capturado": "2026-11-29T21:16:25-05:00"
+      },
       {
         "titulo": "De La Espriella expresó respaldo a Abascal rumbo a las presidenciales en España",
         "url": "https://www.larepublica.co/economia/de-la-espriella-manifesto-apoyo-a-abascal-para-las-presidenciales-en-espana-4536095",
@@ -416,16 +423,16 @@
         "fecha_portada": "",
         "titulo_fuente": "Líderes del Valle se reunieron en nueva edición de Encontrémonos en las Regiones",
         "capturado": "2026-11-23T10:01:23-05:00"
-      },
-      {
-        "titulo": "Ocde propone elevar la edad de jubilación, extender el IVA y quitar subsidios por estratos",
-        "url": "https://www.larepublica.co/economia/ocde-plantea-subir-la-edad-de-pension-ampliar-el-iva-y-eliminar-subsidios-por-estratos-4530260",
-        "fecha_portada": "",
-        "titulo_fuente": "Ocde plantea subir la edad de pensión, ampliar el IVA y eliminar subsidios por estratos",
-        "capturado": "2026-11-22T13:43:16-05:00"
       }
     ],
     "Bolsas": [
+      {
+        "titulo": "El Ejecutivo informó la emisión de Ecopetrol por US$2.000 millones, con demanda récord",
+        "url": "https://www.larepublica.co/economia/el-gobierno-anuncio-emision-de-us-2-000-millones-de-ecopetrol-con-demanda-record-4536347",
+        "fecha_portada": "",
+        "titulo_fuente": "El Gobierno anunció emisión de US$2.000 millones de Ecopetrol, con demanda récord",
+        "capturado": "2026-11-29T21:16:25-05:00"
+      },
       {
         "titulo": "Cotización del dólar en $3.498,46 para el Black Weekend; incrementó $36 en la semana",
         "url": "https://www.larepublica.co/finanzas/el-precio-del-dolar-esta-en-3-498-46-para-el-black-weekend-subio-36-en-la-semana-4535741",
@@ -837,13 +844,6 @@
         "url": "https://www.larepublica.co/globoeconomia/acciones-caen-mientras-nvidia-se-hunde-6-8-ante-la-crisis-con-su-ceo-4523162",
         "fecha_portada": "12/11/2026",
         "titulo_fuente": "S&P 500 y Nasdaq retroceden tras salida del CEO de Nvidia y sacudida al sector IA",
-        "capturado": "2026-11-12T11:56:27-05:00"
-      },
-      {
-        "titulo": "Bitcoin baja de US$73.000 debido a la crisis de Nvidia que golpea el apetito al riesgo",
-        "url": "https://www.larepublica.co/globoeconomia/bitcoin-cae-abajo-de-us-73-000-por-crisis-de-nvidia-que-afecta-apetito-al-riesgo-4523196",
-        "fecha_portada": "",
-        "titulo_fuente": "Bitcoin cae por debajo de US$73.000 por crisis de Nvidia que afecta apetito al riesgo",
         "capturado": "2026-11-12T11:56:27-05:00"
       }
     ]
