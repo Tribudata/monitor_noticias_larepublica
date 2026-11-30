@@ -1,9 +1,30 @@
 {
   "fuente": "https://www.larepublica.co/",
-  "actualizado": "2026-11-29T21:16:25-05:00",
-  "nuevos_en_esta_corrida": 2,
+  "actualizado": "2026-11-30T06:55:58-05:00",
+  "nuevos_en_esta_corrida": 4,
   "etiquetas": {
     "Hacienda": [
+      {
+        "titulo": "El costo de vida, la divisa y los elevados intereses tensionan la economía al terminar el año",
+        "url": "https://www.larepublica.co/economia/inflacion-dolar-y-altas-tasas-de-interes-presionan-la-economia-al-cierre-de-ano-4535830",
+        "fecha_portada": "",
+        "titulo_fuente": "La inflación, el dólar y las altas tasas de interés presionan la economía al cierre de año",
+        "capturado": "2026-11-30T06:55:58-05:00"
+      },
+      {
+        "titulo": "A menos de tres semanas de debate, todavía no hay consensos claros en lo tributario",
+        "url": "https://www.larepublica.co/economia/con-menos-de-tres-semanas-para-discutir-aun-no-hay-acuerdos-claros-en-tributaria-4535895",
+        "fecha_portada": "",
+        "titulo_fuente": "Con menos de tres semanas para discutir, aún no hay acuerdos claros en tributaria",
+        "capturado": "2026-11-30T06:55:58-05:00"
+      },
+      {
+        "titulo": "Las bases macroeconómicas que ha recibido el nuevo gobierno de España",
+        "url": "https://www.larepublica.co/globoeconomia/los-fundamentales-macroeconomicos-que-hereda-el-nuevo-gobierno-espanol-4536318",
+        "fecha_portada": "",
+        "titulo_fuente": "Los fundamentales macroeconómicos que ha heredado el nuevo gobierno español",
+        "capturado": "2026-11-30T06:55:58-05:00"
+      },
       {
         "titulo": "Más de US$100 millones destinará el fondo público de Noruega a Colombia",
         "url": "https://www.larepublica.co/economia/fondo-publico-de-noruega-invertira-mas-de-us-100-millones-en-colombia-4536335",
@@ -402,30 +423,16 @@
         "fecha_portada": "",
         "titulo_fuente": "Ciudades capitales destinaron $46,7 billones a inversión en el primer semestre",
         "capturado": "2026-11-23T10:01:23-05:00"
-      },
-      {
-        "titulo": "Escasez de lluvias en Cundinamarca sobrepasa registros de El Niño de 1997",
-        "url": "https://www.larepublica.co/economia/deficit-de-lluvias-en-cundinamarca-supera-los-niveles-registrados-durante-el-nino-de-1997-4530753",
-        "fecha_portada": "23/11/2026",
-        "titulo_fuente": "Déficit de lluvias en Cundinamarca supera niveles registrados de El Niño de 1997",
-        "capturado": "2026-11-23T10:01:23-05:00"
-      },
-      {
-        "titulo": "Gobierno dará auxilios de arrendamiento y vivienda a perjudicados por el terremoto",
-        "url": "https://www.larepublica.co/economia/gobierno-entregara-subsidios-de-arriendo-y-vivienda-a-familias-afectadas-por-el-terremoto-4529787",
-        "fecha_portada": "",
-        "titulo_fuente": "Gobierno entregará subsidios de arriendo y vivienda a afectados por el terremoto",
-        "capturado": "2026-11-23T10:01:23-05:00"
-      },
-      {
-        "titulo": "Dirigentes del Valle se congregaron en otra edición de Encontrémonos en las Regiones",
-        "url": "https://www.larepublica.co/ocio/lideres-del-valle-se-reunieron-en-nueva-edicion-de-encontremonos-en-las-regiones-4530435",
-        "fecha_portada": "",
-        "titulo_fuente": "Líderes del Valle se reunieron en nueva edición de Encontrémonos en las Regiones",
-        "capturado": "2026-11-23T10:01:23-05:00"
       }
     ],
     "Bolsas": [
+      {
+        "titulo": "Preferenciales de Sura y Argos están entre las más atractivas para invertir la prima de Navidad",
+        "url": "https://www.larepublica.co/finanzas/preferencial-de-sura-y-de-argos-entre-las-mas-llamativas-para-invertir-la-prima-de-navidad-4535944",
+        "fecha_portada": "",
+        "titulo_fuente": "Preferencial de Sura y de Argos, entre las más llamativas para invertir la prima de Navidad",
+        "capturado": "2026-11-30T06:55:58-05:00"
+      },
       {
         "titulo": "El Ejecutivo informó la emisión de Ecopetrol por US$2.000 millones, con demanda récord",
         "url": "https://www.larepublica.co/economia/el-gobierno-anuncio-emision-de-us-2-000-millones-de-ecopetrol-con-demanda-record-4536347",
@@ -837,13 +844,6 @@
         "url": "https://www.larepublica.co/finanzas/precio-del-dolar-y-del-petroleo-hoy-12-de-noviembre-4523172",
         "fecha_portada": "",
         "titulo_fuente": "El dólar se cotiza en $3.290,41, $6,66 por debajo de la TRM del día, que se ubicó en $3.297,07",
-        "capturado": "2026-11-12T11:56:27-05:00"
-      },
-      {
-        "titulo": "S&P 500 y Nasdaq caen tras la renuncia del CEO de Nvidia y el remezón en el sector IA",
-        "url": "https://www.larepublica.co/globoeconomia/acciones-caen-mientras-nvidia-se-hunde-6-8-ante-la-crisis-con-su-ceo-4523162",
-        "fecha_portada": "12/11/2026",
-        "titulo_fuente": "S&P 500 y Nasdaq retroceden tras salida del CEO de Nvidia y sacudida al sector IA",
         "capturado": "2026-11-12T11:56:27-05:00"
       }
     ]
