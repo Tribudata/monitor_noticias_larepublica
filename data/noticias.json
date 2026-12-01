@@ -1,9 +1,44 @@
 {
   "fuente": "https://www.larepublica.co/",
-  "actualizado": "2026-11-30T06:55:58-05:00",
-  "nuevos_en_esta_corrida": 4,
+  "actualizado": "2026-11-30T19:34:12-05:00",
+  "nuevos_en_esta_corrida": 9,
   "etiquetas": {
     "Hacienda": [
+      {
+        "titulo": "Quienes devenguen $3,5 millones al mes no pagarán impuesto de renta",
+        "url": "https://www.larepublica.co/economia/no-habra-impuesto-de-renta-para-personas-que-ganen-3-5-millones-mensuales-4537095",
+        "fecha_portada": "",
+        "titulo_fuente": "\"No habrá impuesto de renta para personas que ganen $3,5 millones mensuales\"",
+        "capturado": "2026-11-30T19:34:12-05:00"
+      },
+      {
+        "titulo": "Empleados de Ecopetrol no estarían obligados al retiro forzoso a los 70 años",
+        "url": "https://www.larepublica.co/economia/los-trabajadores-de-ecopetrol-no-estarian-sujetos-a-la-edad-de-retiro-forzoso-de-70-anos-4536888",
+        "fecha_portada": "",
+        "titulo_fuente": "Los trabajadores de Ecopetrol no estarían sujetos a la edad de retiro forzoso de 70 años",
+        "capturado": "2026-11-30T19:34:12-05:00"
+      },
+      {
+        "titulo": "Cerca de siete de cada 10 ahorradores cuentan con un millón de pesos o menos",
+        "url": "https://www.larepublica.co/finanzas/casi-siete-de-cada-10-depositantes-tienen-ahorros-de-un-millon-de-pesos-o-menos-4536677",
+        "fecha_portada": "",
+        "titulo_fuente": "Casi siete de cada 10 depositantes tienen ahorros de un millón de pesos o menos",
+        "capturado": "2026-11-30T19:34:12-05:00"
+      },
+      {
+        "titulo": "La reforma tributaria pasaría a las plenarias de Senado y Cámara en sesiones extras",
+        "url": "https://www.larepublica.co/economia/reforma-tributaria-llegaria-a-las-plenarias-de-senado-y-camara-durante-sesiones-extras-4537184",
+        "fecha_portada": "",
+        "titulo_fuente": "Reforma tributaria llegaría a las plenarias de Senado y Cámara durante sesiones extras",
+        "capturado": "2026-11-30T19:34:12-05:00"
+      },
+      {
+        "titulo": "Compras de gas en el exterior fijaron un récord con el 43,4% del suministro nacional",
+        "url": "https://www.larepublica.co/economia/importaciones-de-gas-marcaron-record-representando-el-43-4-de-la-oferta-nacional-4537104",
+        "fecha_portada": "",
+        "titulo_fuente": "Importaciones de gas marcaron récord representando el 43,4% de la oferta nacional",
+        "capturado": "2026-11-30T19:34:12-05:00"
+      },
       {
         "titulo": "El costo de vida, la divisa y los elevados intereses tensionan la economía al terminar el año",
         "url": "https://www.larepublica.co/economia/inflacion-dolar-y-altas-tasas-de-interes-presionan-la-economia-al-cierre-de-ano-4535830",
@@ -388,44 +423,37 @@
         "fecha_portada": "",
         "titulo_fuente": "Índice de Precios de Propiedad Residencial tuvo un alza de 9,23% en el tercer trimestre",
         "capturado": "2026-11-23T21:24:20-05:00"
-      },
-      {
-        "titulo": "Fondo Milagro reporta la canalización de recursos mediante Fedecafeteros",
-        "url": "https://www.larepublica.co/economia/el-fondo-milagro-anuncia-canalizacion-de-fondos-por-medio-de-fedecafeteros-4531223",
-        "fecha_portada": "",
-        "titulo_fuente": "Fondo Milagro anuncia canalización de fondos por medio de Fedecafeteros",
-        "capturado": "2026-11-23T21:24:20-05:00"
-      },
-      {
-        "titulo": "En 2027 Colombia registrará un día festivo cada 19 días considerando que suma 365 días",
-        "url": "https://www.larepublica.co/globoeconomia/colombia-va-a-tener-un-festivo-cada-19-dias-durante-el-proximo-curso-4530334",
-        "fecha_portada": "",
-        "titulo_fuente": "Colombia tendrá un festivo cada 19 días en 2027 teniendo en cuenta que tendrá 365 días",
-        "capturado": "2026-11-23T10:01:23-05:00"
-      },
-      {
-        "titulo": "A octubre la IED sumó 18 meses seguidos sin llegar a US$1.000 millones mensuales",
-        "url": "https://www.larepublica.co/economia/en-octubre-la-ied-completo-18-meses-consecutivos-sin-alcanzar-us-1-000-millones-mensuales-4530674",
-        "fecha_portada": "23/11/2026",
-        "titulo_fuente": "En octubre la IED completó 18 meses consecutivos sin alcanzar US$1.000 millones mensuales",
-        "capturado": "2026-11-23T10:01:23-05:00"
-      },
-      {
-        "titulo": "IVA a apuestas la disyuntiva está entre obtener recaudo o sostener el negocio",
-        "url": "https://www.larepublica.co/economia/iva-para-apuestas-el-dilema-entre-recaudo-o-mantener-el-negocio-4530411",
-        "fecha_portada": "23/11/2026",
-        "titulo_fuente": "IVA para apuestas, el dilema radica entre recaudar o mantener el negocio",
-        "capturado": "2026-11-23T10:01:23-05:00"
-      },
-      {
-        "titulo": "Ciudades capitales invirtieron $46,7 billones durante el primer semestre",
-        "url": "https://www.larepublica.co/economia/ciudades-capitales-destinaron-46-7-billones-a-inversion-durante-el-primer-semestre-de-2026-4529707",
-        "fecha_portada": "",
-        "titulo_fuente": "Ciudades capitales destinaron $46,7 billones a inversión en el primer semestre",
-        "capturado": "2026-11-23T10:01:23-05:00"
       }
     ],
     "Bolsas": [
+      {
+        "titulo": "El dólar finalizó con ligera caída mientras el mercado anticipa alza de tasas de la FED",
+        "url": "https://www.larepublica.co/finanzas/precio-del-dolar-y-petroleo-hoy-30-de-noviembre-4536688",
+        "fecha_portada": "30/11/2026",
+        "titulo_fuente": "Dólar cerró levemente a la baja, mientras el mercado prevé aumento de tasas de la FED",
+        "capturado": "2026-11-30T19:34:12-05:00"
+      },
+      {
+        "titulo": "El Ibex 35 sube por la expectativa tras el triunfo del PP y el repunte de la IA",
+        "url": "https://www.larepublica.co/globoeconomia/el-ibex-35-avanza-ante-la-expectativa-tras-la-victoria-del-pp-y-el-rebote-en-la-ia-4536680",
+        "fecha_portada": "30/11/2026",
+        "titulo_fuente": "El Ibex 35 avanza ante la expectativa tras la victoria del PP y el rebote en la IA",
+        "capturado": "2026-11-30T19:34:12-05:00"
+      },
+      {
+        "titulo": "ISA encabezó las subidas en la Bolsa de Colombia, mientras Wall Street finalizó al alza",
+        "url": "https://www.larepublica.co/finanzas/desempeno-de-las-bolsas-30-de-noviembre-de-2026-4536958",
+        "fecha_portada": "",
+        "titulo_fuente": "ISA lideró las ganancias de la Bolsa de Colombia, mientras Wall Street cerró al alza",
+        "capturado": "2026-11-30T19:34:12-05:00"
+      },
+      {
+        "titulo": "El oro cede terreno en los mercados, pero las previsiones al alza se conservan intactas",
+        "url": "https://www.larepublica.co/finanzas/el-oro-pierde-brillo-en-los-mercados-pero-las-perspectivas-alcistas-se-mantienen-intactas-4536615",
+        "fecha_portada": "",
+        "titulo_fuente": "El oro pierde brillo en los mercados, pero las perspectivas alcistas se mantienen intactas",
+        "capturado": "2026-11-30T19:34:12-05:00"
+      },
       {
         "titulo": "Preferenciales de Sura y Argos están entre las más atractivas para invertir la prima de Navidad",
         "url": "https://www.larepublica.co/finanzas/preferencial-de-sura-y-de-argos-entre-las-mas-llamativas-para-invertir-la-prima-de-navidad-4535944",
@@ -817,34 +845,6 @@
         "fecha_portada": "13/11/2026",
         "titulo_fuente": "Wall Street cae ante oleada de ventas en tecnológicas y fabricantes de chips",
         "capturado": "2026-11-13T12:54:29-05:00"
-      },
-      {
-        "titulo": "El oro subió 0,7%, a US$3.903,19 por onza, luego de pérdidas del 4% en la semana",
-        "url": "https://www.larepublica.co/finanzas/precio-del-oro-13-de-noviembre-4524049",
-        "fecha_portada": "13/11/2026",
-        "titulo_fuente": "El oro repuntó 0,7%, hasta US$3.903,19 por onza, tras pérdidas semanales de 4%",
-        "capturado": "2026-11-13T12:54:29-05:00"
-      },
-      {
-        "titulo": "Contamos con US$1 billón en capitalización bursátil de emisores latinoamericanos",
-        "url": "https://www.larepublica.co/finanzas/michael-harris-vice-chairman-and-global-head-of-capital-markets-at-the-new-york-stock-exchange-4523335",
-        "fecha_portada": "13/11/2026",
-        "titulo_fuente": "“Tenemos US$1 billón en capitalización bursátil de emisores de Latinoamérica”",
-        "capturado": "2026-11-13T05:08:45-05:00"
-      },
-      {
-        "titulo": "J.P. Morgan Asset Management introdujo 15 ETF activos en el Mercado Global Colombiano",
-        "url": "https://www.larepublica.co/finanzas/j-p-morgan-asset-management-lanzo-15-etf-activos-en-el-mercado-global-colombiano-4523466",
-        "fecha_portada": "",
-        "titulo_fuente": "J.P. Morgan Asset Management lanzó 15 ETF activos en el Mercado Global Colombiano",
-        "capturado": "2026-11-12T21:46:42-05:00"
-      },
-      {
-        "titulo": "El dólar se negocia en $3.290,41, $6,66 menos que la TRM del día, fijada en $3.297,07",
-        "url": "https://www.larepublica.co/finanzas/precio-del-dolar-y-del-petroleo-hoy-12-de-noviembre-4523172",
-        "fecha_portada": "",
-        "titulo_fuente": "El dólar se cotiza en $3.290,41, $6,66 por debajo de la TRM del día, que se ubicó en $3.297,07",
-        "capturado": "2026-11-12T11:56:27-05:00"
       }
     ]
   }
