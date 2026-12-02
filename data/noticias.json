@@ -1,9 +1,79 @@
 {
   "fuente": "https://www.larepublica.co/",
-  "actualizado": "2026-12-01T11:44:37-05:00",
-  "nuevos_en_esta_corrida": 0,
+  "actualizado": "2026-12-02T09:12:09-05:00",
+  "nuevos_en_esta_corrida": 10,
   "etiquetas": {
     "Hacienda": [
+      {
+        "titulo": "Con un alza al 40%, Colombia tendría la segunda tarifa de renta empresarial más alta",
+        "url": "https://www.larepublica.co/economia/con-alza-a-40-colombia-tendria-la-segunda-tarifa-de-renta-corporativa-mas-alta-de-mundo-4538821",
+        "fecha_portada": "",
+        "titulo_fuente": "Con alza a 40%, Colombia tendría la segunda tarifa de renta corporativa más alta",
+        "capturado": "2026-12-02T09:12:09-05:00"
+      },
+      {
+        "titulo": "Impuestos que sufrirán cambios tras la ponencia de la Ley de Rescate Fiscal",
+        "url": "https://www.larepublica.co/economia/los-impuestos-que-cambiaran-con-la-ponencia-de-la-ley-de-rescate-fiscal-4537805",
+        "fecha_portada": "",
+        "titulo_fuente": "Los impuestos que tendrán cambios con la ponencia de la Ley de Rescate Fiscal",
+        "capturado": "2026-12-02T09:12:09-05:00"
+      },
+      {
+        "titulo": "Sin ajuste fiscal, el déficit del PIB en Colombia llegaría al 9,4% en 2027",
+        "url": "https://www.larepublica.co/economia/sin-ajuste-fiscal-colombia-llegaria-a-un-deficit-del-pib-de-9-4-para-2027-4538415",
+        "fecha_portada": "",
+        "titulo_fuente": "Colombia llegaría a un déficit del PIB de hasta 9,4% para 2027 si no se logra ajuste fiscal",
+        "capturado": "2026-12-02T09:12:09-05:00"
+      },
+      {
+        "titulo": "Los ocho cisnes negros de Saxo Bank con impacto en la economía el próximo año",
+        "url": "https://www.larepublica.co/globoeconomia/los-ocho-cisnes-negros-de-saxo-bank-sobre-la-economia-para-el-proximo-ano-4538509",
+        "fecha_portada": "02/12/2026",
+        "titulo_fuente": "Los ocho cisnes negros de Saxo Bank que tendrían efectos sobre la economía para el próximo año",
+        "capturado": "2026-12-02T09:12:09-05:00"
+      },
+      {
+        "titulo": "Subida del salario mínimo implicó para el Estado un gasto mayor cercano a $7,5 billones",
+        "url": "https://www.larepublica.co/economia/alza-del-salario-minimo-represento-al-estado-un-costo-cercano-a-7-5-billones-en-mayores-gastos-4538435",
+        "fecha_portada": "02/12/2026",
+        "titulo_fuente": "Alza del salario mínimo representó al Estado un gasto mayor cercano a $7,5 billones",
+        "capturado": "2026-12-02T09:12:09-05:00"
+      },
+      {
+        "titulo": "Según la Andi, subir la renta empresarial al 40% restaría competitividad",
+        "url": "https://www.larepublica.co/economia/andi-advierte-que-subir-renta-empresarial-a-40-restaria-competitividad-4538450",
+        "fecha_portada": "",
+        "titulo_fuente": "Andi dice que subir renta empresarial a 40% restaría competitividad",
+        "capturado": "2026-12-02T09:12:09-05:00"
+      },
+      {
+        "titulo": "Siete de cada 10 compañías respaldan el programa del Gobierno de Obras por Impuestos",
+        "url": "https://www.larepublica.co/economia/el-70-de-las-empresas-afirma-que-obras-por-impuestos-permite-ejecutar-mejores-proyectos-4538439",
+        "fecha_portada": "",
+        "titulo_fuente": "Siete de cada 10 empresas apoya el programa del Gobierno de Obras por Impuestos",
+        "capturado": "2026-12-02T09:12:09-05:00"
+      },
+      {
+        "titulo": "Gobierno y ponentes suspenden reunión y no se radicará ponencia de Ley de Rescate Económico",
+        "url": "https://www.larepublica.co/economia/gobierno-y-ponentes-levantan-reunion-y-no-habra-ponencia-de-ley-de-rescate-4538364",
+        "fecha_portada": "01/12/2026",
+        "titulo_fuente": "Gobierno y ponentes levantan reunión y no habrá ponencia de Ley de Rescate Económico",
+        "capturado": "2026-12-02T09:12:09-05:00"
+      },
+      {
+        "titulo": "El Gobierno dialogó con el Congreso para lograr acuerdos sobre la Ley de Rescate Económico",
+        "url": "https://www.larepublica.co/economia/gobierno-converso-con-el-congreso-para-lograr-acuerdos-sobre-la-ley-de-rescate-economico-4538394",
+        "fecha_portada": "",
+        "titulo_fuente": "Gobierno conversó con el Congreso para acuerdos sobre la Ley de Rescate Económico",
+        "capturado": "2026-12-02T09:12:09-05:00"
+      },
+      {
+        "titulo": "Ponentes de la ley de rescate negocian acuerdos para definir un texto común",
+        "url": "https://www.larepublica.co/economia/ponentes-de-la-ley-de-rescate-economico-trabajan-en-acuerdos-para-consolidar-un-texto-comun-4538254",
+        "fecha_portada": "",
+        "titulo_fuente": "Ponentes de la ley de rescate trabajan en acuerdos para consolidar un texto común",
+        "capturado": "2026-12-02T09:12:09-05:00"
+      },
       {
         "titulo": "Quienes devenguen $3,5 millones al mes no pagarán impuesto de renta",
         "url": "https://www.larepublica.co/economia/no-habra-impuesto-de-renta-para-personas-que-ganen-3-5-millones-mensuales-4537095",
@@ -353,76 +423,6 @@
         "fecha_portada": "24/11/2026",
         "titulo_fuente": "Ley de Rescate será determinante para mover las expectativas de inversión",
         "capturado": "2026-11-24T17:48:25-05:00"
-      },
-      {
-        "titulo": "Ponencia de la Ley de Rescate se presentará el lunes y la discusión comenzará el 1 de diciembre",
-        "url": "https://www.larepublica.co/economia/ponencia-de-la-ley-de-rescate-se-radicara-el-lunes-y-el-debate-iniciara-el-1-de-diciembre-4532208",
-        "fecha_portada": "",
-        "titulo_fuente": "Ponencia de la Ley de Rescate se radicará el lunes y el debate iniciará el 1 de diciembre",
-        "capturado": "2026-11-24T17:48:25-05:00"
-      },
-      {
-        "titulo": "De este modo se costeará el Plan Nacional de Desarrollo de $2.839 billones de 2027 a 2030",
-        "url": "https://www.larepublica.co/economia/asi-se-financiara-el-plan-nacional-de-desarrollo-de-2-839-billones-4531387",
-        "fecha_portada": "",
-        "titulo_fuente": "Así se financiará Plan Nacional de Desarrollo por $2.839 billones entre 2027 y 2030",
-        "capturado": "2026-11-24T07:41:34-05:00"
-      },
-      {
-        "titulo": "Colombia ha avalado 21 reformas tributarias de 1990 a 2022, una cada 18 meses",
-        "url": "https://www.larepublica.co/economia/colombia-ha-aprobado-21-reformas-tributarias-desde-1990-hasta-2022-una-cada-18-meses-4531428",
-        "fecha_portada": "24/11/2026",
-        "titulo_fuente": "Colombia ha aprobado 21 reformas tributarias desde 1990 hasta 2022, una cada 18 meses",
-        "capturado": "2026-11-24T07:41:34-05:00"
-      },
-      {
-        "titulo": "Andi planteó una contribución de las empresas por $48,8 billones para respaldar el ajuste fiscal",
-        "url": "https://www.larepublica.co/economia/andi-propuso-un-aporte-empresarial-de-48-8-billones-para-apoyar-el-ajuste-fiscal-4531587",
-        "fecha_portada": "",
-        "titulo_fuente": "Andi propuso un aporte empresarial de $48,8 billones para apoyar el ajuste fiscal",
-        "capturado": "2026-11-24T07:41:34-05:00"
-      },
-      {
-        "titulo": "Carf alerta que Ley de Rescate no alcanzaría y dejaría un faltante de $9,6 billones",
-        "url": "https://www.larepublica.co/economia/carf-advierte-que-ley-de-rescate-no-seria-suficiente-dejaria-un-faltante-de-9-6-billones-4531489",
-        "fecha_portada": "23/11/2026",
-        "titulo_fuente": "Carf advierte que Ley de Rescate no sería suficiente y dejaría un faltante de $9,6 billones",
-        "capturado": "2026-11-23T21:24:20-05:00"
-      },
-      {
-        "titulo": "Sondeo del Emisor prevé que tasas seguirán inalteradas, cerrando el año en 12,25%",
-        "url": "https://www.larepublica.co/economia/encuesta-del-emisor-anticipa-que-tasa-se-mantendra-quieta-y-cerrara-el-ano-en-12-25-4530829",
-        "fecha_portada": "",
-        "titulo_fuente": "Encuesta del Emisor anticipa que tasas seguirán quietas, cerrando el año en 12,25%",
-        "capturado": "2026-11-23T21:24:20-05:00"
-      },
-      {
-        "titulo": "Congreso iniciará audiencias en Bogotá, Cali y Barranquilla para acordar la tributaria",
-        "url": "https://www.larepublica.co/economia/congreso-abrira-audiencias-en-bogota-cali-y-barranquilla-para-concertar-la-tributaria-4531030",
-        "fecha_portada": "23/11/2026",
-        "titulo_fuente": "Congreso abrirá audiencias en Bogotá, Cali y Barranquilla para concertar la tributaria",
-        "capturado": "2026-11-23T21:24:20-05:00"
-      },
-      {
-        "titulo": "Ministerio de Hacienda avaló adición de casi $20.000 millones al Presupuesto 2026",
-        "url": "https://www.larepublica.co/economia/ministerio-de-hacienda-aprobo-adicion-de-casi-20-000-millones-al-presupuesto-de-2026-4530942",
-        "fecha_portada": "",
-        "titulo_fuente": "Ministerio de Hacienda aprobó adición de casi $20.000 millones al Presupuesto 2026",
-        "capturado": "2026-11-23T21:24:20-05:00"
-      },
-      {
-        "titulo": "Secretaría de Hacienda de Bogotá expuso proyecto presupuestal por $42,7 billones",
-        "url": "https://www.larepublica.co/economia/la-secretaria-de-hacienda-de-bogota-presento-proyecto-presupuestal-por-42-7-billones-4531296",
-        "fecha_portada": "23/11/2026",
-        "titulo_fuente": "Secretaría de Hacienda de Bogotá presentó proyecto presupuestal por $42,7 billones",
-        "capturado": "2026-11-23T21:24:20-05:00"
-      },
-      {
-        "titulo": "Índice de Precios de Propiedad Residencial subió 9,23% en el tercer trimestre",
-        "url": "https://www.larepublica.co/economia/iindice-de-precios-de-la-propiedad-residencial-en-bogota-tuvo-una-variacion-de-9-23-en-el-tercer-trimestre-de-este-ano-4531143",
-        "fecha_portada": "",
-        "titulo_fuente": "Índice de Precios de Propiedad Residencial tuvo un alza de 9,23% en el tercer trimestre",
-        "capturado": "2026-11-23T21:24:20-05:00"
       }
     ],
     "Bolsas": [
