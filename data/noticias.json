@@ -1,9 +1,37 @@
 {
   "fuente": "https://www.larepublica.co/",
-  "actualizado": "2026-12-04T04:02:09-05:00",
-  "nuevos_en_esta_corrida": 12,
+  "actualizado": "2026-12-04T13:10:28-05:00",
+  "nuevos_en_esta_corrida": 8,
   "etiquetas": {
     "Hacienda": [
+      {
+        "titulo": "Ocde estima PIB del grupo en 1,9% para 2026 y el de Colombia llegaría al 2%",
+        "url": "https://www.larepublica.co/globoeconomia/ocde-ve-pib-del-bloque-en-1-9-en-2026-mientras-colombia-alcanzaria-2-4540381",
+        "fecha_portada": "",
+        "titulo_fuente": "Ocde ve PIB del bloque en 1,9% en 2026 mientras que el de Colombia alcanzaría 2%",
+        "capturado": "2026-12-04T13:10:28-05:00"
+      },
+      {
+        "titulo": "Foro Económico Mundial respaldó proponerle la presidencia a Christine Lagarde",
+        "url": "https://www.larepublica.co/globoeconomia/foro-economico-mundial-voto-a-favor-de-ofrecer-presidencia-a-christine-lagarde-4540973",
+        "fecha_portada": "",
+        "titulo_fuente": "Foro Económico Mundial votó a favor de ofrecerle la presidencia a Christine Lagarde",
+        "capturado": "2026-12-04T13:10:28-05:00"
+      },
+      {
+        "titulo": "MiTrabajo.com abre alrededor de 5.900 empleos al mes utilizando tecnología",
+        "url": "https://www.larepublica.co/economia/mitrabajo-com-genera-cerca-de-5-900-vacantes-laborales-al-mes-mediante-tecnologia-4540906",
+        "fecha_portada": "04/12/2026",
+        "titulo_fuente": "MiTrabajo.com genera cerca de 5.900 vacantes laborales al mes mediante tecnología",
+        "capturado": "2026-12-04T13:10:28-05:00"
+      },
+      {
+        "titulo": "Ley de Rescate Fiscal conserva beneficios impositivos e incrementa cargas a empleados formales",
+        "url": "https://www.larepublica.co/economia/ley-de-rescate-fiscal-mantiene-beneficios-tributarios-y-aumenta-cargas-a-trabajadores-formales-4540851",
+        "fecha_portada": "",
+        "titulo_fuente": "Ley de Rescate Fiscal mantiene beneficios tributarios y aumenta cargas a trabajadores formales",
+        "capturado": "2026-12-04T13:10:28-05:00"
+      },
       {
         "titulo": "Proyecto tributario plantea subir progresivamente el diésel en $465 al mes",
         "url": "https://www.larepublica.co/economia/reforma-tributaria-propone-aumentar-gradualmente-el-precio-del-diesel-en-465-mensuales-4539874",
@@ -395,37 +423,37 @@
         "fecha_portada": "25/11/2026",
         "titulo_fuente": "Asmet Salud pagará salarios atrasados a 1.706 trabajadores desde este 25 de noviembre",
         "capturado": "2026-11-25T10:49:52-05:00"
-      },
-      {
-        "titulo": "Senado autorizó adición de $3,8 billones para adultos mayores y afectados",
-        "url": "https://www.larepublica.co/economia/senado-aprobo-adicion-de-3-8-billones-para-adultos-mayores-y-damnificados-4532822",
-        "fecha_portada": "",
-        "titulo_fuente": "Senado aprobó adición de $3,8 billones para adultos mayores y damnificados",
-        "capturado": "2026-11-25T10:49:52-05:00"
-      },
-      {
-        "titulo": "La Dian obtuvo $3,17 billones mediante el beneficio fiscal para afrontar la emergencia del sismo",
-        "url": "https://www.larepublica.co/economia/dian-recaudo-3-17-billones-con-el-alivio-tributario-para-atender-la-crisis-por-el-terremoto-4532491",
-        "fecha_portada": "",
-        "titulo_fuente": "Dian recaudó $3,17 billones con el alivio tributario para atender la crisis por el terremoto",
-        "capturado": "2026-11-25T00:05:32-05:00"
-      },
-      {
-        "titulo": "Discusión del aumento al presupuesto seguirá este miércoles en Cámara, Senado dio aval",
-        "url": "https://www.larepublica.co/economia/debate-de-adicion-presupuestal-continuara-este-miercoles-en-camara-senado-ya-aprobo-4532567",
-        "fecha_portada": "",
-        "titulo_fuente": "Debate de adición presupuestal continuará este miércoles en Cámara, Senado ya aprobó",
-        "capturado": "2026-11-25T00:05:32-05:00"
-      },
-      {
-        "titulo": "Dinamarca entregará US$4,5 millones para la interconexión entre Colombia y Panamá",
-        "url": "https://www.larepublica.co/economia/dinamarca-realizara-aporte-de-us-4-5-millones-para-la-interconexion-entre-colombia-y-panama-4532681",
-        "fecha_portada": "",
-        "titulo_fuente": "Dinamarca aportará US$4,5 millones para interconexión entre Colombia y Panamá",
-        "capturado": "2026-11-25T00:05:32-05:00"
       }
     ],
     "Bolsas": [
+      {
+        "titulo": "El dólar finalizó la sesión al alza en $3.523,08, subiendo $5,65 frente a la TRM",
+        "url": "https://www.larepublica.co/finanzas/precio-del-dolar-y-petroleo-hoy-4-de-diciembre-4540663",
+        "fecha_portada": "",
+        "titulo_fuente": "El dólar cerró la jornada al alza en $3.523,08, con un aumento de $5,65 frente a la TRM",
+        "capturado": "2026-12-04T13:10:28-05:00"
+      },
+      {
+        "titulo": "Nuam informó ingresos operacionales de US$52,34 millones para el tercer trimestre",
+        "url": "https://www.larepublica.co/finanzas/nuam-reporto-ingresos-operacionales-por-us-52-34-millones-para-el-tercer-trimestre-4540769",
+        "fecha_portada": "",
+        "titulo_fuente": "Nuam reportó ingresos operacionales por US$52,34 millones para el tercer trimestre",
+        "capturado": "2026-12-04T13:10:28-05:00"
+      },
+      {
+        "titulo": "El oro baja presionado por la fortaleza del dólar previo a la publicación de datos de empleo en EE. UU",
+        "url": "https://www.larepublica.co/finanzas/el-oro-cae-lastrado-por-la-fortaleza-del-dolar-antes-de-datos-de-empleo-en-ee-uu-4540537",
+        "fecha_portada": "",
+        "titulo_fuente": "Oro cae lastrado por fortaleza del dólar antes de publicación de datos de empleo en EE.UU.",
+        "capturado": "2026-12-04T13:10:28-05:00"
+      },
+      {
+        "titulo": "El Stoxx Europe 600 avanzó un 0,2%, acumulando su séptima jornada seguida de ganancias",
+        "url": "https://www.larepublica.co/finanzas/el-stoxx-europe-600-subio-0-2-acumulando-su-septimo-dia-consecutivo-de-ganancias-4540941",
+        "fecha_portada": "04/12/2026",
+        "titulo_fuente": "El Stoxx Europe 600 subió 0,2%, acumulando su séptimo día consecutivo de ganancias",
+        "capturado": "2026-12-04T13:10:28-05:00"
+      },
       {
         "titulo": "La estimación media del dólar para el cierre de este año aumentó de $3.281 a $3.444",
         "url": "https://www.larepublica.co/finanzas/de-3-281-a-3-444-subio-la-proyeccion-promedio-del-dolar-para-cierre-de-este-ano-4540303",
@@ -817,34 +845,6 @@
         "fecha_portada": "18/11/2026",
         "titulo_fuente": "Oro cae por debajo de los US$3.800 mientras la FED da señales de subida en las tasas",
         "capturado": "2026-11-18T06:57:56-05:00"
-      },
-      {
-        "titulo": "Tras el real brasileño, el peso colombiano es la segunda divisa más depreciada en el mes",
-        "url": "https://www.larepublica.co/finanzas/peso-colombiano-es-la-segunda-moneda-mas-devaluada-en-el-mes-4526891",
-        "fecha_portada": "18/11/2026",
-        "titulo_fuente": "El peso colombiano es la segunda moneda más devaluada en el mes después del real brasileño",
-        "capturado": "2026-11-18T06:57:56-05:00"
-      },
-      {
-        "titulo": "Preferencial de Davivienda y Grupo Argos fueron las acciones que más ganaron valor en la jornada",
-        "url": "https://www.larepublica.co/finanzas/preferencial-de-davivienda-y-grupo-argos-las-acciones-mas-valorizadas-de-la-jornada-4526803",
-        "fecha_portada": "",
-        "titulo_fuente": "Preferencial de Davivienda y Grupo Argos, las acciones más valorizadas de la jornada",
-        "capturado": "2026-11-18T06:57:56-05:00"
-      },
-      {
-        "titulo": "Wall Street baja aguardando las cuentas de Nvidia y el cercano estreno bursátil de Anthropic",
-        "url": "https://www.larepublica.co/globoeconomia/wall-street-cae-a-la-espera-de-los-resultados-de-nvidia-y-el-proximo-debut-bursatil-de-anthropic-4525742",
-        "fecha_portada": "",
-        "titulo_fuente": "Wall Street cae a la espera de los resultados de Nvidia y próximo debut bursátil de Anthropic",
-        "capturado": "2026-11-16T16:17:54-05:00"
-      },
-      {
-        "titulo": "Bitcoin descendió a su punto más bajo en cuatro meses durante una ola de liquidaciones",
-        "url": "https://www.larepublica.co/globoeconomia/bitcoin-cayo-a-su-nivel-mas-bajo-en-cuatro-meses-en-medio-de-una-ola-de-liquidaciones-4525509",
-        "fecha_portada": "",
-        "titulo_fuente": "Bitcoin cayó a su nivel más bajo en cuatro meses en medio de una ola de liquidaciones",
-        "capturado": "2026-11-15T14:51:33-05:00"
       }
     ]
   }
