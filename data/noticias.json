@@ -1,9 +1,58 @@
 {
   "fuente": "https://www.larepublica.co/",
-  "actualizado": "2026-12-03T11:42:11-05:00",
-  "nuevos_en_esta_corrida": 0,
+  "actualizado": "2026-12-04T04:02:09-05:00",
+  "nuevos_en_esta_corrida": 12,
   "etiquetas": {
     "Hacienda": [
+      {
+        "titulo": "Proyecto tributario plantea subir progresivamente el diésel en $465 al mes",
+        "url": "https://www.larepublica.co/economia/reforma-tributaria-propone-aumentar-gradualmente-el-precio-del-diesel-en-465-mensuales-4539874",
+        "fecha_portada": "04/12/2026",
+        "titulo_fuente": "Reforma tributaria propone gradualmente precio del diésel en $465 mensuales",
+        "capturado": "2026-12-04T04:02:09-05:00"
+      },
+      {
+        "titulo": "Usuarios de eléctricos e híbridos en aprietos por la nueva Ley de Rescate Económico",
+        "url": "https://www.larepublica.co/empresas/clientes-de-electricos-e-hibridos-estan-en-jaque-por-la-nueva-ley-de-rescate-economico-4540324",
+        "fecha_portada": "04/12/2026",
+        "titulo_fuente": "Clientes de eléctricos e híbridos están en jaque por la nueva Ley de Rescate Económico",
+        "capturado": "2026-12-04T04:02:09-05:00"
+      },
+      {
+        "titulo": "El mandatario Abelardo de la Espriella comunicó un recorte de $24 billones al gasto público",
+        "url": "https://www.larepublica.co/economia/abelardo-de-la-espriella-anuncio-un-recorte-de-24-billones-en-el-gasto-publico-4540302",
+        "fecha_portada": "",
+        "titulo_fuente": "Presidente Abelardo de la Espriella anunció un recorte de $24 billones en el gasto público",
+        "capturado": "2026-12-04T04:02:09-05:00"
+      },
+      {
+        "titulo": "Texto de la Ley de Rescate Económico conserva alivios tributarios a altos funcionarios",
+        "url": "https://www.larepublica.co/economia/ponencia-de-la-ley-de-rescate-economico-mantiene-beneficios-tributarios-a-altos-funcionarios-4540274",
+        "fecha_portada": "03/12/2026",
+        "titulo_fuente": "Ponencia de la Ley de Rescate Económico mantiene beneficios tributarios a altos funcionarios",
+        "capturado": "2026-12-04T04:02:09-05:00"
+      },
+      {
+        "titulo": "Los siete planteamientos del nuevo Plan Nacional de Desarrollo 2026 - 2030",
+        "url": "https://www.larepublica.co/economia/las-siete-propuestas-del-nuevo-plan-nacional-de-desarrollo-2026-2030-4540423",
+        "fecha_portada": "",
+        "titulo_fuente": "Las siete propuestas del nuevo Plan Nacional de Desarrollo 2026 - 2030",
+        "capturado": "2026-12-04T04:02:09-05:00"
+      },
+      {
+        "titulo": "Christian Garcés intenta detener ajustes al costo del etanol en la Ley de Rescate Económico",
+        "url": "https://www.larepublica.co/economia/christian-garces-busca-frenar-cambios-al-precio-del-etanol-en-la-ley-de-rescate-economico-4539991",
+        "fecha_portada": "",
+        "titulo_fuente": "Christian Garcés busca frenar cambios al precio del etanol en la Ley de Rescate Económico",
+        "capturado": "2026-12-04T04:02:09-05:00"
+      },
+      {
+        "titulo": "Se elimina el IVA a la canasta, pero la ponencia impone impuestos a otros bienes",
+        "url": "https://www.larepublica.co/economia/se-quita-iva-a-la-canasta-pero-gravan-otros-bienes-con-ponencia-de-ley-de-rescate-4538684",
+        "fecha_portada": "03/12/2026",
+        "titulo_fuente": "Se quita IVA a la canasta, pero gravan otros bienes con la ponencia",
+        "capturado": "2026-12-04T04:02:09-05:00"
+      },
       {
         "titulo": "Con un alza al 40%, Colombia tendría la segunda tarifa de renta empresarial más alta",
         "url": "https://www.larepublica.co/economia/con-alza-a-40-colombia-tendria-la-segunda-tarifa-de-renta-corporativa-mas-alta-de-mundo-4538821",
@@ -374,58 +423,44 @@
         "fecha_portada": "",
         "titulo_fuente": "Dinamarca aportará US$4,5 millones para interconexión entre Colombia y Panamá",
         "capturado": "2026-11-25T00:05:32-05:00"
-      },
-      {
-        "titulo": "El sector financiero estima que la productividad total se ubicó cerca del 1,5%",
-        "url": "https://www.larepublica.co/economia/el-mercado-financiero-proyecta-que-la-productividad-total-estuvo-en-alrededor-de-1-5-4532526",
-        "fecha_portada": "25/11/2026",
-        "titulo_fuente": "El mercado financiero proyecta que la productividad total estuvo en alrededor de 1,5%",
-        "capturado": "2026-11-25T00:05:32-05:00"
-      },
-      {
-        "titulo": "La Ley de Rescate resultará clave para modificar las proyecciones de inversión",
-        "url": "https://www.larepublica.co/economia/ley-de-rescate-sera-determinante-para-mover-las-expectativas-de-inversion-4531558",
-        "fecha_portada": "",
-        "titulo_fuente": "La Ley de Rescate será determinante para mover las expectativas de inversión",
-        "capturado": "2026-11-25T00:05:32-05:00"
-      },
-      {
-        "titulo": "Oleada de disposiciones del gobierno de Sánchez antes de los comicios",
-        "url": "https://www.larepublica.co/globoeconomia/cascada-de-medidas-del-gobierno-de-sanchez-ad-portas-de-las-elecciones-4532452",
-        "fecha_portada": "25/11/2026",
-        "titulo_fuente": "Cascada de medidas del gobierno de Sánchez ad portas de las elecciones",
-        "capturado": "2026-11-25T00:05:32-05:00"
-      },
-      {
-        "titulo": "Ejecutivo dialogó con bancadas de los partidos Liberal y Verde para acordar reforma tributaria",
-        "url": "https://www.larepublica.co/economia/gobierno-se-reunio-con-bancadas-de-los-partidos-verde-y-liberal-para-concertar-tributaria-4532064",
-        "fecha_portada": "",
-        "titulo_fuente": "Gobierno se reunió con bancadas de los partidos Verde y Liberal para concertar tributaria",
-        "capturado": "2026-11-24T17:48:25-05:00"
-      },
-      {
-        "titulo": "Ley de Rescate no cumpliría el objetivo, aunque obtendría un ajuste fiscal sin precedentes",
-        "url": "https://www.larepublica.co/economia/la-ley-de-rescate-no-alcanzaria-la-meta-pero-lograria-un-ajuste-fiscal-sin-precedentes-4531988",
-        "fecha_portada": "24/11/2026",
-        "titulo_fuente": "La Ley de Rescate no alcanzaría la meta, pero lograría un ajuste fiscal “sin precedentes”",
-        "capturado": "2026-11-24T17:48:25-05:00"
-      },
-      {
-        "titulo": "Partido Conservador propone sobretasa de renta a las 10.000 empresas de mayor tamaño",
-        "url": "https://www.larepublica.co/economia/partido-conservador-plantea-sobretasa-de-renta-a-las-10-000-empresas-mas-grandes-4531775",
-        "fecha_portada": "24/11/2026",
-        "titulo_fuente": "Partido Conservador plantea sobretasa de renta a las 10.000 empresas más grandes",
-        "capturado": "2026-11-24T17:48:25-05:00"
-      },
-      {
-        "titulo": "Ley de Rescate resultará clave para modificar las proyecciones de inversión",
-        "url": "https://www.larepublica.co/economia/ley-de-rescate-sera-determinante-para-mover-las-expectativas-de-inversion-4531852",
-        "fecha_portada": "24/11/2026",
-        "titulo_fuente": "Ley de Rescate será determinante para mover las expectativas de inversión",
-        "capturado": "2026-11-24T17:48:25-05:00"
       }
     ],
     "Bolsas": [
+      {
+        "titulo": "La estimación media del dólar para el cierre de este año aumentó de $3.281 a $3.444",
+        "url": "https://www.larepublica.co/finanzas/de-3-281-a-3-444-subio-la-proyeccion-promedio-del-dolar-para-cierre-de-este-ano-4540303",
+        "fecha_portada": "",
+        "titulo_fuente": "De $3.281 a $3.444 subió la proyección promedio del dólar para cierre de este año",
+        "capturado": "2026-12-04T04:02:09-05:00"
+      },
+      {
+        "titulo": "Global66 presentó cuenta de inversión para adquirir 7.000 acciones en el mercado de EE.UU.",
+        "url": "https://www.larepublica.co/finanzas/global66-lanzo-cuenta-de-inversiones-para-comprar-7-000-acciones-en-el-mercado-de-ee-uu-4540385",
+        "fecha_portada": "",
+        "titulo_fuente": "Global66 lanzó cuenta de inversiones para comprar 7.000 acciones en el mercado de EE.UU.",
+        "capturado": "2026-12-04T04:02:09-05:00"
+      },
+      {
+        "titulo": "Bancóldex emitió bonos sociales por $150.000 millones en lotes sucesivos",
+        "url": "https://www.larepublica.co/finanzas/bancoldex-hizo-una-colocacion-de-bonos-sociales-por-lotes-sucesivos-por-150-000-millones-4540095",
+        "fecha_portada": "03/12/2026",
+        "titulo_fuente": "Bancóldex hizo colocación de bonos sociales por $150.000 millones en lotes sucesivos",
+        "capturado": "2026-12-04T04:02:09-05:00"
+      },
+      {
+        "titulo": "Trii alcanza US$17 millones en financiamiento al cerrar ronda Serie A de US$9 millones",
+        "url": "https://www.larepublica.co/finanzas/trii-completa-us-17-millones-en-fondeo-tras-cerrar-ronda-serie-a-de-us-9-millones-4539954",
+        "fecha_portada": "",
+        "titulo_fuente": "Trii completa US$17 millones en fondeo tras cerrar ronda Serie A de US$9 millones",
+        "capturado": "2026-12-04T04:02:09-05:00"
+      },
+      {
+        "titulo": "Preferencial de Davivienda Group y Grupo Argos fueron las de mayor valorización en la bolsa local",
+        "url": "https://www.larepublica.co/finanzas/mercados-internacionales-siguen-atentos-a-jensen-huang-y-el-futuro-de-nvidia-4539964",
+        "fecha_portada": "",
+        "titulo_fuente": "Preferencial de Davivienda Group y Grupo Argos, las más valorizadas en la bolsa local",
+        "capturado": "2026-12-04T04:02:09-05:00"
+      },
       {
         "titulo": "El dólar finalizó con ligera caída mientras el mercado anticipa alza de tasas de la FED",
         "url": "https://www.larepublica.co/finanzas/precio-del-dolar-y-petroleo-hoy-30-de-noviembre-4536688",
@@ -810,41 +845,6 @@
         "fecha_portada": "",
         "titulo_fuente": "Bitcoin cayó a su nivel más bajo en cuatro meses en medio de una ola de liquidaciones",
         "capturado": "2026-11-15T14:51:33-05:00"
-      },
-      {
-        "titulo": "Expertos proyectan que el valor del dólar alcance un rango de $3.200 a finales de año",
-        "url": "https://www.larepublica.co/finanzas/analistas-preven-que-el-precio-del-dolar-llegue-a-un-rango-de-3-200-al-cierre-del-ano-4524748",
-        "fecha_portada": "",
-        "titulo_fuente": "Analistas prevén que el precio del dólar llegue a un rango de $3.200 al cierre del año",
-        "capturado": "2026-11-14T04:32:53-05:00"
-      },
-      {
-        "titulo": "Bitcoin cae de US$70.000 por menor demanda ante la crisis de las tecnológicas",
-        "url": "https://www.larepublica.co/globoeconomia/bitcoin-baja-barrera-de-us-70-000-con-crisis-tecnologica-reduciendo-demanda-4524445",
-        "fecha_portada": "",
-        "titulo_fuente": "Bitcoin baja de US$70.000 por caída de demanda ante crisis de tecnológicas",
-        "capturado": "2026-11-13T17:56:34-05:00"
-      },
-      {
-        "titulo": "Aunque la ganancia de Ecopetrol aumentó, su título baja en la Bolsa de Colombia",
-        "url": "https://www.larepublica.co/finanzas/a-pesar-de-crecimiento-de-la-utilidad-de-ecopetrol-su-accion-cae-en-la-bolsa-de-colombia-4524386",
-        "fecha_portada": "",
-        "titulo_fuente": "A pesar de crecimiento de la utilidad de Ecopetrol, su acción cae en la Bolsa de Colombia",
-        "capturado": "2026-11-13T12:54:29-05:00"
-      },
-      {
-        "titulo": "La cotización del dólar sube $11,67 por la apreciación de los bonos del Tesoro de EE.UU.",
-        "url": "https://www.larepublica.co/finanzas/precio-del-dolar-y-petroleo-hoy-13-de-noviembre-4524070",
-        "fecha_portada": "",
-        "titulo_fuente": "El precio del dólar cotiza $11,67 al alza por la revalorización de los bonos del Tesoro de EE.UU.",
-        "capturado": "2026-11-13T12:54:29-05:00"
-      },
-      {
-        "titulo": "Wall Street baja por una ola de ventas en firmas tecnológicas y productoras de chips",
-        "url": "https://www.larepublica.co/globoeconomia/wall-street-cae-por-cuenta-de-oleada-de-ventas-en-fabricantes-de-chips-4524354",
-        "fecha_portada": "13/11/2026",
-        "titulo_fuente": "Wall Street cae ante oleada de ventas en tecnológicas y fabricantes de chips",
-        "capturado": "2026-11-13T12:54:29-05:00"
       }
     ]
   }
