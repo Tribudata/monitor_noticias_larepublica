@@ -1,9 +1,51 @@
 {
   "fuente": "https://www.larepublica.co/",
-  "actualizado": "2026-12-04T20:05:52-05:00",
-  "nuevos_en_esta_corrida": 6,
+  "actualizado": "2026-12-05T04:16:53-05:00",
+  "nuevos_en_esta_corrida": 7,
   "etiquetas": {
     "Hacienda": [
+      {
+        "titulo": "Sepa cuáles son los 20 tributos adicionales a considerar en la nueva Ley de Rescate Fiscal",
+        "url": "https://www.larepublica.co/especiales/asi-va-la-reforma/los-20-nuevos-impuestos-que-debe-tener-en-cuenta-en-la-nueva-reforma-tributaria-4541397",
+        "fecha_portada": "",
+        "titulo_fuente": "Conozca los 20 nuevos impuestos que debe tener en cuenta con la nueva Ley de Rescate Fiscal",
+        "capturado": "2026-12-05T04:16:53-05:00"
+      },
+      {
+        "titulo": "El valor del pollo asado subió más de 8,54% en el año y la media ya supera los $45.000",
+        "url": "https://www.larepublica.co/economia/el-pollo-asado-subio-mas-de-8-54-en-lo-corrido-del-ano-y-ya-supera-los-45-000-4540509",
+        "fecha_portada": "05/12/2026",
+        "titulo_fuente": "El pollo asado subió más de 8,54% en lo corrido del año y el promedio ya supera los $45.000",
+        "capturado": "2026-12-05T04:16:53-05:00"
+      },
+      {
+        "titulo": "El sector financiero prevé que la inflación llegará a 6,55% en noviembre según sus proyecciones",
+        "url": "https://www.larepublica.co/economia/el-mercado-financiero-preve-que-la-inflacion-llegara-a-6-55-en-noviembre-4541554",
+        "fecha_portada": "",
+        "titulo_fuente": "El mercado financiero espera que la inflación llegará a 6,55% en noviembre según previsiones",
+        "capturado": "2026-12-05T04:16:53-05:00"
+      },
+      {
+        "titulo": "Según sus estimaciones económicas la Ocde proyecta un alza de 1,8% en el PIB nacional para 2027",
+        "url": "https://www.larepublica.co/globoeconomia/la-ocde-preve-que-el-pib-nacional-crezca-1-8-el-proximo-ano-4541363",
+        "fecha_portada": "",
+        "titulo_fuente": "Ocde prevé en sus perspectivas económicas crecimiento de 1,8% en el PIB nacional para 2027",
+        "capturado": "2026-12-05T04:16:53-05:00"
+      },
+      {
+        "titulo": "Los recursos adeudados a las EPS por déficit de UPC se cancelarán mediante emisión de deuda",
+        "url": "https://www.larepublica.co/empresas/plata-que-se-debe-a-las-eps-por-faltante-de-upc-se-pagara-emitiendo-deuda-4541345",
+        "fecha_portada": "05/12/2026",
+        "titulo_fuente": "El dinero que se está debiendo a las EPS por faltante de UPC será pagado emitiendo deuda",
+        "capturado": "2026-12-05T04:16:53-05:00"
+      },
+      {
+        "titulo": "Se captó inversión mediante Milagro Week, pero la renta corporativa se elevaría hasta 40%",
+        "url": "https://www.larepublica.co/economia/colombia-atrajo-inversion-con-milagro-week-pero-renta-corporativa-subiria-a-40-4541029",
+        "fecha_portada": "",
+        "titulo_fuente": "Con Milagro Week se atrajo inversión, pero renta corporativa subiría hasta 40%",
+        "capturado": "2026-12-05T04:16:53-05:00"
+      },
       {
         "titulo": "El Estado consume todo el dinero para financiar su déficit y afecta a todos",
         "url": "https://www.agronegocios.co/agricultura/palabras-de-miguel-gomez-ministro-de-hacienda-en-el-congreso-cafetero-de-los-colombianos-4540954",
@@ -381,51 +423,16 @@
         "fecha_portada": "26/11/2026",
         "titulo_fuente": "El salario mínimo del próximo año empezará a discutirse con productividad de 0,15%",
         "capturado": "2026-11-26T00:35:08-05:00"
-      },
-      {
-        "titulo": "Por la Ley de Rescate, el riesgo país aumentó 51 puntos y llegó a niveles de hace siete meses",
-        "url": "https://www.larepublica.co/economia/riesgo-pais-subio-51-puntos-a-niveles-de-hace-siete-meses-por-la-ley-de-rescate-4533495",
-        "fecha_portada": "",
-        "titulo_fuente": "Riesgo país subió 51 puntos, a niveles de hace siete meses, por causa de la Ley de Rescate",
-        "capturado": "2026-11-26T00:35:08-05:00"
-      },
-      {
-        "titulo": "La Cámara adoptó el texto del Senado y aprobó el proyecto de adición presupuestal",
-        "url": "https://www.larepublica.co/economia/camara-acogio-el-texto-de-senado-y-aprobo-el-proyecto-de-adicion-presupuestal-4533363",
-        "fecha_portada": "25/11/2026",
-        "titulo_fuente": "Cámara acogió el texto del Senado y aprobó proyecto de adición presupuestal",
-        "capturado": "2026-11-26T00:35:08-05:00"
-      },
-      {
-        "titulo": "Colombia descartó su vinculación al Grupo de los Brics y al Nuevo Banco de Desarrollo",
-        "url": "https://www.larepublica.co/economia/colombia-descarto-ingresar-al-grupo-de-los-brics-y-al-nuevo-banco-de-desarrollo-4533594",
-        "fecha_portada": "",
-        "titulo_fuente": "Colombia descartó ingresar al Grupo de los Brics y al Nuevo Banco de Desarrollo",
-        "capturado": "2026-11-26T00:35:08-05:00"
-      },
-      {
-        "titulo": "El Fondo Milagro asignará 77% de los recursos a los sectores de salud, educación y vivienda",
-        "url": "https://www.larepublica.co/economia/fondo-milagro-destinara-77-de-recursos-a-salud-educacion-y-vivienda-4533522",
-        "fecha_portada": "",
-        "titulo_fuente": "Fondo Milagro destinará 77% de los recursos para los sectores de salud, educación y vivienda",
-        "capturado": "2026-11-26T00:35:08-05:00"
-      },
-      {
-        "titulo": "Pablo Hernández de Cos figura como el próximo presidente del Banco Central Europeo",
-        "url": "https://www.larepublica.co/globoeconomia/de-cos-se-perfila-como-el-proximo-presidente-del-banco-central-europeo-4533496",
-        "fecha_portada": "",
-        "titulo_fuente": "Pablo Hernández de Cos se perfila como el próximo presidente del Banco Central Europeo",
-        "capturado": "2026-11-26T00:35:08-05:00"
-      },
-      {
-        "titulo": "La deuda pública alcanzó $1.200 billones en octubre, equivalente al 62,2% del PIB",
-        "url": "https://www.larepublica.co/economia/deuda-publica-en-octubre-llego-a-1-200-billones-equivale-a-62-2-del-pib-4533199",
-        "fecha_portada": "",
-        "titulo_fuente": "Deuda pública en octubre llegó a $1.200 billones, equivale a 62,2% del PIB",
-        "capturado": "2026-11-26T00:35:08-05:00"
       }
     ],
     "Bolsas": [
+      {
+        "titulo": "El indicador de temor en el mercado de bitcoin y criptoactivos llega a su punto más bajo",
+        "url": "https://www.larepublica.co/globoeconomia/el-indice-del-miedo-en-bitcoin-y-las-criptomonedas-esta-tocando-fondo-4541146",
+        "fecha_portada": "",
+        "titulo_fuente": "El índice del miedo en el mercado de bitcoin y criptomonedas está tocando fondo",
+        "capturado": "2026-12-05T04:16:53-05:00"
+      },
       {
         "titulo": "El desplome del bitcoin se intensifica a US$51.000 por miedos a la IA y a la computación cuántica",
         "url": "https://www.larepublica.co/globoeconomia/caida-de-bitcoin-se-agudiza-por-temores-a-la-ia-y-la-computacion-cuantica-4540935",
@@ -838,13 +845,6 @@
         "fecha_portada": "",
         "titulo_fuente": "Preferencial de Grupo Argos y BHI fueron las más valorizadas en la Bolsa de Colombia",
         "capturado": "2026-11-19T19:57:09-05:00"
-      },
-      {
-        "titulo": "Enka, Terpel y Bogotá encabezaron los títulos con mayor alza del mercado",
-        "url": "https://www.larepublica.co/finanzas/enka-terpel-y-bogota-las-acciones-mas-valorizadas-del-mercado-4527744",
-        "fecha_portada": "18/11/2026",
-        "titulo_fuente": "Enka, Terpel y Bogotá lideraron como las acciones más valorizadas del mercado",
-        "capturado": "2026-11-19T04:33:31-05:00"
       }
     ]
   }
