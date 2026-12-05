@@ -1,9 +1,37 @@
 {
   "fuente": "https://www.larepublica.co/",
-  "actualizado": "2026-12-04T13:10:28-05:00",
-  "nuevos_en_esta_corrida": 8,
+  "actualizado": "2026-12-04T20:05:52-05:00",
+  "nuevos_en_esta_corrida": 6,
   "etiquetas": {
     "Hacienda": [
+      {
+        "titulo": "El Estado consume todo el dinero para financiar su déficit y afecta a todos",
+        "url": "https://www.agronegocios.co/agricultura/palabras-de-miguel-gomez-ministro-de-hacienda-en-el-congreso-cafetero-de-los-colombianos-4540954",
+        "fecha_portada": "04/12/2026",
+        "titulo_fuente": "\"El Estado se está chupando todo el dinero para financiar su déficit y le pega a todos\"",
+        "capturado": "2026-12-04T20:05:52-05:00"
+      },
+      {
+        "titulo": "El mandatario Abelardo de la Espriella apartó del cargo al subgerente de EnTerritorio",
+        "url": "https://www.larepublica.co/economia/de-la-espriella-declara-insubsistente-a-subgerente-de-enterritorio-por-presuntos-sobornos-4540684",
+        "fecha_portada": "",
+        "titulo_fuente": "El presidente Abelardo de la Espriella declaró insubsistente a subgerente de EnTerritorio",
+        "capturado": "2026-12-04T20:05:52-05:00"
+      },
+      {
+        "titulo": "El Gobierno evaluará contratos públicos mayores a $3.500 millones desde enero de 2027",
+        "url": "https://www.larepublica.co/economia/gobierno-revisara-contratos-estatales-superiores-a-3-500-millones-desde-enero-de-2027-4540784",
+        "fecha_portada": "04/12/2026",
+        "titulo_fuente": "Gobierno revisará contratos estatales superiores a $3.500 millones desde enero de 2027",
+        "capturado": "2026-12-04T20:05:52-05:00"
+      },
+      {
+        "titulo": "Plantean nuevas normas para reasignar afiliados de las EPS que salgan del sistema de salud",
+        "url": "https://www.larepublica.co/economia/se-propone-nuevas-reglas-para-distribuir-usuarios-de-las-eps-que-salgan-del-sistema-de-salud-4540993",
+        "fecha_portada": "04/12/2026",
+        "titulo_fuente": "Se proponen nuevas reglas para distribuir usuarios de las EPS que salgan del sistema de salud",
+        "capturado": "2026-12-04T20:05:52-05:00"
+      },
       {
         "titulo": "Ocde estima PIB del grupo en 1,9% para 2026 y el de Colombia llegaría al 2%",
         "url": "https://www.larepublica.co/globoeconomia/ocde-ve-pib-del-bloque-en-1-9-en-2026-mientras-colombia-alcanzaria-2-4540381",
@@ -395,37 +423,23 @@
         "fecha_portada": "",
         "titulo_fuente": "Deuda pública en octubre llegó a $1.200 billones, equivale a 62,2% del PIB",
         "capturado": "2026-11-26T00:35:08-05:00"
-      },
-      {
-        "titulo": "Nutresa inició cinco de sus ocho proyectos en el Chocó luego del terremoto",
-        "url": "https://www.larepublica.co/empresas/nutresa-puso-en-marcha-cinco-de-sus-ocho-proyectos-en-el-choco-tras-el-terremoto-4533171",
-        "fecha_portada": "25/11/2026",
-        "titulo_fuente": "Nutresa puso en marcha cinco de sus ocho proyectos en el Chocó tras el terremoto",
-        "capturado": "2026-11-26T00:35:08-05:00"
-      },
-      {
-        "titulo": "Iniciativa de la Andi para respaldar el ajuste fiscal alcanzará $48,8 billones a 2030",
-        "url": "https://www.larepublica.co/economia/propuesta-de-la-andi-para-apoyar-ajuste-fiscal-sera-de-48-8-billones-hasta-2030-4532488",
-        "fecha_portada": "25/11/2026",
-        "titulo_fuente": "Propuesta de la Andi para apoyar ajuste fiscal será de $48,8 billones hasta 2030",
-        "capturado": "2026-11-25T10:49:52-05:00"
-      },
-      {
-        "titulo": "Gobierno intenta aproximaciones con bancadas para debatir la reforma tributaria",
-        "url": "https://www.larepublica.co/economia/gobierno-en-busca-de-acercamientos-con-las-bancadas-para-discutir-la-reforma-tributaria-4532958",
-        "fecha_portada": "25/11/2026",
-        "titulo_fuente": "Gobierno busca acercamientos con las bancadas para discutir la reforma tributaria",
-        "capturado": "2026-11-25T10:49:52-05:00"
-      },
-      {
-        "titulo": "Asmet Salud cancelará sueldos pendientes a 1.706 empleados a partir de este 25 de noviembre",
-        "url": "https://www.larepublica.co/economia/asmet-salud-pagara-salarios-atrasados-a-1-706-trabajadores-desde-este-25-de-noviembre-4532815",
-        "fecha_portada": "25/11/2026",
-        "titulo_fuente": "Asmet Salud pagará salarios atrasados a 1.706 trabajadores desde este 25 de noviembre",
-        "capturado": "2026-11-25T10:49:52-05:00"
       }
     ],
     "Bolsas": [
+      {
+        "titulo": "El desplome del bitcoin se intensifica a US$51.000 por miedos a la IA y a la computación cuántica",
+        "url": "https://www.larepublica.co/globoeconomia/caida-de-bitcoin-se-agudiza-por-temores-a-la-ia-y-la-computacion-cuantica-4540935",
+        "fecha_portada": "",
+        "titulo_fuente": "Caída de bitcoin se agudiza a US$51.000 por temores a la IA y la computación cuántica",
+        "capturado": "2026-12-04T20:05:52-05:00"
+      },
+      {
+        "titulo": "Dividendos mundiales subieron 7,1% en el tercer trimestre y Colombia distribuyó US$700 millones",
+        "url": "https://www.larepublica.co/finanzas/dividendos-globales-crecieron-7-1-en-el-tercer-trimestre-4540958",
+        "fecha_portada": "",
+        "titulo_fuente": "Dividendos globales crecieron 7,1% en el tercer trimestre y Colombia repartió US$700 millones",
+        "capturado": "2026-12-04T20:05:52-05:00"
+      },
       {
         "titulo": "El dólar finalizó la sesión al alza en $3.523,08, subiendo $5,65 frente a la TRM",
         "url": "https://www.larepublica.co/finanzas/precio-del-dolar-y-petroleo-hoy-4-de-diciembre-4540663",
@@ -831,20 +845,6 @@
         "fecha_portada": "18/11/2026",
         "titulo_fuente": "Enka, Terpel y Bogotá lideraron como las acciones más valorizadas del mercado",
         "capturado": "2026-11-19T04:33:31-05:00"
-      },
-      {
-        "titulo": "Binance presenta Pay Later, la primera opción de pago a plazos respaldada con cripto",
-        "url": "https://www.larepublica.co/finanzas/binance-lanza-pay-later-la-primera-linea-de-pago-diferido-respaldada-por-cripto-4527686",
-        "fecha_portada": "",
-        "titulo_fuente": "Binance lanza 'Pay Later', la primera línea de pago diferido respaldada por cripto",
-        "capturado": "2026-11-19T04:33:31-05:00"
-      },
-      {
-        "titulo": "El oro bajó de US$3.800 mientras la FED da indicios de incremento en tasas",
-        "url": "https://www.larepublica.co/finanzas/precio-del-oro-hoy-18-de-noviembre-4527115",
-        "fecha_portada": "18/11/2026",
-        "titulo_fuente": "Oro cae por debajo de los US$3.800 mientras la FED da señales de subida en las tasas",
-        "capturado": "2026-11-18T06:57:56-05:00"
       }
     ]
   }
