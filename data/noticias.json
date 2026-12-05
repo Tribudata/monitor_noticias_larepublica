@@ -1,9 +1,16 @@
 {
   "fuente": "https://www.larepublica.co/",
-  "actualizado": "2026-12-05T04:16:53-05:00",
-  "nuevos_en_esta_corrida": 7,
+  "actualizado": "2026-12-05T13:13:24-05:00",
+  "nuevos_en_esta_corrida": 2,
   "etiquetas": {
     "Hacienda": [
+      {
+        "titulo": "Siete iniciativas del exdirector de la Dian Santiago Pardo para la discusión tributaria",
+        "url": "https://www.larepublica.co/economia/las-siete-propuestas-para-el-debate-tributario-del-exdirector-de-la-dian-santiago-pardo-4541678",
+        "fecha_portada": "",
+        "titulo_fuente": "Las siete propuestas para el debate tributario del exdirector de la Dian Santiago Pardo",
+        "capturado": "2026-12-05T13:13:24-05:00"
+      },
       {
         "titulo": "Sepa cuáles son los 20 tributos adicionales a considerar en la nueva Ley de Rescate Fiscal",
         "url": "https://www.larepublica.co/especiales/asi-va-la-reforma/los-20-nuevos-impuestos-que-debe-tener-en-cuenta-en-la-nueva-reforma-tributaria-4541397",
@@ -416,16 +423,16 @@
         "fecha_portada": "",
         "titulo_fuente": "Aprobar al menos la mitad de la tributaria sería positivo para evaluación de Fitch",
         "capturado": "2026-11-26T19:07:06-05:00"
-      },
-      {
-        "titulo": "La negociación del salario mínimo del año entrante iniciará con una productividad de 0,15%",
-        "url": "https://www.larepublica.co/economia/el-salario-minimo-del-proximo-ano-empezara-a-discutirse-con-productividad-de-0-15-4532956",
-        "fecha_portada": "26/11/2026",
-        "titulo_fuente": "El salario mínimo del próximo año empezará a discutirse con productividad de 0,15%",
-        "capturado": "2026-11-26T00:35:08-05:00"
       }
     ],
     "Bolsas": [
+      {
+        "titulo": "El dólar subió 19,1% entre agosto y noviembre en medio de tensiones globales",
+        "url": "https://www.larepublica.co/finanzas/el-dolar-repunto-19-1-entre-agosto-y-noviembre-en-medio-de-tensiones-globales-4541119",
+        "fecha_portada": "05/12/2026",
+        "titulo_fuente": "El dólar repuntó 19,1% entre agosto y noviembre en medio de tensiones globales",
+        "capturado": "2026-12-05T13:13:24-05:00"
+      },
       {
         "titulo": "El indicador de temor en el mercado de bitcoin y criptoactivos llega a su punto más bajo",
         "url": "https://www.larepublica.co/globoeconomia/el-indice-del-miedo-en-bitcoin-y-las-criptomonedas-esta-tocando-fondo-4541146",
@@ -837,13 +844,6 @@
         "url": "https://www.larepublica.co/finanzas/precio-del-dolar-y-petroleo-hoy-19-de-noviembre-4528163",
         "fecha_portada": "",
         "titulo_fuente": "El dólar cerró la jornada con su subida más fuerte desde agosto, con un aumento de $88,14",
-        "capturado": "2026-11-19T19:57:09-05:00"
-      },
-      {
-        "titulo": "Preferencial de Grupo Argos y BHI registraron las mayores alzas en la Bolsa de Colombia",
-        "url": "https://www.larepublica.co/finanzas/las-acciones-caen-mientras-disminuyen-las-apuestas-por-la-ia-antes-del-debut-de-anthropic-4528477",
-        "fecha_portada": "",
-        "titulo_fuente": "Preferencial de Grupo Argos y BHI fueron las más valorizadas en la Bolsa de Colombia",
         "capturado": "2026-11-19T19:57:09-05:00"
       }
     ]
