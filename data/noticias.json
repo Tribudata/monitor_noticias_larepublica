@@ -1,7 +1,7 @@
 {
   "fuente": "https://www.larepublica.co/",
-  "actualizado": "2026-12-06T11:38:21-05:00",
-  "nuevos_en_esta_corrida": 0,
+  "actualizado": "2026-12-06T17:58:54-05:00",
+  "nuevos_en_esta_corrida": 1,
   "etiquetas": {
     "Hacienda": [
       {
@@ -427,6 +427,13 @@
     ],
     "Bolsas": [
       {
+        "titulo": "El bitcoin logra estabilidad luego de recibir garantías frente a las amenazas al cifrado de IA",
+        "url": "https://www.larepublica.co/globoeconomia/el-bitcoin-se-estabiliza-tras-las-garantias-recibidas-sobre-las-amenazas-al-cifrado-mediante-ia-4541959",
+        "fecha_portada": "",
+        "titulo_fuente": "El bitcoin se estabiliza tras las garantías recibidas sobre las amenazas al cifrado de IA",
+        "capturado": "2026-12-06T17:58:54-05:00"
+      },
+      {
         "titulo": "El dólar subió 19,1% entre agosto y noviembre en medio de tensiones globales",
         "url": "https://www.larepublica.co/finanzas/el-dolar-repunto-19-1-entre-agosto-y-noviembre-en-medio-de-tensiones-globales-4541119",
         "fecha_portada": "05/12/2026",
@@ -838,13 +845,6 @@
         "fecha_portada": "",
         "titulo_fuente": "“Para 2027, proyectamos destinar hasta $1,5 billones a créditos para pensionados”",
         "capturado": "2026-11-20T02:55:20-05:00"
-      },
-      {
-        "titulo": "El dólar finalizó la sesión con su incremento más alto desde agosto, subiendo $88,14",
-        "url": "https://www.larepublica.co/finanzas/precio-del-dolar-y-petroleo-hoy-19-de-noviembre-4528163",
-        "fecha_portada": "",
-        "titulo_fuente": "El dólar cerró la jornada con su subida más fuerte desde agosto, con un aumento de $88,14",
-        "capturado": "2026-11-19T19:57:09-05:00"
       }
     ]
   }
