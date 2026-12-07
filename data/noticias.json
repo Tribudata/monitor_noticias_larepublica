@@ -1,9 +1,30 @@
 {
   "fuente": "https://www.larepublica.co/",
-  "actualizado": "2026-12-06T22:58:34-05:00",
-  "nuevos_en_esta_corrida": 0,
+  "actualizado": "2026-12-07T09:36:34-05:00",
+  "nuevos_en_esta_corrida": 7,
   "etiquetas": {
     "Hacienda": [
+      {
+        "titulo": "Más de 9.000 empresas formales estarán sujetas al impuesto de renta de hasta 40%",
+        "url": "https://www.larepublica.co/economia/impuesto-de-renta-de-hasta-40-aplicara-a-mas-de-9-000-empresas-formales-4540515",
+        "fecha_portada": "07/12/2026",
+        "titulo_fuente": "El impuesto de renta de hasta 40% le aplicará a más de 9.000 empresas formales",
+        "capturado": "2026-12-07T09:36:34-05:00"
+      },
+      {
+        "titulo": "Moody’s Ratings no halla margen para incrementar la calificación soberana de Colombia",
+        "url": "https://www.larepublica.co/economia/moody-s-no-ve-espacio-para-subir-la-calificacion-soberana-de-colombia-4541468",
+        "fecha_portada": "",
+        "titulo_fuente": "Moody’s Ratings “no ve espacio” para subir la calificación soberana de Colombia",
+        "capturado": "2026-12-07T09:36:34-05:00"
+      },
+      {
+        "titulo": "Bogotá ha captado cerca de $7,48 billones mediante el Impuesto de Industria y Comercio",
+        "url": "https://www.larepublica.co/economia/el-plazo-para-pagar-el-impuesto-de-industria-y-comercio-vence-el-viernes-11-de-diciembre-4542184",
+        "fecha_portada": "07/12/2026",
+        "titulo_fuente": "Bogotá ya ha recaudado cerca de $7,48 billones por el Impuesto de Industria y Comercio",
+        "capturado": "2026-12-07T09:36:34-05:00"
+      },
       {
         "titulo": "Siete iniciativas del exdirector de la Dian Santiago Pardo para la discusión tributaria",
         "url": "https://www.larepublica.co/economia/las-siete-propuestas-para-el-debate-tributario-del-exdirector-de-la-dian-santiago-pardo-4541678",
@@ -402,30 +423,37 @@
         "fecha_portada": "",
         "titulo_fuente": "La cerveza en las tiendas de barrio sería alrededor de 50% más cara con la Ley de Rescate",
         "capturado": "2026-11-27T03:50:09-05:00"
-      },
-      {
-        "titulo": "El Gobierno nacional estableció una mesa para bajar la pobreza hasta 20% en 2030",
-        "url": "https://www.larepublica.co/economia/gobierno-nacional-instalo-mesa-para-reducir-la-pobreza-hasta-20-en-2030-4534778",
-        "fecha_portada": "",
-        "titulo_fuente": "Gobierno nacional instaló mesa para reducir la pobreza hasta 20% en 2030",
-        "capturado": "2026-11-27T03:50:09-05:00"
-      },
-      {
-        "titulo": "Sueldo mínimo de 2027 podría concertarse entre empleadores y trabajadores",
-        "url": "https://www.larepublica.co/economia/salario-minimo-podria-definirse-por-acuerdo-entre-empresarios-y-trabajadores-4533897",
-        "fecha_portada": "",
-        "titulo_fuente": "Salario mínimo de 2027 podría definirse por acuerdo entre empresarios y trabajadores",
-        "capturado": "2026-11-26T19:07:06-05:00"
-      },
-      {
-        "titulo": "Avalar al menos la mitad de la tributaria sería favorable para la evaluación de Fitch",
-        "url": "https://www.larepublica.co/economia/aprobar-al-menos-la-mitad-de-la-tributaria-seria-positivo-para-evaluacion-de-fitch-4534164",
-        "fecha_portada": "",
-        "titulo_fuente": "Aprobar al menos la mitad de la tributaria sería positivo para evaluación de Fitch",
-        "capturado": "2026-11-26T19:07:06-05:00"
       }
     ],
     "Bolsas": [
+      {
+        "titulo": "El dólar cae mientras los inversionistas están pendientes del IPC de noviembre",
+        "url": "https://www.larepublica.co/finanzas/precio-del-dolar-y-petroleo-hoy-7-de-diciembre-4542236",
+        "fecha_portada": "",
+        "titulo_fuente": "El dólar cotiza a la baja mientras inversionistas están expectantes al IPC de noviembre",
+        "capturado": "2026-12-07T09:36:34-05:00"
+      },
+      {
+        "titulo": "El bitcoin se repone y asciende hasta 10% tras los fuertes descensos de días recientes",
+        "url": "https://www.larepublica.co/globoeconomia/el-bitcoin-rebota-hasta-10-tras-desplomarse-30-y-tocar-minimos-desde-enero-de-2024-4542270",
+        "fecha_portada": "",
+        "titulo_fuente": "El bitcoin se recupera y sube hasta 10% tras las fuertes caídas de los últimos días",
+        "capturado": "2026-12-07T09:36:34-05:00"
+      },
+      {
+        "titulo": "El oro se equilibra tras el máximo de dos semanas, atento a la reunión de la FED",
+        "url": "https://www.larepublica.co/finanzas/precio-del-oro-hoy-7-de-diciembre-4542168",
+        "fecha_portada": "07/12/2026",
+        "titulo_fuente": "Oro se estabiliza tras máximo en dos semanas, con foco en reunión de la FED",
+        "capturado": "2026-12-07T09:36:34-05:00"
+      },
+      {
+        "titulo": "BlackRock recomienda dar más peso a los bonos estadounidenses para el siguiente año",
+        "url": "https://www.larepublica.co/finanzas/blackrock-recomienda-dar-mayor-protagonismo-a-los-bonos-norteamericanos-en-2027-4540980",
+        "fecha_portada": "",
+        "titulo_fuente": "BlackRock aconseja dar mayor relevancia a los bonos norteamericanos para el próximo año",
+        "capturado": "2026-12-07T09:36:34-05:00"
+      },
       {
         "titulo": "El bitcoin logra estabilidad luego de recibir garantías frente a las amenazas al cifrado de IA",
         "url": "https://www.larepublica.co/globoeconomia/el-bitcoin-se-estabiliza-tras-las-garantias-recibidas-sobre-las-amenazas-al-cifrado-mediante-ia-4541959",
@@ -817,34 +845,6 @@
         "fecha_portada": "",
         "titulo_fuente": "Bitcoin se aproxima a mínimos de julio de US$61.000 ante la fortaleza del dólar",
         "capturado": "2026-11-20T17:43:57-05:00"
-      },
-      {
-        "titulo": "Las billeteras cambian el mercado de remesas mientras los dólares digitales toman fuerza",
-        "url": "https://www.larepublica.co/finanzas/billeteras-transforman-el-mercado-de-remesas-y-ganan-terreno-los-dolares-digitales-4529326",
-        "fecha_portada": "20/11/2026",
-        "titulo_fuente": "Billeteras transforman el mercado de remesas y ganan terreno los dólares digitales",
-        "capturado": "2026-11-20T17:43:57-05:00"
-      },
-      {
-        "titulo": "El oro va camino a su peor semana en ocho meses con la atención en la Reserva Federal",
-        "url": "https://www.larepublica.co/finanzas/el-oro-se-encamina-a-su-peor-semana-en-ocho-meses-con-foco-puesto-en-la-fed-4529138",
-        "fecha_portada": "",
-        "titulo_fuente": "El oro se encamina a su peor semana en ocho meses con foco puesto en la Reserva Federal",
-        "capturado": "2026-11-20T17:43:57-05:00"
-      },
-      {
-        "titulo": "El dólar se ubicó en $3.415 tras ganar $88 en un día, la mayor alza registrada desde abril de 2025",
-        "url": "https://www.larepublica.co/finanzas/el-dolar-llego-a-3-415-al-subir-88-en-un-dia-el-aumento-mas-alto-desde-abril-de-2025-4528794",
-        "fecha_portada": "",
-        "titulo_fuente": "El dólar llegó a $3.415 al subir $88 en un día, el aumento más alto desde abril de 2025",
-        "capturado": "2026-11-20T02:55:20-05:00"
-      },
-      {
-        "titulo": "Para 2027 se proyecta asignar hasta $1,5 billones a préstamos destinados a pensionados",
-        "url": "https://www.larepublica.co/finanzas/entrevista-con-el-presidente-de-ban100-hector-chaves-quien-hablo-del-mercado-y-las-proyecciones-4528819",
-        "fecha_portada": "",
-        "titulo_fuente": "“Para 2027, proyectamos destinar hasta $1,5 billones a créditos para pensionados”",
-        "capturado": "2026-11-20T02:55:20-05:00"
       }
     ]
   }
