@@ -1,9 +1,37 @@
 {
   "fuente": "https://www.larepublica.co/",
-  "actualizado": "2026-12-07T09:36:34-05:00",
-  "nuevos_en_esta_corrida": 7,
+  "actualizado": "2026-12-07T22:50:58-05:00",
+  "nuevos_en_esta_corrida": 6,
   "etiquetas": {
     "Hacienda": [
+      {
+        "titulo": "El costo de vida anual subió a 6,62% en noviembre debido a restaurantes, alimentos y educación",
+        "url": "https://www.larepublica.co/economia/la-inflacion-anual-llego-a-6-62-en-noviembre-jalonada-por-restaurantes-y-alimentos-4542663",
+        "fecha_portada": "07/12/2026",
+        "titulo_fuente": "La inflación anual llegó a 6,62% en noviembre por restaurantes, alimentos y educación",
+        "capturado": "2026-12-07T22:50:58-05:00"
+      },
+      {
+        "titulo": "Regasificadora del Pacífico prepara funcionamiento tras arribo de la embarcación Pargo Rojo",
+        "url": "https://www.larepublica.co/economia/regasificadora-del-pacifico-alista-las-operaciones-con-la-llegada-de-buque-pargo-rojo-4542589",
+        "fecha_portada": "07/12/2026",
+        "titulo_fuente": "Regasificadora del Pacífico alista las operaciones con la llegada de buque Pargo Rojo",
+        "capturado": "2026-12-07T22:50:58-05:00"
+      },
+      {
+        "titulo": "Plantean bono obligatorio para compañías y menor impuesto de renta en Ley de Rescate",
+        "url": "https://www.larepublica.co/economia/proponen-bono-forzoso-a-empresas-y-reducirles-pago-de-renta-en-ley-de-rescate-4542435",
+        "fecha_portada": "07/12/2026",
+        "titulo_fuente": "Proponen bono forzoso a empresas y reducir pago de renta en Ley de Rescate",
+        "capturado": "2026-12-07T22:50:58-05:00"
+      },
+      {
+        "titulo": "Murgas señala que la inflación de 6,62% requiere rigor al negociar el salario mínimo",
+        "url": "https://www.larepublica.co/economia/murgas-advierte-que-inflacion-de-6-62-exige-rigor-en-la-negociacion-del-salario-minimo-4542782",
+        "fecha_portada": "07/12/2026",
+        "titulo_fuente": "Murgas advierte que inflación de 6,62% exige rigor en la negociación del salario mínimo",
+        "capturado": "2026-12-07T22:50:58-05:00"
+      },
       {
         "titulo": "Más de 9.000 empresas formales estarán sujetas al impuesto de renta de hasta 40%",
         "url": "https://www.larepublica.co/economia/impuesto-de-renta-de-hasta-40-aplicara-a-mas-de-9-000-empresas-formales-4540515",
@@ -395,37 +423,23 @@
         "fecha_portada": "27/11/2026",
         "titulo_fuente": "La Dian plantea subir la UVT a $55.673 en 2027, un aumento de 6,3% frente a este año",
         "capturado": "2026-11-27T13:31:19-05:00"
-      },
-      {
-        "titulo": "Metro de Bogotá funcionará a partir de marzo de 2028 con el 40% del espacio público en obras",
-        "url": "https://www.larepublica.co/economia/metro-de-bogota-comenzara-a-operar-en-marzo-de-2028-con-40-del-espacio-publico-en-obras-4535129",
-        "fecha_portada": "",
-        "titulo_fuente": "Metro de Bogotá operará desde marzo de 2028 con 40% del espacio público en obras",
-        "capturado": "2026-11-27T13:31:19-05:00"
-      },
-      {
-        "titulo": "Restrepo alerta que Colombia podría caer en recesión si se cae la Ley de Rescate",
-        "url": "https://www.larepublica.co/economia/restrepo-advierte-que-colombia-podria-entrar-en-recesion-si-se-hunde-la-ley-de-rescate-4535293",
-        "fecha_portada": "27/11/2026",
-        "titulo_fuente": "Restrepo advierte que Colombia podría entrar en recesión si se hunde la Ley de Rescate",
-        "capturado": "2026-11-27T13:31:19-05:00"
-      },
-      {
-        "titulo": "Ley de rescate económico pondría en peligro a más de 400.000 pequeños negocios",
-        "url": "https://www.larepublica.co/economia/ley-de-rescate-economico-pondria-en-riesgo-a-mas-de-400-000-pequenos-negocios-en-el-pais-4535208",
-        "fecha_portada": "",
-        "titulo_fuente": "Ley de rescate económico pondría en riesgo a más de 400.000 pequeños negocios",
-        "capturado": "2026-11-27T13:31:19-05:00"
-      },
-      {
-        "titulo": "La cerveza en tiendas de barrio sería cerca de 50% más costosa con la Ley de Rescate",
-        "url": "https://www.larepublica.co/economia/la-cerveza-en-las-tiendas-de-barrio-seria-alrededor-de-50-mas-cara-con-la-ley-de-rescate-4534705",
-        "fecha_portada": "",
-        "titulo_fuente": "La cerveza en las tiendas de barrio sería alrededor de 50% más cara con la Ley de Rescate",
-        "capturado": "2026-11-27T03:50:09-05:00"
       }
     ],
     "Bolsas": [
+      {
+        "titulo": "Parex Resources iniciará la negociación de sus acciones en el mercado local el 9 de diciembre",
+        "url": "https://www.larepublica.co/finanzas/parex-resources-comenzara-a-cotizar-sus-acciones-en-la-bolsa-local-el-9-de-diciembre-4542446",
+        "fecha_portada": "07/12/2026",
+        "titulo_fuente": "Parex Resources comenzará a cotizar sus acciones en la bolsa local el 9 de diciembre",
+        "capturado": "2026-12-07T22:50:58-05:00"
+      },
+      {
+        "titulo": "Bolsa de Colombia y Cementos Argos son los títulos que más se valorizan en el mercado local",
+        "url": "https://www.larepublica.co/finanzas/bolsas-caen-ante-presion-tecnologica-y-expectativa-por-decision-de-la-fed-4542423",
+        "fecha_portada": "",
+        "titulo_fuente": "La Bolsa de Colombia y Cementos Argos son las acciones más valorizadas de la bolsa local",
+        "capturado": "2026-12-07T22:50:58-05:00"
+      },
       {
         "titulo": "El dólar cae mientras los inversionistas están pendientes del IPC de noviembre",
         "url": "https://www.larepublica.co/finanzas/precio-del-dolar-y-petroleo-hoy-7-de-diciembre-4542236",
@@ -830,20 +844,6 @@
         "url": "https://www.larepublica.co/finanzas/precio-del-dolar-y-petroleo-hoy-20-de-noviembre-4529165",
         "fecha_portada": "",
         "titulo_fuente": "El dólar cerró al alza y se acerca a $3.500 por incertidumbre fiscal y la reforma tributaria",
-        "capturado": "2026-11-20T17:43:57-05:00"
-      },
-      {
-        "titulo": "El título de Anthropic pierde la alza de su debut bursátil y cae a mínimos de US$87",
-        "url": "https://www.larepublica.co/globoeconomia/accion-de-anthropic-borra-repunte-de-salida-a-bolsa-y-toca-minimos-de-us-87-4529317",
-        "fecha_portada": "20/11/2026",
-        "titulo_fuente": "Acción de Anthropic borra repunte de salida a bolsa y toca mínimos de US$87",
-        "capturado": "2026-11-20T17:43:57-05:00"
-      },
-      {
-        "titulo": "El bitcoin se acerca a los mínimos de julio de US$61.000 debido al fortalecimiento del dólar",
-        "url": "https://www.larepublica.co/globoeconomia/bitcoin-se-acerca-a-minimos-de-julio-de-us-61-000-ante-fortaleza-del-dolar-4529232",
-        "fecha_portada": "",
-        "titulo_fuente": "Bitcoin se aproxima a mínimos de julio de US$61.000 ante la fortaleza del dólar",
         "capturado": "2026-11-20T17:43:57-05:00"
       }
     ]
