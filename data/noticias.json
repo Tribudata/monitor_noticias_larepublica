@@ -1,7 +1,7 @@
 {
   "fuente": "https://www.larepublica.co/",
-  "actualizado": "2026-12-07T22:50:58-05:00",
-  "nuevos_en_esta_corrida": 6,
+  "actualizado": "2026-12-08T09:57:41-05:00",
+  "nuevos_en_esta_corrida": 1,
   "etiquetas": {
     "Hacienda": [
       {
@@ -427,6 +427,13 @@
     ],
     "Bolsas": [
       {
+        "titulo": "Mercados de Europa ganan terreno a la vez que el descenso del crudo estimula el clima bursátil",
+        "url": "https://www.larepublica.co/globoeconomia/bolsas-europeas-suben-mientras-la-bajada-del-petroleo-mejora-el-animo-del-mercado-4542817",
+        "fecha_portada": "08/12/2026",
+        "titulo_fuente": "Bolsas europeas suben mientras la bajada del petróleo mejora el ánimo del mercado",
+        "capturado": "2026-12-08T09:57:41-05:00"
+      },
+      {
         "titulo": "Parex Resources iniciará la negociación de sus acciones en el mercado local el 9 de diciembre",
         "url": "https://www.larepublica.co/finanzas/parex-resources-comenzara-a-cotizar-sus-acciones-en-la-bolsa-local-el-9-de-diciembre-4542446",
         "fecha_portada": "07/12/2026",
@@ -837,13 +844,6 @@
         "url": "https://www.larepublica.co/finanzas/wall-street-se-encamina-a-su-peor-semana-desde-2020-con-caidas-de-hasta-10-4529334",
         "fecha_portada": "",
         "titulo_fuente": "Wall Street se encamina a su peor semana desde 2020 con caídas de hasta 10%",
-        "capturado": "2026-11-20T17:43:57-05:00"
-      },
-      {
-        "titulo": "El dólar terminó al alza rozando los $3.500 por la incertidumbre fiscal y la reforma tributaria",
-        "url": "https://www.larepublica.co/finanzas/precio-del-dolar-y-petroleo-hoy-20-de-noviembre-4529165",
-        "fecha_portada": "",
-        "titulo_fuente": "El dólar cerró al alza y se acerca a $3.500 por incertidumbre fiscal y la reforma tributaria",
         "capturado": "2026-11-20T17:43:57-05:00"
       }
     ]
