@@ -1,9 +1,30 @@
 {
   "fuente": "https://www.larepublica.co/",
-  "actualizado": "2026-12-08T09:57:41-05:00",
-  "nuevos_en_esta_corrida": 1,
+  "actualizado": "2026-12-08T20:05:49-05:00",
+  "nuevos_en_esta_corrida": 3,
   "etiquetas": {
     "Hacienda": [
+      {
+        "titulo": "Carf alerta que la Ley de Rescate no alcanza para estabilizar la deuda",
+        "url": "https://www.larepublica.co/economia/carf-advierte-que-la-ley-de-rescate-es-insuficiente-para-estabilizar-la-deuda-publica-4542960",
+        "fecha_portada": "08/12/2026",
+        "titulo_fuente": "Carf advierte que la Ley de Rescate es insuficiente para estabilizar la deuda",
+        "capturado": "2026-12-08T20:05:49-05:00"
+      },
+      {
+        "titulo": "Chocó obtendrá US$145 millones en fondos para costear 12 proyectos de desarrollo",
+        "url": "https://www.larepublica.co/economia/choco-recibira-us-145-millones-en-recursos-para-financiar-12-proyectos-de-desarrollo-4542935",
+        "fecha_portada": "08/12/2026",
+        "titulo_fuente": "Chocó recibirá US$145 millones en recursos para financiar 12 proyectos de desarrollo",
+        "capturado": "2026-12-08T20:05:49-05:00"
+      },
+      {
+        "titulo": "Pacto Histórico se opone a modificaciones en la rebaja del Soat y el precio del diésel",
+        "url": "https://www.larepublica.co/economia/pacto-historico-rechaza-cambios-al-descuento-del-soat-y-al-precio-del-diesel-4542932",
+        "fecha_portada": "",
+        "titulo_fuente": "Pacto Histórico rechaza cambios al descuento del Soat y al precio del diésel",
+        "capturado": "2026-12-08T20:05:49-05:00"
+      },
       {
         "titulo": "El costo de vida anual subió a 6,62% en noviembre debido a restaurantes, alimentos y educación",
         "url": "https://www.larepublica.co/economia/la-inflacion-anual-llego-a-6-62-en-noviembre-jalonada-por-restaurantes-y-alimentos-4542663",
@@ -402,27 +423,6 @@
         "fecha_portada": "",
         "titulo_fuente": "Todavía no hay acuerdos sobre lo fundamental en la Ley de Rescate Económico",
         "capturado": "2026-11-27T20:41:42-05:00"
-      },
-      {
-        "titulo": "Gobierno comunicó que Alberto Mario Vergara asumirá la presidencia de la Fiduprevisora",
-        "url": "https://www.larepublica.co/finanzas/gobierno-anuncio-que-alberto-mario-vergara-llegara-a-la-presidencia-de-la-fiduprevisora-4535573",
-        "fecha_portada": "",
-        "titulo_fuente": "Gobierno anunció que Alberto Mario Vergara llegará a la presidencia de la Fiduprevisora",
-        "capturado": "2026-11-27T20:41:42-05:00"
-      },
-      {
-        "titulo": "Listado de proyectos de inversión del Gobierno subió de 13 a 255 propuestas en tres meses",
-        "url": "https://www.larepublica.co/especiales/congreso-nacional-de-infraestructura-2026/banco-de-proyectos-de-inversion-del-gobierno-paso-de-13-a-255-iniciativas-en-tres-meses-4535183",
-        "fecha_portada": "",
-        "titulo_fuente": "Banco de proyectos de inversión del Gobierno pasó de 13 a 255 iniciativas en tres meses",
-        "capturado": "2026-11-27T13:31:19-05:00"
-      },
-      {
-        "titulo": "La Dian propone elevar la UVT a $55.673 para 2027, un incremento de 6,3% respecto a este año",
-        "url": "https://www.larepublica.co/economia/la-dian-plantea-subir-la-uvt-a-55-673-en-2027-un-aumento-de-6-3-frente-a-este-ano-4535269",
-        "fecha_portada": "27/11/2026",
-        "titulo_fuente": "La Dian plantea subir la UVT a $55.673 en 2027, un aumento de 6,3% frente a este año",
-        "capturado": "2026-11-27T13:31:19-05:00"
       }
     ],
     "Bolsas": [
