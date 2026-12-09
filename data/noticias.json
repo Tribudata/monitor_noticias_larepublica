@@ -1,9 +1,30 @@
 {
   "fuente": "https://www.larepublica.co/",
-  "actualizado": "2026-12-08T20:05:49-05:00",
-  "nuevos_en_esta_corrida": 3,
+  "actualizado": "2026-12-09T07:58:50-05:00",
+  "nuevos_en_esta_corrida": 5,
   "etiquetas": {
     "Hacienda": [
+      {
+        "titulo": "Noviembre guiará la concertación del salario mínimo con una inflación anual del 6,62%",
+        "url": "https://www.larepublica.co/economia/noviembre-y-su-inflacion-anual-de-6-62-marcan-pulso-del-salario-minimo-4542162",
+        "fecha_portada": "09/12/2026",
+        "titulo_fuente": "Noviembre marca el pulso de la negociación del salario mínimo con inflación anual de 6,62%",
+        "capturado": "2026-12-09T07:58:50-05:00"
+      },
+      {
+        "titulo": "El Concejo de Bogotá avaló el presupuesto de $42,65 billones para la capital en 2027",
+        "url": "https://www.larepublica.co/economia/concejo-de-bogota-aprobo-el-presupuesto-para-2027-por-42-65-billones-para-la-capital-4543067",
+        "fecha_portada": "",
+        "titulo_fuente": "Concejo de Bogotá aprobó presupuesto para 2027 por $42,65 billones para la capital",
+        "capturado": "2026-12-09T07:58:50-05:00"
+      },
+      {
+        "titulo": "El mercado proyecta la tasa de la FED en el rango del 4% al 4,25% tras la última reunión de 2026",
+        "url": "https://www.larepublica.co/globoeconomia/mercado-preve-tasa-de-la-fed-en-4-25-luego-de-la-ultima-reunion-de-2026-4542696",
+        "fecha_portada": "",
+        "titulo_fuente": "Mercado prevé tasa de la FED en el rango de 4% a 4,25% luego de la última reunión de 2026",
+        "capturado": "2026-12-09T07:58:50-05:00"
+      },
       {
         "titulo": "Carf alerta que la Ley de Rescate no alcanza para estabilizar la deuda",
         "url": "https://www.larepublica.co/economia/carf-advierte-que-la-ley-de-rescate-es-insuficiente-para-estabilizar-la-deuda-publica-4542960",
@@ -402,30 +423,23 @@
         "fecha_portada": "",
         "titulo_fuente": "Los ingresos por las remesas alcanzaron US$11.046 millones con corte a octubre",
         "capturado": "2026-11-28T04:30:24-05:00"
-      },
-      {
-        "titulo": "Centro Democrático plantea quitar el impuesto al patrimonio dentro de la Ley de Rescate",
-        "url": "https://www.larepublica.co/economia/el-centro-democratico-propone-eliminar-el-impuesto-al-patrimonio-en-ley-de-rescate-4535373",
-        "fecha_portada": "",
-        "titulo_fuente": "Centro Democrático propone eliminar el impuesto al patrimonio en Ley de Rescate",
-        "capturado": "2026-11-27T20:41:42-05:00"
-      },
-      {
-        "titulo": "Prosperidad Social encabezará plan para sacar de la pobreza a 3,6 millones de colombianos",
-        "url": "https://www.larepublica.co/economia/prosperidad-social-liderara-estrategia-para-sacar-a-3-6-millones-de-colombianos-de-la-pobreza-4535353",
-        "fecha_portada": "",
-        "titulo_fuente": "Prosperidad Social liderará estrategia para sacar a 3,6 millones de colombianos de la pobreza",
-        "capturado": "2026-11-27T20:41:42-05:00"
-      },
-      {
-        "titulo": "Aún no existen consensos frente a lo esencial en la Ley de Rescate Económico",
-        "url": "https://www.larepublica.co/economia/todavia-no-hay-acuerdos-sobre-lo-fundamental-en-la-ley-de-rescate-economico-4535462",
-        "fecha_portada": "",
-        "titulo_fuente": "Todavía no hay acuerdos sobre lo fundamental en la Ley de Rescate Económico",
-        "capturado": "2026-11-27T20:41:42-05:00"
       }
     ],
     "Bolsas": [
+      {
+        "titulo": "Saque provecho de que las compras de diciembre costarán menos por la baja del dólar en un año",
+        "url": "https://www.larepublica.co/finanzas/las-compras-decembrinas-seran-8-86-mas-baratas-por-la-caida-del-dolar-en-un-ano-4542677",
+        "fecha_portada": "09/12/2026",
+        "titulo_fuente": "Aproveche que las compras decembrinas serán más baratas por la caída del dólar en un año",
+        "capturado": "2026-12-09T07:58:50-05:00"
+      },
+      {
+        "titulo": "El valor del oro opera en un margen reducido antes de la decisión de la Reserva Federal",
+        "url": "https://www.larepublica.co/finanzas/el-precio-del-oro-cotiza-en-un-rango-estrecho-antes-de-la-decision-de-la-reserva-federal-4543061",
+        "fecha_portada": "",
+        "titulo_fuente": "El precio del oro cotiza en un rango estrecho antes de la decisión de la Reserva Federal",
+        "capturado": "2026-12-09T07:58:50-05:00"
+      },
       {
         "titulo": "Mercados de Europa ganan terreno a la vez que el descenso del crudo estimula el clima bursátil",
         "url": "https://www.larepublica.co/globoeconomia/bolsas-europeas-suben-mientras-la-bajada-del-petroleo-mejora-el-animo-del-mercado-4542817",
@@ -831,20 +845,6 @@
         "fecha_portada": "",
         "titulo_fuente": "Quiénes son los que ganan y quiénes pierden con el dólar cerca de $3.500",
         "capturado": "2026-11-21T06:50:50-05:00"
-      },
-      {
-        "titulo": "Grupo Argos informó la enajenación de más de 35 millones de acciones ordinarias de Cementos Argos",
-        "url": "https://www.larepublica.co/finanzas/grupo-argos-vendio-mas-de-35-millones-de-acciones-ordinarias-de-cementos-argos-4529626",
-        "fecha_portada": "",
-        "titulo_fuente": "Grupo Argos anunció venta de más de 35 millones de acciones ordinarias de Cementos Argos",
-        "capturado": "2026-11-20T17:43:57-05:00"
-      },
-      {
-        "titulo": "Wall Street va camino a registrar su peor semana desde 2020 con descensos de hasta 10%",
-        "url": "https://www.larepublica.co/finanzas/wall-street-se-encamina-a-su-peor-semana-desde-2020-con-caidas-de-hasta-10-4529334",
-        "fecha_portada": "",
-        "titulo_fuente": "Wall Street se encamina a su peor semana desde 2020 con caídas de hasta 10%",
-        "capturado": "2026-11-20T17:43:57-05:00"
       }
     ]
   }
