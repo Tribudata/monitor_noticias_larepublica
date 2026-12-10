@@ -1,9 +1,37 @@
 {
   "fuente": "https://www.larepublica.co/",
-  "actualizado": "2026-12-09T22:54:19-05:00",
-  "nuevos_en_esta_corrida": 8,
+  "actualizado": "2026-12-10T13:59:22-05:00",
+  "nuevos_en_esta_corrida": 4,
   "etiquetas": {
     "Hacienda": [
+      {
+        "titulo": "Fitch conservó la nota de Colombia en BB aunque alerta sobre el déficit fiscal y la deuda",
+        "url": "https://www.larepublica.co/economia/fitch-mantuvo-la-calificacion-de-colombia-en-bb-pero-advierte-por-deficit-fiscal-y-deuda-4544107",
+        "fecha_portada": "10/12/2026",
+        "titulo_fuente": "Fitch mantuvo la calificación de Colombia en BB, pero advierte por déficit fiscal y deuda",
+        "capturado": "2026-12-10T13:59:22-05:00"
+      },
+      {
+        "titulo": "El recaudo de impuestos de la Ocde llega a un récord histórico de 34,2 % del PIB",
+        "url": "https://www.larepublica.co/globoeconomia/los-ingresos-tributarios-de-la-ocde-alcanzan-un-maximo-historico-de-34-2-del-pib-4543856",
+        "fecha_portada": "",
+        "titulo_fuente": "Los ingresos tributarios de la Ocde alcanzan un máximo histórico de 34,2 % del PIB",
+        "capturado": "2026-12-10T13:59:22-05:00"
+      },
+      {
+        "titulo": "La disputa entre el Metro de Bogotá y la Contraloría por cuentas sobre el avance de obras",
+        "url": "https://www.larepublica.co/economia/este-es-el-rifirrafe-entre-el-metro-de-bogota-y-la-contraloria-por-el-avance-en-las-obras-4543813",
+        "fecha_portada": "",
+        "titulo_fuente": "El rifirrafe entre el Metro de Bogotá y la Contraloría por cuentas en avance de obras",
+        "capturado": "2026-12-10T13:59:22-05:00"
+      },
+      {
+        "titulo": "El fenómeno de El Niño empezaría a debilitarse a comienzos del año entrante",
+        "url": "https://www.larepublica.co/economia/el-fenomeno-de-el-nino-comenzaria-a-perder-fuerza-a-inicios-del-proximo-ano-4543798",
+        "fecha_portada": "",
+        "titulo_fuente": "El fenómeno de El Niño comenzaría a perder fuerza a inicios del próximo año",
+        "capturado": "2026-12-10T13:59:22-05:00"
+      },
       {
         "titulo": "Dane modificó datos de quienes ganan el mínimo y reportó baja de hasta 22,4%",
         "url": "https://www.larepublica.co/economia/dane-ajusto-las-cifras-de-quienes-ganan-el-minimo-y-reporto-una-caida-de-hasta-22-4-4543423",
@@ -395,34 +423,6 @@
         "fecha_portada": "",
         "titulo_fuente": "Con menos de tres semanas para discutir, aún no hay acuerdos claros en tributaria",
         "capturado": "2026-11-30T06:55:58-05:00"
-      },
-      {
-        "titulo": "Las bases macroeconómicas que ha recibido el nuevo gobierno de España",
-        "url": "https://www.larepublica.co/globoeconomia/los-fundamentales-macroeconomicos-que-hereda-el-nuevo-gobierno-espanol-4536318",
-        "fecha_portada": "",
-        "titulo_fuente": "Los fundamentales macroeconómicos que ha heredado el nuevo gobierno español",
-        "capturado": "2026-11-30T06:55:58-05:00"
-      },
-      {
-        "titulo": "Más de US$100 millones destinará el fondo público de Noruega a Colombia",
-        "url": "https://www.larepublica.co/economia/fondo-publico-de-noruega-invertira-mas-de-us-100-millones-en-colombia-4536335",
-        "fecha_portada": "29/11/2026",
-        "titulo_fuente": "Fondo público de Noruega invertirá más de US$100 millones en Colombia",
-        "capturado": "2026-11-29T21:16:25-05:00"
-      },
-      {
-        "titulo": "De La Espriella expresó respaldo a Abascal rumbo a las presidenciales en España",
-        "url": "https://www.larepublica.co/economia/de-la-espriella-manifesto-apoyo-a-abascal-para-las-presidenciales-en-espana-4536095",
-        "fecha_portada": "",
-        "titulo_fuente": "De La Espriella manifestó apoyo a Abascal para las presidenciales en España",
-        "capturado": "2026-11-28T12:50:19-05:00"
-      },
-      {
-        "titulo": "Presidenta de la Andi dio a conocer asuntos clave que trató con José Manuel Restrepo",
-        "url": "https://www.larepublica.co/economia/presidenta-de-la-andi-revelo-temas-clave-que-abordo-con-jose-manuel-restrepo-4536110",
-        "fecha_portada": "28/11/2026",
-        "titulo_fuente": "Presidenta de la Andi reveló temas clave que abordó con José Manuel Restrepo",
-        "capturado": "2026-11-28T12:50:19-05:00"
       }
     ],
     "Bolsas": [
