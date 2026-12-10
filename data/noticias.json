@@ -1,9 +1,37 @@
 {
   "fuente": "https://www.larepublica.co/",
-  "actualizado": "2026-12-09T07:58:50-05:00",
-  "nuevos_en_esta_corrida": 5,
+  "actualizado": "2026-12-09T22:54:19-05:00",
+  "nuevos_en_esta_corrida": 8,
   "etiquetas": {
     "Hacienda": [
+      {
+        "titulo": "Dane modificó datos de quienes ganan el mínimo y reportó baja de hasta 22,4%",
+        "url": "https://www.larepublica.co/economia/dane-ajusto-las-cifras-de-quienes-ganan-el-minimo-y-reporto-una-caida-de-hasta-22-4-4543423",
+        "fecha_portada": "09/12/2026",
+        "titulo_fuente": "Dane ajustó las cifras de quienes ganan el mínimo y reportó caída de hasta 22,4%",
+        "capturado": "2026-12-09T22:54:19-05:00"
+      },
+      {
+        "titulo": "Gobierno Nacional conservará los subsidios actuales al galón de diésel y al Soat para motocicletas",
+        "url": "https://www.larepublica.co/economia/gobierno-mantendra-subsidios-al-galon-del-diesel-y-al-soat-para-motos-4543280",
+        "fecha_portada": "",
+        "titulo_fuente": "Gobierno Nacional mantendrá los subsidios vigentes al galón del diésel y al Soat para motos",
+        "capturado": "2026-12-09T22:54:19-05:00"
+      },
+      {
+        "titulo": "Reserva Federal modifica la tasa de interés en 25 pbs y finalizará 2026 en el rango 4%-4,25%",
+        "url": "https://www.larepublica.co/globoeconomia/fed-ajusta-la-tasa-de-interes-en-25-pbs-y-cerrara-2026-en-rango-4-4-25-4543383",
+        "fecha_portada": "",
+        "titulo_fuente": "Reserva Federal ajusta la tasa de interés en 25 pbs. y cerrará 2026 en rango 4%-4,25%",
+        "capturado": "2026-12-09T22:54:19-05:00"
+      },
+      {
+        "titulo": "Contraloría informa retorno de $40.000 millones y advierte sobre déficit en pensiones",
+        "url": "https://www.larepublica.co/economia/contraloria-anuncia-devolucion-de-40-000-millones-y-alerta-por-deficit-en-pensiones-4543450",
+        "fecha_portada": "",
+        "titulo_fuente": "Contraloría anuncia devolución de $40.000 millones y alerta por déficit en pensiones",
+        "capturado": "2026-12-09T22:54:19-05:00"
+      },
       {
         "titulo": "Noviembre guiará la concertación del salario mínimo con una inflación anual del 6,62%",
         "url": "https://www.larepublica.co/economia/noviembre-y-su-inflacion-anual-de-6-62-marcan-pulso-del-salario-minimo-4542162",
@@ -395,37 +423,37 @@
         "fecha_portada": "28/11/2026",
         "titulo_fuente": "Presidenta de la Andi reveló temas clave que abordó con José Manuel Restrepo",
         "capturado": "2026-11-28T12:50:19-05:00"
-      },
-      {
-        "titulo": "Proyectamos duplicar recaudos y afianzar a Aguas de Bogotá como gestor ambiental",
-        "url": "https://www.larepublica.co/economia/esperamos-duplicar-ingresos-y-consolidar-a-aguas-de-bogota-como-un-gestor-ambiental-4535748",
-        "fecha_portada": "",
-        "titulo_fuente": "“Esperamos duplicar ingresos y consolidar a Aguas de Bogotá como un gestor ambiental\"",
-        "capturado": "2026-11-28T04:30:24-05:00"
-      },
-      {
-        "titulo": "El departamento del Atlántico invertirá más de $60 billones en 76 iniciativas para 2050",
-        "url": "https://www.larepublica.co/empresas/el-atlantico-ejecutara-mas-de-60-billones-en-76-proyectos-hacia-2050-4535721",
-        "fecha_portada": "",
-        "titulo_fuente": "El departamento del Atlántico ejecutará más de $60 billones en 76 proyectos hacia 2050",
-        "capturado": "2026-11-28T04:30:24-05:00"
-      },
-      {
-        "titulo": "Estudian la prefactibilidad del Tren de Cercanías del Caribe para promover la movilidad",
-        "url": "https://www.larepublica.co/economia/gobierno-estudia-la-prefactibilidad-del-tren-de-cercanias-del-caribe-para-impulsar-la-movilidad-4535783",
-        "fecha_portada": "28/11/2026",
-        "titulo_fuente": "Prefactibilidad del Tren de Cercanías del Caribe en estudios para impulsar movilidad",
-        "capturado": "2026-11-28T04:30:24-05:00"
-      },
-      {
-        "titulo": "La entrada de remesas llegó a US$11.046 millones al cierre de octubre",
-        "url": "https://www.larepublica.co/economia/los-ingresos-por-remesas-alcanzaron-us-11-046-millones-con-corte-a-octubre-4535912",
-        "fecha_portada": "",
-        "titulo_fuente": "Los ingresos por las remesas alcanzaron US$11.046 millones con corte a octubre",
-        "capturado": "2026-11-28T04:30:24-05:00"
       }
     ],
     "Bolsas": [
+      {
+        "titulo": "Bitcoin se repone tras la ola masiva de ventas y cotiza sobre US$50.000",
+        "url": "https://www.larepublica.co/globoeconomia/bitcoin-se-recupera-de-ola-de-ventas-y-se-cotiza-por-encima-de-us-50-000-4543324",
+        "fecha_portada": "09/12/2026",
+        "titulo_fuente": "Bitcoin se recupera de la ola masiva de ventas y se cotiza por encima de US$50.000",
+        "capturado": "2026-12-09T22:54:19-05:00"
+      },
+      {
+        "titulo": "El dólar baja $4,3 frente a la TRM del día y finaliza en $3.486,19 antes de la decisión de la FED",
+        "url": "https://www.larepublica.co/finanzas/precio-del-dolar-y-petroleo-hoy-9-de-diciembre-4543086",
+        "fecha_portada": "09/12/2026",
+        "titulo_fuente": "El dólar cae $4,3 frente a la TRM del día y cierra a $3.486,19 previo a decisión de la FED",
+        "capturado": "2026-12-09T22:54:19-05:00"
+      },
+      {
+        "titulo": "Parex Resources ingresó a la Bolsa de Colombia para expandir su base de inversionistas",
+        "url": "https://www.larepublica.co/finanzas/parex-resources-llego-a-la-bolsa-de-colombia-para-ampliar-su-base-de-inversionistas-4543239",
+        "fecha_portada": "09/12/2026",
+        "titulo_fuente": "Parex Resources llegó a la Bolsa de Colombia para ampliar su base de inversionistas",
+        "capturado": "2026-12-09T22:54:19-05:00"
+      },
+      {
+        "titulo": "Grupo Argos, ISA y Cibest, las acciones con mayor alza en la bolsa local durante la jornada",
+        "url": "https://www.larepublica.co/finanzas/el-grupo-argos-isa-y-cibest-fueron-las-acciones-mas-valorizadas-de-la-bolsa-local-4543513",
+        "fecha_portada": "09/12/2026",
+        "titulo_fuente": "Grupo Argos, ISA y Cibest, las acciones más valorizadas en la bolsa local durante la jornada",
+        "capturado": "2026-12-09T22:54:19-05:00"
+      },
       {
         "titulo": "Saque provecho de que las compras de diciembre costarán menos por la baja del dólar en un año",
         "url": "https://www.larepublica.co/finanzas/las-compras-decembrinas-seran-8-86-mas-baratas-por-la-caida-del-dolar-en-un-ano-4542677",
@@ -817,34 +845,6 @@
         "fecha_portada": "",
         "titulo_fuente": "El precio promedio del dólar cotiza $68,3 al alza y superó la barrera de los $3.500",
         "capturado": "2026-11-23T10:01:23-05:00"
-      },
-      {
-        "titulo": "El oro repunta por el ingreso de compradores después de la peor semana desde marzo",
-        "url": "https://www.larepublica.co/finanzas/precios-del-oro-23-de-noviembre-de-2026-4530537",
-        "fecha_portada": "",
-        "titulo_fuente": "El oro se recupera gracias a la entrada de compradores tras la peor semana desde marzo",
-        "capturado": "2026-11-23T10:01:23-05:00"
-      },
-      {
-        "titulo": "La baja de bitcoin a niveles de US$61.000 ahuyenta inversiones en ETF de criptos",
-        "url": "https://www.larepublica.co/globoeconomia/caida-de-bitcoin-a-niveles-de-us-61-000-espanta-inversiones-en-etf-de-criptos-4530692",
-        "fecha_portada": "23/11/2026",
-        "titulo_fuente": "Caída de bitcoin a niveles de US$61.000 espanta inversiones en ETF de criptos",
-        "capturado": "2026-11-23T10:01:23-05:00"
-      },
-      {
-        "titulo": "Futuros accionarios de EE.UU. suben luego de sugerencias de compra",
-        "url": "https://www.larepublica.co/finanzas/futuros-de-las-acciones-de-ee-uu-repuntan-tras-recomendaciones-de-compra-de-wall-street-4530677",
-        "fecha_portada": "23/11/2026",
-        "titulo_fuente": "Futuros de las acciones de EE.UU. repuntan tras recomendaciones de compra",
-        "capturado": "2026-11-23T10:01:23-05:00"
-      },
-      {
-        "titulo": "Quiénes se benefician y quiénes se perjudican con el dólar cercano a $3.500",
-        "url": "https://www.larepublica.co/finanzas/quienes-ganan-y-quienes-pierden-con-el-dolar-cerca-de-3-500-4529124",
-        "fecha_portada": "",
-        "titulo_fuente": "Quiénes son los que ganan y quiénes pierden con el dólar cerca de $3.500",
-        "capturado": "2026-11-21T06:50:50-05:00"
       }
     ]
   }
