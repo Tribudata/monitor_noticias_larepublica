@@ -1,9 +1,58 @@
 {
   "fuente": "https://www.larepublica.co/",
-  "actualizado": "2026-12-10T13:59:22-05:00",
-  "nuevos_en_esta_corrida": 4,
+  "actualizado": "2026-12-11T04:34:20-05:00",
+  "nuevos_en_esta_corrida": 11,
   "etiquetas": {
     "Hacienda": [
+      {
+        "titulo": "La tributación nacional sobre el PIB representa la segunda más reducida en la Ocde",
+        "url": "https://www.larepublica.co/globoeconomia/recaudo-tributario-nacional-frente-al-pib-es-el-segundo-mas-bajo-de-la-ocde-4544411",
+        "fecha_portada": "",
+        "titulo_fuente": "El recaudo tributario nacional frente al PIB es el segundo con cifra más baja de la Ocde",
+        "capturado": "2026-12-11T04:34:20-05:00"
+      },
+      {
+        "titulo": "Mi Casa en Bogotá incrementa las opciones para obtener vivienda y mejorar condiciones",
+        "url": "https://www.larepublica.co/economia/mi-casa-en-bogota-amplia-las-alternativas-para-acceder-a-vivienda-propia-y-mejorar-las-condiciones-4544401",
+        "fecha_portada": "",
+        "titulo_fuente": "Mi Casa en Bogotá amplía las alternativas para acceder a vivienda y mejorar condiciones",
+        "capturado": "2026-12-11T04:34:20-05:00"
+      },
+      {
+        "titulo": "Fitch confirmó la calificación de Colombia en BB, pero advirtió sobre la subida del déficit fiscal",
+        "url": "https://www.larepublica.co/economia/fitch-ratifico-la-nota-de-colombia-en-bb-aunque-alerto-por-el-aumento-del-deficit-fiscal-4544388",
+        "fecha_portada": "11/12/2026",
+        "titulo_fuente": "Fitch ratificó la nota de Colombia en BB, aunque alertó por el aumento del déficit fiscal",
+        "capturado": "2026-12-11T04:34:20-05:00"
+      },
+      {
+        "titulo": "Ley de Rescate se detiene debido a que no se ha publicado el texto avalado en primer debate",
+        "url": "https://www.larepublica.co/economia/ley-de-rescate-economico-se-frena-por-falta-de-publicacion-del-texto-aprobado-en-primer-debate-4544372",
+        "fecha_portada": "",
+        "titulo_fuente": "Ley de Rescate se frena por falta de publicación del texto que fue aprobado en primer debate",
+        "capturado": "2026-12-11T04:34:20-05:00"
+      },
+      {
+        "titulo": "Deuda externa sumó US$252.902 millones y alcanzó el 46% del PIB a septiembre",
+        "url": "https://www.larepublica.co/economia/deuda-externa-totalizo-us-252-902-millones-y-llego-a-46-del-pib-a-septiembre-4544371",
+        "fecha_portada": "10/12/2026",
+        "titulo_fuente": "Deuda externa totalizó US$252.902 millones y llegó a 46% del PIB a septiembre",
+        "capturado": "2026-12-11T04:34:20-05:00"
+      },
+      {
+        "titulo": "Cámara nombró a los ocho parlamentarios que encabezarán el debate de la Ley de Rescate",
+        "url": "https://www.larepublica.co/economia/camara-designo-a-los-ocho-congresistas-que-lideraran-el-segundo-debate-de-la-ley-de-rescate-economico-4544271",
+        "fecha_portada": "",
+        "titulo_fuente": "Cámara designó a los ocho congresistas que liderarán debate de la Ley de Rescate",
+        "capturado": "2026-12-11T04:34:20-05:00"
+      },
+      {
+        "titulo": "El ajuste mediante la Ley de Rescate Económico disminuiría la recaudación en $42 billones",
+        "url": "https://www.larepublica.co/economia/el-ajuste-con-la-ley-de-rescate-economico-se-habria-reducido-en-42-billones-4543197",
+        "fecha_portada": "10/12/2026",
+        "titulo_fuente": "El ajuste con la Ley de Rescate Económico reduciría recaudación en $42 billones",
+        "capturado": "2026-12-11T04:34:20-05:00"
+      },
       {
         "titulo": "Fitch conservó la nota de Colombia en BB aunque alerta sobre el déficit fiscal y la deuda",
         "url": "https://www.larepublica.co/economia/fitch-mantuvo-la-calificacion-de-colombia-en-bb-pero-advierte-por-deficit-fiscal-y-deuda-4544107",
@@ -374,58 +423,37 @@
         "fecha_portada": "",
         "titulo_fuente": "Ponentes de la ley de rescate trabajan en acuerdos para consolidar un texto común",
         "capturado": "2026-12-02T09:12:09-05:00"
-      },
-      {
-        "titulo": "Quienes devenguen $3,5 millones al mes no pagarán impuesto de renta",
-        "url": "https://www.larepublica.co/economia/no-habra-impuesto-de-renta-para-personas-que-ganen-3-5-millones-mensuales-4537095",
-        "fecha_portada": "",
-        "titulo_fuente": "\"No habrá impuesto de renta para personas que ganen $3,5 millones mensuales\"",
-        "capturado": "2026-11-30T19:34:12-05:00"
-      },
-      {
-        "titulo": "Empleados de Ecopetrol no estarían obligados al retiro forzoso a los 70 años",
-        "url": "https://www.larepublica.co/economia/los-trabajadores-de-ecopetrol-no-estarian-sujetos-a-la-edad-de-retiro-forzoso-de-70-anos-4536888",
-        "fecha_portada": "",
-        "titulo_fuente": "Los trabajadores de Ecopetrol no estarían sujetos a la edad de retiro forzoso de 70 años",
-        "capturado": "2026-11-30T19:34:12-05:00"
-      },
-      {
-        "titulo": "Cerca de siete de cada 10 ahorradores cuentan con un millón de pesos o menos",
-        "url": "https://www.larepublica.co/finanzas/casi-siete-de-cada-10-depositantes-tienen-ahorros-de-un-millon-de-pesos-o-menos-4536677",
-        "fecha_portada": "",
-        "titulo_fuente": "Casi siete de cada 10 depositantes tienen ahorros de un millón de pesos o menos",
-        "capturado": "2026-11-30T19:34:12-05:00"
-      },
-      {
-        "titulo": "La reforma tributaria pasaría a las plenarias de Senado y Cámara en sesiones extras",
-        "url": "https://www.larepublica.co/economia/reforma-tributaria-llegaria-a-las-plenarias-de-senado-y-camara-durante-sesiones-extras-4537184",
-        "fecha_portada": "",
-        "titulo_fuente": "Reforma tributaria llegaría a las plenarias de Senado y Cámara durante sesiones extras",
-        "capturado": "2026-11-30T19:34:12-05:00"
-      },
-      {
-        "titulo": "Compras de gas en el exterior fijaron un récord con el 43,4% del suministro nacional",
-        "url": "https://www.larepublica.co/economia/importaciones-de-gas-marcaron-record-representando-el-43-4-de-la-oferta-nacional-4537104",
-        "fecha_portada": "",
-        "titulo_fuente": "Importaciones de gas marcaron récord representando el 43,4% de la oferta nacional",
-        "capturado": "2026-11-30T19:34:12-05:00"
-      },
-      {
-        "titulo": "El costo de vida, la divisa y los elevados intereses tensionan la economía al terminar el año",
-        "url": "https://www.larepublica.co/economia/inflacion-dolar-y-altas-tasas-de-interes-presionan-la-economia-al-cierre-de-ano-4535830",
-        "fecha_portada": "",
-        "titulo_fuente": "La inflación, el dólar y las altas tasas de interés presionan la economía al cierre de año",
-        "capturado": "2026-11-30T06:55:58-05:00"
-      },
-      {
-        "titulo": "A menos de tres semanas de debate, todavía no hay consensos claros en lo tributario",
-        "url": "https://www.larepublica.co/economia/con-menos-de-tres-semanas-para-discutir-aun-no-hay-acuerdos-claros-en-tributaria-4535895",
-        "fecha_portada": "",
-        "titulo_fuente": "Con menos de tres semanas para discutir, aún no hay acuerdos claros en tributaria",
-        "capturado": "2026-11-30T06:55:58-05:00"
       }
     ],
     "Bolsas": [
+      {
+        "titulo": "CAF regresa a la Bolsa de Valores de Colombia luego de 17 años de su última emisión",
+        "url": "https://www.larepublica.co/finanzas/el-caf-volvio-a-la-bolsa-de-valores-de-colombia-tras-17-anos-desde-su-ultima-emision-4544403",
+        "fecha_portada": "11/12/2026",
+        "titulo_fuente": "El CAF está de regresó en la Bolsa de Valores de Colombia a 17 años de su última emisión",
+        "capturado": "2026-12-11T04:34:20-05:00"
+      },
+      {
+        "titulo": "Cibest y Ecopetrol resultaron los títulos más valorizados en la jornada de la bolsa local",
+        "url": "https://www.larepublica.co/finanzas/cibest-y-ecopetrol-fueron-las-acciones-mas-valorizadas-durante-la-jornada-de-la-bolsa-local-4544458",
+        "fecha_portada": "10/12/2026",
+        "titulo_fuente": "Cibest y Ecopetrol fueron las acciones más valorizadas durante la jornada de la bolsa local",
+        "capturado": "2026-12-11T04:34:20-05:00"
+      },
+      {
+        "titulo": "S&P 500 y Dow Jones bajan debido al incremento en las apuestas sobre subida de tasas de la Reserva Federal",
+        "url": "https://www.larepublica.co/finanzas/s-p-500-y-dow-jones-caen-por-aumento-de-apuestas-alzas-tasas-de-la-reserva-federal-4544068",
+        "fecha_portada": "",
+        "titulo_fuente": "S&P 500 y Dow Jones caen por el aumento de las apuestas de alza de tasas de la Reserva Federal",
+        "capturado": "2026-12-11T04:34:20-05:00"
+      },
+      {
+        "titulo": "Bbva Valores diseñó y colocó la segunda emisión de bono de RCI Colombia por $162.134 millones",
+        "url": "https://www.larepublica.co/finanzas/bbva-valores-estructuro-y-coloco-segunda-emision-de-bono-de-rci-colombia-por-162-134-millones-4544060",
+        "fecha_portada": "",
+        "titulo_fuente": "Bbva Valores estructuró y colocó segunda emisión de bono de RCI Colombia por $162.134 millones",
+        "capturado": "2026-12-11T04:34:20-05:00"
+      },
       {
         "titulo": "Bitcoin se repone tras la ola masiva de ventas y cotiza sobre US$50.000",
         "url": "https://www.larepublica.co/globoeconomia/bitcoin-se-recupera-de-ola-de-ventas-y-se-cotiza-por-encima-de-us-50-000-4543324",
@@ -817,34 +845,6 @@
         "fecha_portada": "",
         "titulo_fuente": "Bolsas asiáticas subieron hasta 8,99%, mientras Wall Street bajó por tecnológicas",
         "capturado": "2026-11-24T17:48:25-05:00"
-      },
-      {
-        "titulo": "J.P. Morgan halla opciones de inversión en bonos y activos reales para 2027",
-        "url": "https://www.larepublica.co/finanzas/j-p-morgan-ve-oportunidades-en-bonos-y-activos-reales-para-invertir-en-2027-4531679",
-        "fecha_portada": "",
-        "titulo_fuente": "J.P. Morgan ve oportunidades de inversión en bonos y activos reales para 2027",
-        "capturado": "2026-11-24T17:48:25-05:00"
-      },
-      {
-        "titulo": "Con el dólar a $3.506 viajar a Estados Unidos en Navidad cuesta $1,1 millón menos",
-        "url": "https://www.larepublica.co/finanzas/viajar-a-estados-unidos-esta-1-1-millon-mas-barato-con-el-dolar-cotizando-en-3-506-4531338",
-        "fecha_portada": "",
-        "titulo_fuente": "Viajar a Estados Unidos en Navidad está $1,1 millón más barato con el dólar en $3.506",
-        "capturado": "2026-11-24T07:41:34-05:00"
-      },
-      {
-        "titulo": "¿Conviene invertir en bolsa luego de sesiones de caídas en el S&P 500?",
-        "url": "https://www.larepublica.co/finanzas/es-buen-momento-para-invertir-en-bolsa-tras-siete-jornadas-consecutivas-de-perdidas-en-el-s-p-500-4530828",
-        "fecha_portada": "",
-        "titulo_fuente": "¿Es buen momento para invertir en bolsa tras jornadas de pérdidas en el S&P 500?",
-        "capturado": "2026-11-23T21:24:20-05:00"
-      },
-      {
-        "titulo": "La cotización promedio del dólar subió $68,3 y sobrepasó el límite de los $3.500",
-        "url": "https://www.larepublica.co/finanzas/precio-del-dolar-y-petroleo-hoy-23-de-noviembre-4530545",
-        "fecha_portada": "",
-        "titulo_fuente": "El precio promedio del dólar cotiza $68,3 al alza y superó la barrera de los $3.500",
-        "capturado": "2026-11-23T10:01:23-05:00"
       }
     ]
   }
