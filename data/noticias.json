@@ -1,9 +1,44 @@
 {
   "fuente": "https://www.larepublica.co/",
-  "actualizado": "2026-12-11T04:34:20-05:00",
-  "nuevos_en_esta_corrida": 11,
+  "actualizado": "2026-12-11T21:55:44-05:00",
+  "nuevos_en_esta_corrida": 9,
   "etiquetas": {
     "Hacienda": [
+      {
+        "titulo": "Luego de confirmarse calificación de Fitch, Gobierno afirma que es esencial la Ley de Rescate",
+        "url": "https://www.larepublica.co/economia/tras-ratificarse-nota-de-fitch-gobierno-dice-que-es-indispensable-la-ley-de-rescate-4545047",
+        "fecha_portada": "",
+        "titulo_fuente": "Tras ratificarse nota de Fitch, Gobierno dice que es indispensable la Ley de Rescate",
+        "capturado": "2026-12-11T21:55:44-05:00"
+      },
+      {
+        "titulo": "Los ítems atados al mínimo registraron una inflación acumulada de 9,5% hasta noviembre",
+        "url": "https://www.larepublica.co/economia/los-rubros-indexados-al-salario-minimo-acumularon-una-inflacion-de-9-5-a-noviembre-4544736",
+        "fecha_portada": "11/12/2026",
+        "titulo_fuente": "Los rubros indexados al mínimo acumularon una inflación de 9,5% hasta noviembre",
+        "capturado": "2026-12-11T21:55:44-05:00"
+      },
+      {
+        "titulo": "MinVivienda lanza nueva postulación habitacional para los afectados por el terremoto",
+        "url": "https://www.larepublica.co/economia/minvivienda-abre-nueva-convocatoria-para-viviendas-de-damnificados-por-terremoto-4545060",
+        "fecha_portada": "11/12/2026",
+        "titulo_fuente": "MinVivienda abre nueva convocatoria para viviendas de damnificados por terremoto",
+        "capturado": "2026-12-11T21:55:44-05:00"
+      },
+      {
+        "titulo": "El viceministro de Hacienda afirma que las crisis fiscales no se avisan y son crueles",
+        "url": "https://www.larepublica.co/economia/las-crisis-fiscales-no-se-anuncian-y-son-crueles-viceministro-de-hacienda-4544996",
+        "fecha_portada": "",
+        "titulo_fuente": "\"Las crisis fiscales no se anuncian y son crueles\", viceministro de Hacienda",
+        "capturado": "2026-12-11T21:55:44-05:00"
+      },
+      {
+        "titulo": "Advierten sobre un eventual beneficio tributario al sector financiero en la Ley de Rescate",
+        "url": "https://www.larepublica.co/economia/alertan-por-posible-beneficio-tributario-al-sector-financiero-en-la-ley-de-rescate-4544779",
+        "fecha_portada": "",
+        "titulo_fuente": "Alertan por posible beneficio tributario al sector financiero en la Ley de Rescate",
+        "capturado": "2026-12-11T21:55:44-05:00"
+      },
       {
         "titulo": "La tributación nacional sobre el PIB representa la segunda más reducida en la Ocde",
         "url": "https://www.larepublica.co/globoeconomia/recaudo-tributario-nacional-frente-al-pib-es-el-segundo-mas-bajo-de-la-ocde-4544411",
@@ -388,44 +423,37 @@
         "fecha_portada": "02/12/2026",
         "titulo_fuente": "Alza del salario mínimo representó al Estado un gasto mayor cercano a $7,5 billones",
         "capturado": "2026-12-02T09:12:09-05:00"
-      },
-      {
-        "titulo": "Según la Andi, subir la renta empresarial al 40% restaría competitividad",
-        "url": "https://www.larepublica.co/economia/andi-advierte-que-subir-renta-empresarial-a-40-restaria-competitividad-4538450",
-        "fecha_portada": "",
-        "titulo_fuente": "Andi dice que subir renta empresarial a 40% restaría competitividad",
-        "capturado": "2026-12-02T09:12:09-05:00"
-      },
-      {
-        "titulo": "Siete de cada 10 compañías respaldan el programa del Gobierno de Obras por Impuestos",
-        "url": "https://www.larepublica.co/economia/el-70-de-las-empresas-afirma-que-obras-por-impuestos-permite-ejecutar-mejores-proyectos-4538439",
-        "fecha_portada": "",
-        "titulo_fuente": "Siete de cada 10 empresas apoya el programa del Gobierno de Obras por Impuestos",
-        "capturado": "2026-12-02T09:12:09-05:00"
-      },
-      {
-        "titulo": "Gobierno y ponentes suspenden reunión y no se radicará ponencia de Ley de Rescate Económico",
-        "url": "https://www.larepublica.co/economia/gobierno-y-ponentes-levantan-reunion-y-no-habra-ponencia-de-ley-de-rescate-4538364",
-        "fecha_portada": "01/12/2026",
-        "titulo_fuente": "Gobierno y ponentes levantan reunión y no habrá ponencia de Ley de Rescate Económico",
-        "capturado": "2026-12-02T09:12:09-05:00"
-      },
-      {
-        "titulo": "El Gobierno dialogó con el Congreso para lograr acuerdos sobre la Ley de Rescate Económico",
-        "url": "https://www.larepublica.co/economia/gobierno-converso-con-el-congreso-para-lograr-acuerdos-sobre-la-ley-de-rescate-economico-4538394",
-        "fecha_portada": "",
-        "titulo_fuente": "Gobierno conversó con el Congreso para acuerdos sobre la Ley de Rescate Económico",
-        "capturado": "2026-12-02T09:12:09-05:00"
-      },
-      {
-        "titulo": "Ponentes de la ley de rescate negocian acuerdos para definir un texto común",
-        "url": "https://www.larepublica.co/economia/ponentes-de-la-ley-de-rescate-economico-trabajan-en-acuerdos-para-consolidar-un-texto-comun-4538254",
-        "fecha_portada": "",
-        "titulo_fuente": "Ponentes de la ley de rescate trabajan en acuerdos para consolidar un texto común",
-        "capturado": "2026-12-02T09:12:09-05:00"
       }
     ],
     "Bolsas": [
+      {
+        "titulo": "La cotización del dólar finalizó la sesión $26 abajo luego de revelarse la inflación de EE.UU.",
+        "url": "https://www.larepublica.co/finanzas/precio-del-dolar-y-petroleo-hoy-11-de-diciembre-4544717",
+        "fecha_portada": "11/12/2026",
+        "titulo_fuente": "El precio del dólar cerró la jornada $26 a la baja tras conocerse la inflación de EE.UU.",
+        "capturado": "2026-12-11T21:55:44-05:00"
+      },
+      {
+        "titulo": "Bitcoin vuelve a valores de US$46.000 frente a una ola de ventas por liquidez",
+        "url": "https://www.larepublica.co/globoeconomia/bitcoin-retoma-niveles-de-us-46-000-ante-una-oleada-de-ventas-por-liquidez-4544931",
+        "fecha_portada": "",
+        "titulo_fuente": "Bitcoin retoma niveles de US$46.000 ante una oleada de ventas por liquidez",
+        "capturado": "2026-12-11T21:55:44-05:00"
+      },
+      {
+        "titulo": "TES encabezan alternativas de inversión hacia 2027 si el salario mínimo y la Ley de Rescate respaldan",
+        "url": "https://www.larepublica.co/finanzas/tes-lideran-opciones-de-inversion-para-2027-si-salario-minimo-y-ley-de-rescate-acompanan-4545195",
+        "fecha_portada": "11/12/2026",
+        "titulo_fuente": "TES lideran opciones de inversión para 2027 si salario mínimo y Ley de Rescate acompañan",
+        "capturado": "2026-12-11T21:55:44-05:00"
+      },
+      {
+        "titulo": "Nutresa encabeza las ganancias nacionales y las plazas internacionales varían entre IA y tasas",
+        "url": "https://www.larepublica.co/finanzas/nutresa-lidera-las-alzas-locales-y-los-mercados-globales-oscilan-entre-ia-y-tasas-4545185",
+        "fecha_portada": "",
+        "titulo_fuente": "Nutresa lidera las alzas locales y los mercados globales oscilan entre IA y tasas",
+        "capturado": "2026-12-11T21:55:44-05:00"
+      },
       {
         "titulo": "CAF regresa a la Bolsa de Valores de Colombia luego de 17 años de su última emisión",
         "url": "https://www.larepublica.co/finanzas/el-caf-volvio-a-la-bolsa-de-valores-de-colombia-tras-17-anos-desde-su-ultima-emision-4544403",
@@ -816,34 +844,6 @@
         "url": "https://www.larepublica.co/finanzas/las-casas-de-cambio-venden-el-dolar-en-promedio-58-90-por-debajo-de-la-trm-4532026",
         "fecha_portada": "24/11/2026",
         "titulo_fuente": "Así está el precio de compra y venta del dólar en las casas de cambio tras alza",
-        "capturado": "2026-11-24T17:48:25-05:00"
-      },
-      {
-        "titulo": "El valor del dólar roza los $3.600 tras finalizar $84 sobre la TRM",
-        "url": "https://www.larepublica.co/finanzas/precio-del-dolar-y-petroleo-hoy-24-de-noviembre-4531599",
-        "fecha_portada": "",
-        "titulo_fuente": "El precio del dólar se acerca a la línea de los $3.600 luego de cerrar $84 por encima de la TRM",
-        "capturado": "2026-11-24T17:48:25-05:00"
-      },
-      {
-        "titulo": "El valor del euro se fija en $3.862,30, ha incrementado $225,34 en una semana, un 6,20% al alza",
-        "url": "https://www.larepublica.co/finanzas/precio-del-euro-el-24-de-noviembre-de-2026-4531928",
-        "fecha_portada": "",
-        "titulo_fuente": "El precio del euro se ubica en $3.862,30, ha subido $225,34 en una semana, 6,20% de alza",
-        "capturado": "2026-11-24T17:48:25-05:00"
-      },
-      {
-        "titulo": "La transacción de dólares en plataformas digitales vale entre $3.590 y hasta $3.677",
-        "url": "https://www.larepublica.co/finanzas/comprar-dolares-por-billeteras-digitales-puede-costar-hasta-3-677-4532054",
-        "fecha_portada": "24/11/2026",
-        "titulo_fuente": "La compra y venta de dólares por plataformas digitales cuesta entre $3.590 y hasta $3.677",
-        "capturado": "2026-11-24T17:48:25-05:00"
-      },
-      {
-        "titulo": "Mercados asiáticos ganaron hasta 8,99%, mientras Wall Street cayó por tecnológicas",
-        "url": "https://www.larepublica.co/finanzas/las-bolsas-asiaticas-subieron-hasta-8-99-mientras-wall-street-retrocedio-por-tecnologicas-4532072",
-        "fecha_portada": "",
-        "titulo_fuente": "Bolsas asiáticas subieron hasta 8,99%, mientras Wall Street bajó por tecnológicas",
         "capturado": "2026-11-24T17:48:25-05:00"
       }
     ]
