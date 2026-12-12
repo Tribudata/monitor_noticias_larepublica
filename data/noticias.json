@@ -1,9 +1,23 @@
 {
   "fuente": "https://www.larepublica.co/",
-  "actualizado": "2026-12-11T21:55:44-05:00",
-  "nuevos_en_esta_corrida": 9,
+  "actualizado": "2026-12-12T12:28:57-05:00",
+  "nuevos_en_esta_corrida": 4,
   "etiquetas": {
     "Hacienda": [
+      {
+        "titulo": "Augusto Beltrán asume la presidencia de Fedegán tras la partida de José Félix Lafaurie del gremio",
+        "url": "https://www.larepublica.co/economia/augusto-beltran-llega-a-fedegan-tras-la-salida-de-jose-felix-lafaurie-del-gremio-4545281",
+        "fecha_portada": "12/12/2026",
+        "titulo_fuente": "Augusto Beltrán llega a presidir Fedegán tras la salida de José Félix Lafaurie del gremio",
+        "capturado": "2026-12-12T12:28:57-05:00"
+      },
+      {
+        "titulo": "Montería pone en marcha Businú, el primer sistema de transporte público fluvial del país",
+        "url": "https://www.larepublica.co/economia/monteria-pone-en-funcionamiento-businu-el-primer-sistema-de-transporte-publico-fluvial-del-pais-4545665",
+        "fecha_portada": "12/12/2026",
+        "titulo_fuente": "Montería pone en funcionamiento Businú, el primer sistema de transporte público fluvial del país",
+        "capturado": "2026-12-12T12:28:57-05:00"
+      },
       {
         "titulo": "Luego de confirmarse calificación de Fitch, Gobierno afirma que es esencial la Ley de Rescate",
         "url": "https://www.larepublica.co/economia/tras-ratificarse-nota-de-fitch-gobierno-dice-que-es-indispensable-la-ley-de-rescate-4545047",
@@ -409,23 +423,23 @@
         "fecha_portada": "",
         "titulo_fuente": "Colombia llegaría a un déficit del PIB de hasta 9,4% para 2027 si no se logra ajuste fiscal",
         "capturado": "2026-12-02T09:12:09-05:00"
-      },
-      {
-        "titulo": "Los ocho cisnes negros de Saxo Bank con impacto en la economía el próximo año",
-        "url": "https://www.larepublica.co/globoeconomia/los-ocho-cisnes-negros-de-saxo-bank-sobre-la-economia-para-el-proximo-ano-4538509",
-        "fecha_portada": "02/12/2026",
-        "titulo_fuente": "Los ocho cisnes negros de Saxo Bank que tendrían efectos sobre la economía para el próximo año",
-        "capturado": "2026-12-02T09:12:09-05:00"
-      },
-      {
-        "titulo": "Subida del salario mínimo implicó para el Estado un gasto mayor cercano a $7,5 billones",
-        "url": "https://www.larepublica.co/economia/alza-del-salario-minimo-represento-al-estado-un-costo-cercano-a-7-5-billones-en-mayores-gastos-4538435",
-        "fecha_portada": "02/12/2026",
-        "titulo_fuente": "Alza del salario mínimo representó al Estado un gasto mayor cercano a $7,5 billones",
-        "capturado": "2026-12-02T09:12:09-05:00"
       }
     ],
     "Bolsas": [
+      {
+        "titulo": "Colombia está entre los mercados principales para ARQ y el volumen subió 280%",
+        "url": "https://www.larepublica.co/finanzas/benjamin-sanchez-director-de-operaciones-de-arq-colombia-hablo-sobre-el-cambio-de-divisas-4544159",
+        "fecha_portada": "",
+        "titulo_fuente": "\"Colombia es uno de los mercados líderes para ARQ, el volumen ha crecido 280%\"",
+        "capturado": "2026-12-12T12:28:57-05:00"
+      },
+      {
+        "titulo": "¿De qué forma se puede invertir en bitcoin durante la baja del precio del criptoactivo?",
+        "url": "https://www.larepublica.co/finanzas/como-se-puede-invertir-en-bitcoin-en-medio-de-la-caida-del-precio-del-criptoactivo-4544871",
+        "fecha_portada": "",
+        "titulo_fuente": "¿Cómo se puede invertir en bitcoin en medio de la caída del precio del criptoactivo?",
+        "capturado": "2026-12-12T12:28:57-05:00"
+      },
       {
         "titulo": "La cotización del dólar finalizó la sesión $26 abajo luego de revelarse la inflación de EE.UU.",
         "url": "https://www.larepublica.co/finanzas/precio-del-dolar-y-petroleo-hoy-11-de-diciembre-4544717",
@@ -831,20 +845,6 @@
         "fecha_portada": "",
         "titulo_fuente": "Las 10 razones que están detrás del alza de $130 del dólar en las últimas dos jornadas",
         "capturado": "2026-11-25T00:05:32-05:00"
-      },
-      {
-        "titulo": "Mineros autorizó dividendo extraordinario de US$58,1 millones, correspondiente a US$0,20 por acción",
-        "url": "https://www.larepublica.co/finanzas/mineros-aprobo-dividendo-extraordinario-por-us-58-1-millones-equivale-a-us-0-20-por-accion-4532758",
-        "fecha_portada": "",
-        "titulo_fuente": "Mineros aprobó dividendo extraordinario por US$58,1 millones, equivale a US$0,20 por acción",
-        "capturado": "2026-11-25T00:05:32-05:00"
-      },
-      {
-        "titulo": "Así cotiza la compra y venta del dólar en casas de cambio luego del incremento",
-        "url": "https://www.larepublica.co/finanzas/las-casas-de-cambio-venden-el-dolar-en-promedio-58-90-por-debajo-de-la-trm-4532026",
-        "fecha_portada": "24/11/2026",
-        "titulo_fuente": "Así está el precio de compra y venta del dólar en las casas de cambio tras alza",
-        "capturado": "2026-11-24T17:48:25-05:00"
       }
     ]
   }
