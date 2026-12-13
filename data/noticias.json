@@ -1,9 +1,23 @@
 {
   "fuente": "https://www.larepublica.co/",
-  "actualizado": "2026-12-12T12:28:57-05:00",
-  "nuevos_en_esta_corrida": 4,
+  "actualizado": "2026-12-13T01:59:19-05:00",
+  "nuevos_en_esta_corrida": 2,
   "etiquetas": {
     "Hacienda": [
+      {
+        "titulo": "Nueva York, San Francisco, Zúrich y Singapur son las urbes con los alquileres más altos",
+        "url": "https://www.larepublica.co/alta-gerencia/nueva-york-zurich-y-singapur-las-ciudades-con-los-arriendos-mas-caros-en-el-mundo-4545632",
+        "fecha_portada": "",
+        "titulo_fuente": "Nueva York, Sann Francisco, Zúrich y Singapur, las ciudades con los arriendos más caros",
+        "capturado": "2026-12-13T01:59:19-05:00"
+      },
+      {
+        "titulo": "León XIV consideraría viajar a Colombia en su siguiente recorrido por América del Sur",
+        "url": "https://www.larepublica.co/globoeconomia/leon-xiv-contemplaria-visitar-colombia-en-una-proxima-gira-por-sudamerica-4545781",
+        "fecha_portada": "",
+        "titulo_fuente": "León XIV contemplaría visitar Colombia en una próxima gira por Sudamérica",
+        "capturado": "2026-12-13T01:59:19-05:00"
+      },
       {
         "titulo": "Augusto Beltrán asume la presidencia de Fedegán tras la partida de José Félix Lafaurie del gremio",
         "url": "https://www.larepublica.co/economia/augusto-beltran-llega-a-fedegan-tras-la-salida-de-jose-felix-lafaurie-del-gremio-4545281",
@@ -408,20 +422,6 @@
         "url": "https://www.larepublica.co/economia/con-alza-a-40-colombia-tendria-la-segunda-tarifa-de-renta-corporativa-mas-alta-de-mundo-4538821",
         "fecha_portada": "",
         "titulo_fuente": "Con alza a 40%, Colombia tendría la segunda tarifa de renta corporativa más alta",
-        "capturado": "2026-12-02T09:12:09-05:00"
-      },
-      {
-        "titulo": "Impuestos que sufrirán cambios tras la ponencia de la Ley de Rescate Fiscal",
-        "url": "https://www.larepublica.co/economia/los-impuestos-que-cambiaran-con-la-ponencia-de-la-ley-de-rescate-fiscal-4537805",
-        "fecha_portada": "",
-        "titulo_fuente": "Los impuestos que tendrán cambios con la ponencia de la Ley de Rescate Fiscal",
-        "capturado": "2026-12-02T09:12:09-05:00"
-      },
-      {
-        "titulo": "Sin ajuste fiscal, el déficit del PIB en Colombia llegaría al 9,4% en 2027",
-        "url": "https://www.larepublica.co/economia/sin-ajuste-fiscal-colombia-llegaria-a-un-deficit-del-pib-de-9-4-para-2027-4538415",
-        "fecha_portada": "",
-        "titulo_fuente": "Colombia llegaría a un déficit del PIB de hasta 9,4% para 2027 si no se logra ajuste fiscal",
         "capturado": "2026-12-02T09:12:09-05:00"
       }
     ],
