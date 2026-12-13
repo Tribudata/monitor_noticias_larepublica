@@ -1,9 +1,16 @@
 {
   "fuente": "https://www.larepublica.co/",
-  "actualizado": "2026-12-13T01:59:19-05:00",
-  "nuevos_en_esta_corrida": 2,
+  "actualizado": "2026-12-13T17:35:31-05:00",
+  "nuevos_en_esta_corrida": 1,
   "etiquetas": {
     "Hacienda": [
+      {
+        "titulo": "Sugerencias de los tributaristas del Icdt para modificar la Ley de Rescate",
+        "url": "https://www.larepublica.co/economia/las-propuestas-de-los-tributaristas-del-icdt-para-ajustar-la-ley-de-rescate-economico-4545872",
+        "fecha_portada": "",
+        "titulo_fuente": "Las propuestas de los tributaristas del Icdt para ajustar la Ley de Rescate",
+        "capturado": "2026-12-13T17:35:31-05:00"
+      },
       {
         "titulo": "Nueva York, San Francisco, Zúrich y Singapur son las urbes con los alquileres más altos",
         "url": "https://www.larepublica.co/alta-gerencia/nueva-york-zurich-y-singapur-las-ciudades-con-los-arriendos-mas-caros-en-el-mundo-4545632",
@@ -416,13 +423,6 @@
         "fecha_portada": "03/12/2026",
         "titulo_fuente": "Se quita IVA a la canasta, pero gravan otros bienes con la ponencia",
         "capturado": "2026-12-04T04:02:09-05:00"
-      },
-      {
-        "titulo": "Con un alza al 40%, Colombia tendría la segunda tarifa de renta empresarial más alta",
-        "url": "https://www.larepublica.co/economia/con-alza-a-40-colombia-tendria-la-segunda-tarifa-de-renta-corporativa-mas-alta-de-mundo-4538821",
-        "fecha_portada": "",
-        "titulo_fuente": "Con alza a 40%, Colombia tendría la segunda tarifa de renta corporativa más alta",
-        "capturado": "2026-12-02T09:12:09-05:00"
       }
     ],
     "Bolsas": [
