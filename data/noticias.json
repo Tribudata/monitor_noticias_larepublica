@@ -1,9 +1,65 @@
 {
   "fuente": "https://www.larepublica.co/",
-  "actualizado": "2026-12-15T02:47:46-05:00",
-  "nuevos_en_esta_corrida": 7,
+  "actualizado": "2026-12-15T22:15:40-05:00",
+  "nuevos_en_esta_corrida": 12,
   "etiquetas": {
     "Hacienda": [
+      {
+        "titulo": "Incremento del sueldo mínimo se pactó en 10,10% para 2027 y alcanzará $1.927.746",
+        "url": "https://www.larepublica.co/economia/salario-minimo-en-colombia-subira-un-10-10-para-2027-y-llegara-a-1-927-746-4547429",
+        "fecha_portada": "15/12/2026",
+        "titulo_fuente": "Alza del salario mínimo se acordó en 10,10% para 2027 y llegará a $1.927.746",
+        "capturado": "2026-12-15T22:15:40-05:00"
+      },
+      {
+        "titulo": "Tras nuevo aumento de 10,1% al mínimo, el salario integral asciende a $25 millones",
+        "url": "https://www.larepublica.co/economia/con-nuevo-incremento-de-10-1-al-minimo-el-salario-integral-queda-de-25-millones-4547507",
+        "fecha_portada": "",
+        "titulo_fuente": "Con nuevo incremento de 10,1% al mínimo, el salario integral queda de $25 millones",
+        "capturado": "2026-12-15T22:15:40-05:00"
+      },
+      {
+        "titulo": "Central Unitaria de Trabajadores se retira del pacto sobre el salario mínimo",
+        "url": "https://www.larepublica.co/economia/cut-y-cpc-se-apartan-del-acuerdo-sobre-el-aumento-del-salario-minimo-4547496",
+        "fecha_portada": "15/12/2026",
+        "titulo_fuente": "Central Unitaria de Trabajadores se aparta del acuerdo sobre salario mínimo",
+        "capturado": "2026-12-15T22:15:40-05:00"
+      },
+      {
+        "titulo": "Gobierno lanza el Plan de Destrabe para agilizar trámites y facilitar la inversión",
+        "url": "https://www.larepublica.co/economia/gobierno-presenta-el-plan-de-destrabe-para-poder-agilizar-tramites-y-facilitar-la-inversion-4547193",
+        "fecha_portada": "15/12/2026",
+        "titulo_fuente": "Gobierno presenta el Plan de Destrabe para poder agilizar trámites y facilitar la inversión",
+        "capturado": "2026-12-15T22:15:40-05:00"
+      },
+      {
+        "titulo": "El gasto pensional por elevar el salario mínimo ascendería a $61 billones en 30 años",
+        "url": "https://www.larepublica.co/economia/el-costo-pensional-de-subir-el-salario-minimo-seria-de-61-billones-en-30-anos-4547313",
+        "fecha_portada": "",
+        "titulo_fuente": "El costo pensional de aumentar el salario mínimo ascendería a $61 billones en 30 años",
+        "capturado": "2026-12-15T22:15:40-05:00"
+      },
+      {
+        "titulo": "Escenario en Colombia ante el incremento superior a 10% del salario mínimo para 2027",
+        "url": "https://www.larepublica.co/economia/panorama-en-colombia-de-cara-al-aumento-de-mas-de-10-del-salario-minimo-para-2027-4547982",
+        "fecha_portada": "15/12/2026",
+        "titulo_fuente": "Panorama en Colombia de cara al aumento de más de 10% del salario mínimo para 2027",
+        "capturado": "2026-12-15T22:15:40-05:00"
+      },
+      {
+        "titulo": "Pequeñas y medianas cervecerías plantean impuesto por escalas de $55 en la tributaria",
+        "url": "https://www.larepublica.co/economia/pequenas-y-medianas-cervecerias-proponen-impuesto-escalonado-de-55-en-la-tributaria-en-el-congreso-con-la-ley-de-rescate-4547685",
+        "fecha_portada": "",
+        "titulo_fuente": "Pequeñas y medianas cervecerías proponen impuesto escalonado de $55 en la tributaria",
+        "capturado": "2026-12-15T22:15:40-05:00"
+      },
+      {
+        "titulo": "Fenalco solicita revisar los impuestos a la cerveza y a las bebidas azucaradas",
+        "url": "https://www.larepublica.co/economia/fenalco-pide-revisar-los-impuestos-a-la-cerveza-y-a-las-bebidas-azucaradas-4547358",
+        "fecha_portada": "",
+        "titulo_fuente": "Fenalco pide revisar los impuestos a la cerveza y a las bebidas azucaradas",
+        "capturado": "2026-12-15T22:15:40-05:00"
+      },
       {
         "titulo": "Acuerdo se abre camino con el paso de la Ley de Rescate a segundo debate",
         "url": "https://www.larepublica.co/economia/ley-de-rescate-llega-a-segundo-debate-con-40-billones-menos-en-recaudacion-4546782",
@@ -367,65 +423,37 @@
         "fecha_portada": "",
         "titulo_fuente": "El presidente Abelardo de la Espriella declaró insubsistente a subgerente de EnTerritorio",
         "capturado": "2026-12-04T20:05:52-05:00"
-      },
-      {
-        "titulo": "El Gobierno evaluará contratos públicos mayores a $3.500 millones desde enero de 2027",
-        "url": "https://www.larepublica.co/economia/gobierno-revisara-contratos-estatales-superiores-a-3-500-millones-desde-enero-de-2027-4540784",
-        "fecha_portada": "04/12/2026",
-        "titulo_fuente": "Gobierno revisará contratos estatales superiores a $3.500 millones desde enero de 2027",
-        "capturado": "2026-12-04T20:05:52-05:00"
-      },
-      {
-        "titulo": "Plantean nuevas normas para reasignar afiliados de las EPS que salgan del sistema de salud",
-        "url": "https://www.larepublica.co/economia/se-propone-nuevas-reglas-para-distribuir-usuarios-de-las-eps-que-salgan-del-sistema-de-salud-4540993",
-        "fecha_portada": "04/12/2026",
-        "titulo_fuente": "Se proponen nuevas reglas para distribuir usuarios de las EPS que salgan del sistema de salud",
-        "capturado": "2026-12-04T20:05:52-05:00"
-      },
-      {
-        "titulo": "Ocde estima PIB del grupo en 1,9% para 2026 y el de Colombia llegaría al 2%",
-        "url": "https://www.larepublica.co/globoeconomia/ocde-ve-pib-del-bloque-en-1-9-en-2026-mientras-colombia-alcanzaria-2-4540381",
-        "fecha_portada": "",
-        "titulo_fuente": "Ocde ve PIB del bloque en 1,9% en 2026 mientras que el de Colombia alcanzaría 2%",
-        "capturado": "2026-12-04T13:10:28-05:00"
-      },
-      {
-        "titulo": "Foro Económico Mundial respaldó proponerle la presidencia a Christine Lagarde",
-        "url": "https://www.larepublica.co/globoeconomia/foro-economico-mundial-voto-a-favor-de-ofrecer-presidencia-a-christine-lagarde-4540973",
-        "fecha_portada": "",
-        "titulo_fuente": "Foro Económico Mundial votó a favor de ofrecerle la presidencia a Christine Lagarde",
-        "capturado": "2026-12-04T13:10:28-05:00"
-      },
-      {
-        "titulo": "MiTrabajo.com abre alrededor de 5.900 empleos al mes utilizando tecnología",
-        "url": "https://www.larepublica.co/economia/mitrabajo-com-genera-cerca-de-5-900-vacantes-laborales-al-mes-mediante-tecnologia-4540906",
-        "fecha_portada": "04/12/2026",
-        "titulo_fuente": "MiTrabajo.com genera cerca de 5.900 vacantes laborales al mes mediante tecnología",
-        "capturado": "2026-12-04T13:10:28-05:00"
-      },
-      {
-        "titulo": "Ley de Rescate Fiscal conserva beneficios impositivos e incrementa cargas a empleados formales",
-        "url": "https://www.larepublica.co/economia/ley-de-rescate-fiscal-mantiene-beneficios-tributarios-y-aumenta-cargas-a-trabajadores-formales-4540851",
-        "fecha_portada": "",
-        "titulo_fuente": "Ley de Rescate Fiscal mantiene beneficios tributarios y aumenta cargas a trabajadores formales",
-        "capturado": "2026-12-04T13:10:28-05:00"
-      },
-      {
-        "titulo": "Proyecto tributario plantea subir progresivamente el diésel en $465 al mes",
-        "url": "https://www.larepublica.co/economia/reforma-tributaria-propone-aumentar-gradualmente-el-precio-del-diesel-en-465-mensuales-4539874",
-        "fecha_portada": "04/12/2026",
-        "titulo_fuente": "Reforma tributaria propone gradualmente precio del diésel en $465 mensuales",
-        "capturado": "2026-12-04T04:02:09-05:00"
-      },
-      {
-        "titulo": "Usuarios de eléctricos e híbridos en aprietos por la nueva Ley de Rescate Económico",
-        "url": "https://www.larepublica.co/empresas/clientes-de-electricos-e-hibridos-estan-en-jaque-por-la-nueva-ley-de-rescate-economico-4540324",
-        "fecha_portada": "04/12/2026",
-        "titulo_fuente": "Clientes de eléctricos e híbridos están en jaque por la nueva Ley de Rescate Económico",
-        "capturado": "2026-12-04T04:02:09-05:00"
       }
     ],
     "Bolsas": [
+      {
+        "titulo": "La cotización del dólar finalizó $7,57 sobre la TRM diaria, con un valor medio de $3.510",
+        "url": "https://www.larepublica.co/finanzas/precio-del-dolar-y-el-petroleo-hoy-15-de-diciembre-de-2026-4547112",
+        "fecha_portada": "15/12/2026",
+        "titulo_fuente": "El precio del dólar cerró $7,57 por encima de la TRM del día, a un valor promedio de $3.510",
+        "capturado": "2026-12-15T22:15:40-05:00"
+      },
+      {
+        "titulo": "Las bolsas del mundo bajan por dudas sobre la rentabilidad de la inteligencia artificial",
+        "url": "https://www.larepublica.co/finanzas/bolsas-globales-retroceden-ante-dudas-sobre-la-rentabilidad-de-la-ia-4547372",
+        "fecha_portada": "",
+        "titulo_fuente": "Las bolsas globales retroceden ante dudas sobre la rentabilidad de la inteligencia artificial",
+        "capturado": "2026-12-15T22:15:40-05:00"
+      },
+      {
+        "titulo": "El oro aumenta mientras el petróleo hace que los operadores consideren un alza de tasas",
+        "url": "https://www.larepublica.co/finanzas/oro-sube-a-medida-que-el-petroleo-lleva-a-los-operadores-a-pensar-en-una-subida-de-tasas-4547106",
+        "fecha_portada": "",
+        "titulo_fuente": "Oro sube a medida que el petróleo lleva a los operadores a pensar en una subida de tasas",
+        "capturado": "2026-12-15T22:15:40-05:00"
+      },
+      {
+        "titulo": "De este modo ha fluctuado el precio de compra y venta del dólar en la primera mitad de diciembre",
+        "url": "https://www.larepublica.co/finanzas/asi-se-ha-movido-el-dolar-en-diciembre-entre-3-390-en-casas-de-cambio-y-3-530-en-trm-4546667",
+        "fecha_portada": "15/12/2026",
+        "titulo_fuente": "Así se ha movido el precio de compra y venta del dólar en la primera mitad de diciembre",
+        "capturado": "2026-12-15T22:15:40-05:00"
+      },
       {
         "titulo": "Un viaje por las principales ciudades europeas vale $2,2 millones menos que hace un año",
         "url": "https://www.larepublica.co/finanzas/un-eurotrip-en-las-principales-ciudades-vale-hasta-2-2-millones-menos-que-hace-un-ano-4546907",
@@ -817,34 +845,6 @@
         "fecha_portada": "",
         "titulo_fuente": "Bitcoin supera US$60.000 por repunte de tecnológicas y de activos de riesgo",
         "capturado": "2026-11-26T19:07:06-05:00"
-      },
-      {
-        "titulo": "ISA y Mineros figuran entre las acciones que encabezaron las ganancias en la Bolsa de Colombia",
-        "url": "https://www.larepublica.co/finanzas/desempeno-de-las-bolsas-26-de-noviembre-de-2026-4534278",
-        "fecha_portada": "",
-        "titulo_fuente": "ISA y Mineros entre las acciones que lideraron las ganancias de la Bolsa de Colombia",
-        "capturado": "2026-11-26T19:07:06-05:00"
-      },
-      {
-        "titulo": "Mobilize Financial Services captó $162.134 millones destinados a promover créditos de vehículos",
-        "url": "https://www.larepublica.co/finanzas/mobilize-financial-services-obtuvo-162-134-millones-para-impulsar-creditos-de-vehiculos-4534281",
-        "fecha_portada": "",
-        "titulo_fuente": "Mobilize Financial Services obtuvo $162.134 millones para impulsar créditos de vehículos",
-        "capturado": "2026-11-26T19:07:06-05:00"
-      },
-      {
-        "titulo": "Los títulos de Broadcom, Nvidia, Inditex y Nike definirán la agenda bursátil de diciembre",
-        "url": "https://www.larepublica.co/finanzas-personales/broadcom-nvidia-inditex-y-nike-lideran-el-calendario-bursatil-de-diciembre-4533660",
-        "fecha_portada": "",
-        "titulo_fuente": "Acciones de Broadcom, Nvidia, Inditex y Nike marcarán el calendario bursátil de diciembre",
-        "capturado": "2026-11-26T19:07:06-05:00"
-      },
-      {
-        "titulo": "El valor del dólar se ubica en $3.658 y bordea los $3.700 durante la jornada",
-        "url": "https://www.larepublica.co/finanzas/precio-del-dolar-y-petroleo-hoy-25-de-noviembre-de-2026-4532861",
-        "fecha_portada": "",
-        "titulo_fuente": "El precio del dólar cotiza en $3.658 y se acerca al nivel de $3.700 en el intradía",
-        "capturado": "2026-11-25T10:49:52-05:00"
       }
     ]
   }
