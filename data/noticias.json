@@ -1,9 +1,51 @@
 {
   "fuente": "https://www.larepublica.co/",
-  "actualizado": "2026-12-16T09:39:00-05:00",
-  "nuevos_en_esta_corrida": 0,
+  "actualizado": "2026-12-16T17:25:06-05:00",
+  "nuevos_en_esta_corrida": 10,
   "etiquetas": {
     "Hacienda": [
+      {
+        "titulo": "Cepal redujo estimación del PIB de Colombia a 2,1% para 2026 y 2% el año entrante",
+        "url": "https://www.larepublica.co/globoeconomia/cepal-ajusta-prevision-del-pib-colombiano-a-2-1-en-2026-y-2-el-otro-ano-4548204",
+        "fecha_portada": "16/12/2026",
+        "titulo_fuente": "Cepal revisó a la baja previsión del PIB colombiano a 2,1% en 2026 y 2% el otro año",
+        "capturado": "2026-12-16T17:25:06-05:00"
+      },
+      {
+        "titulo": "En noviembre la confianza del consumidor pasó a terreno negativo y llegó a -1,7%",
+        "url": "https://www.larepublica.co/economia/confianza-del-consumidor-cayo-a-terreno-negativo-y-se-ubico-en-1-7-en-noviembre-4548209",
+        "fecha_portada": "16/12/2026",
+        "titulo_fuente": "Confianza del consumidor cayó a terreno negativo y se ubicó en -1,7% en noviembre",
+        "capturado": "2026-12-16T17:25:06-05:00"
+      },
+      {
+        "titulo": "La Dian ratificó un nuevo remate de bienes y joyas decomisadas o aprehendidas",
+        "url": "https://www.larepublica.co/economia/la-dian-confirmo-una-nueva-subasta-de-joyas-aprehendidas-o-decomisadas-4548198",
+        "fecha_portada": "16/12/2026",
+        "titulo_fuente": "La Dian confirmó una nueva subasta de artículos y joyas aprehendidas o decomisadas",
+        "capturado": "2026-12-16T17:25:06-05:00"
+      },
+      {
+        "titulo": "Pactan el salario mínimo en $2,2 millones con auxilio de transporte incluido",
+        "url": "https://www.larepublica.co/economia/salario-minimo-se-acordo-en-2-2-millones-incluyendo-auxilio-de-transporte-4547101",
+        "fecha_portada": "",
+        "titulo_fuente": "Salario mínimo se acordó en $2,2 millones, incluyendo el auxilio de transporte",
+        "capturado": "2026-12-16T17:25:06-05:00"
+      },
+      {
+        "titulo": "Divulgan hoja de vida de William de Jesús Soto para la embajada en Guatemala",
+        "url": "https://www.larepublica.co/economia/publican-hoja-de-vida-de-william-de-jesus-soto-para-embajada-en-guatemala-4548337",
+        "fecha_portada": "16/12/2026",
+        "titulo_fuente": "Publican hoja de vida de William de Jesús Soto para embajada en Guatemala",
+        "capturado": "2026-12-16T17:25:06-05:00"
+      },
+      {
+        "titulo": "Citan a sesiones extraordinarias en el Congreso para discutir y votar la reforma tributaria",
+        "url": "https://www.larepublica.co/economia/convocan-a-sesiones-extra-en-el-congreso-para-debatir-y-aprobar-la-tributaria-4548057",
+        "fecha_portada": "",
+        "titulo_fuente": "Convocan a sesiones extra en el Congreso para debatir y aprobar la reforma tributaria",
+        "capturado": "2026-12-16T17:25:06-05:00"
+      },
       {
         "titulo": "Incremento del sueldo mínimo se pactó en 10,10% para 2027 y alcanzará $1.927.746",
         "url": "https://www.larepublica.co/economia/salario-minimo-en-colombia-subira-un-10-10-para-2027-y-llegara-a-1-927-746-4547429",
@@ -381,51 +423,37 @@
         "fecha_portada": "05/12/2026",
         "titulo_fuente": "El pollo asado subió más de 8,54% en lo corrido del año y el promedio ya supera los $45.000",
         "capturado": "2026-12-05T04:16:53-05:00"
-      },
-      {
-        "titulo": "El sector financiero prevé que la inflación llegará a 6,55% en noviembre según sus proyecciones",
-        "url": "https://www.larepublica.co/economia/el-mercado-financiero-preve-que-la-inflacion-llegara-a-6-55-en-noviembre-4541554",
-        "fecha_portada": "",
-        "titulo_fuente": "El mercado financiero espera que la inflación llegará a 6,55% en noviembre según previsiones",
-        "capturado": "2026-12-05T04:16:53-05:00"
-      },
-      {
-        "titulo": "Según sus estimaciones económicas la Ocde proyecta un alza de 1,8% en el PIB nacional para 2027",
-        "url": "https://www.larepublica.co/globoeconomia/la-ocde-preve-que-el-pib-nacional-crezca-1-8-el-proximo-ano-4541363",
-        "fecha_portada": "",
-        "titulo_fuente": "Ocde prevé en sus perspectivas económicas crecimiento de 1,8% en el PIB nacional para 2027",
-        "capturado": "2026-12-05T04:16:53-05:00"
-      },
-      {
-        "titulo": "Los recursos adeudados a las EPS por déficit de UPC se cancelarán mediante emisión de deuda",
-        "url": "https://www.larepublica.co/empresas/plata-que-se-debe-a-las-eps-por-faltante-de-upc-se-pagara-emitiendo-deuda-4541345",
-        "fecha_portada": "05/12/2026",
-        "titulo_fuente": "El dinero que se está debiendo a las EPS por faltante de UPC será pagado emitiendo deuda",
-        "capturado": "2026-12-05T04:16:53-05:00"
-      },
-      {
-        "titulo": "Se captó inversión mediante Milagro Week, pero la renta corporativa se elevaría hasta 40%",
-        "url": "https://www.larepublica.co/economia/colombia-atrajo-inversion-con-milagro-week-pero-renta-corporativa-subiria-a-40-4541029",
-        "fecha_portada": "",
-        "titulo_fuente": "Con Milagro Week se atrajo inversión, pero renta corporativa subiría hasta 40%",
-        "capturado": "2026-12-05T04:16:53-05:00"
-      },
-      {
-        "titulo": "El Estado consume todo el dinero para financiar su déficit y afecta a todos",
-        "url": "https://www.agronegocios.co/agricultura/palabras-de-miguel-gomez-ministro-de-hacienda-en-el-congreso-cafetero-de-los-colombianos-4540954",
-        "fecha_portada": "04/12/2026",
-        "titulo_fuente": "\"El Estado se está chupando todo el dinero para financiar su déficit y le pega a todos\"",
-        "capturado": "2026-12-04T20:05:52-05:00"
-      },
-      {
-        "titulo": "El mandatario Abelardo de la Espriella apartó del cargo al subgerente de EnTerritorio",
-        "url": "https://www.larepublica.co/economia/de-la-espriella-declara-insubsistente-a-subgerente-de-enterritorio-por-presuntos-sobornos-4540684",
-        "fecha_portada": "",
-        "titulo_fuente": "El presidente Abelardo de la Espriella declaró insubsistente a subgerente de EnTerritorio",
-        "capturado": "2026-12-04T20:05:52-05:00"
       }
     ],
     "Bolsas": [
+      {
+        "titulo": "El valor del dólar finalizó $28,29 abajo de la TRM del día, con un precio promedio de $3.476",
+        "url": "https://www.larepublica.co/finanzas/precios-del-dolar-y-del-petroleo-hoy-16-de-diciembre-de-2026-4548042",
+        "fecha_portada": "",
+        "titulo_fuente": "Precio del dólar cerró $28,29 por debajo de la TRM del día, a un valor promedio de $3.476",
+        "capturado": "2026-12-16T17:25:06-05:00"
+      },
+      {
+        "titulo": "Incrementos en semiconductores encabezan Wall Street, mientras Europa retrocede por defensa",
+        "url": "https://www.larepublica.co/finanzas/alzas-en-semiconductores-lideran-wall-street-mientras-en-europa-retrocede-por-defensa-4548334",
+        "fecha_portada": "",
+        "titulo_fuente": "Alzas en semiconductores lideran Wall Street, mientras en Europa retrocede por defensa",
+        "capturado": "2026-12-16T17:25:06-05:00"
+      },
+      {
+        "titulo": "Bitcoin resulta el mayor perdedor de 2026 con un descenso del 50%, por encima del oro y los bonos",
+        "url": "https://www.larepublica.co/globoeconomia/bitcoin-es-el-gran-perdedor-de-2026-con-caida-de-50-mas-que-oro-y-bonos-4548381",
+        "fecha_portada": "16/12/2026",
+        "titulo_fuente": "Bitcoin es el gran perdedor de 2026 con una caída de 50%, más que el oro y los bonos",
+        "capturado": "2026-12-16T17:25:06-05:00"
+      },
+      {
+        "titulo": "El oro desciende tras el alza del dólar mientras inversionistas examinan las tasas de la FED",
+        "url": "https://www.larepublica.co/finanzas/oro-cae-ante-el-repunte-del-dolar-mientras-los-inversores-analizan-las-perspectivas-de-la-fed-4548043",
+        "fecha_portada": "",
+        "titulo_fuente": "Oro cae ante el repunte del dólar mientras los inversionistas analizan las tasas de la FED",
+        "capturado": "2026-12-16T17:25:06-05:00"
+      },
       {
         "titulo": "La cotización del dólar finalizó $7,57 sobre la TRM diaria, con un valor medio de $3.510",
         "url": "https://www.larepublica.co/finanzas/precio-del-dolar-y-el-petroleo-hoy-15-de-diciembre-de-2026-4547112",
@@ -817,34 +845,6 @@
         "fecha_portada": "",
         "titulo_fuente": "El euro se cotiza $73,5 por debajo en la jornada y se encamina a su tercer día de caída",
         "capturado": "2026-11-27T13:31:19-05:00"
-      },
-      {
-        "titulo": "La cotización del dólar cayó $119,38 en Next Day debido al festivo de Thanksgiving en Estados Unidos",
-        "url": "https://www.larepublica.co/finanzas/precio-del-dolar-bajo-119-38-en-next-day-por-festivo-de-thanksgiving-en-estados-unidos-4534731",
-        "fecha_portada": "",
-        "titulo_fuente": "El precio del dólar bajó $119,38 en Next Day por el festivo de Thanksgiving en Estados Unidos",
-        "capturado": "2026-11-27T03:50:09-05:00"
-      },
-      {
-        "titulo": "El dólar terminó la sesión de ayer en $3.630, con una subida de $38,49 respecto a la TRM",
-        "url": "https://www.larepublica.co/finanzas/dolar-cerro-la-jornada-de-ayer-en-3-630-con-aumento-de-38-49-frente-a-la-trm-4533573",
-        "fecha_portada": "26/11/2026",
-        "titulo_fuente": "El dólar cerró la jornada de ayer en $3.630, con un aumento de $38,49 frente a la TRM",
-        "capturado": "2026-11-27T03:50:09-05:00"
-      },
-      {
-        "titulo": "El dólar finalizó en $3.510,96 tras caer $119 respecto a la TRM de $3.630,89 en Next Day",
-        "url": "https://www.larepublica.co/finanzas/precio-del-dolar-y-petroleo-hoy-26-de-noviembre-de-2026-4533887",
-        "fecha_portada": "",
-        "titulo_fuente": "El dólar cerró en $3.510,96, tuvo una caída de $119 frente a la TRM, $3.630,89, en Next Day",
-        "capturado": "2026-11-26T19:07:06-05:00"
-      },
-      {
-        "titulo": "Bitcoin sobrepasa los US$60.000 por el alza de tecnológicas y activos de riesgo",
-        "url": "https://www.larepublica.co/globoeconomia/bitcoin-supera-us-60-000-por-repunte-de-tecnologicas-y-de-activos-de-riesgo-4533835",
-        "fecha_portada": "",
-        "titulo_fuente": "Bitcoin supera US$60.000 por repunte de tecnológicas y de activos de riesgo",
-        "capturado": "2026-11-26T19:07:06-05:00"
       }
     ]
   }
