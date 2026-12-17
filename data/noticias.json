@@ -1,9 +1,37 @@
 {
   "fuente": "https://www.larepublica.co/",
-  "actualizado": "2026-12-16T17:25:06-05:00",
-  "nuevos_en_esta_corrida": 10,
+  "actualizado": "2026-12-16T21:35:23-05:00",
+  "nuevos_en_esta_corrida": 5,
   "etiquetas": {
     "Hacienda": [
+      {
+        "titulo": "Colombia y EE.UU. concretan un pacto que quitaría las tarifas a los envíos al exterior",
+        "url": "https://www.larepublica.co/economia/colombia-y-ee-uu-cierran-acuerdo-que-eximiria-de-aranceles-81-de-las-exportaciones-4548618",
+        "fecha_portada": "16/12/2026",
+        "titulo_fuente": "Colombia y EE.UU. cierran acuerdo que removería aranceles a las exportaciones",
+        "capturado": "2026-12-16T21:35:23-05:00"
+      },
+      {
+        "titulo": "El DNP solicita prevenir ajustes excesivos en la inversión ante la ponencia de la Ley de Rescate",
+        "url": "https://www.larepublica.co/economia/el-dnp-pide-evitar-sobreajustes-en-la-inversion-frente-a-la-ponencia-de-ley-de-rescate-4548777",
+        "fecha_portada": "16/12/2026",
+        "titulo_fuente": "El DNP pide evitar sobreajustes en la inversión frente a la ponencia de Ley de Rescate",
+        "capturado": "2026-12-16T21:35:23-05:00"
+      },
+      {
+        "titulo": "La Cámara autorizó poderes especiales al presidente para reestructurar el Estado",
+        "url": "https://www.larepublica.co/economia/camara-aprobo-facultades-extraordinarias-para-que-el-presidente-pueda-reorganizar-el-estado-4548765",
+        "fecha_portada": "",
+        "titulo_fuente": "Cámara aprobó facultades extraordinarias para que el presidente pueda reorganizar el Estado",
+        "capturado": "2026-12-16T21:35:23-05:00"
+      },
+      {
+        "titulo": "El efecto de la Ley de Rescate en la adquisición de vehículos eléctricos e híbridos",
+        "url": "https://www.larepublica.co/finanzas/este-es-el-impacto-de-la-ley-de-rescate-sobre-la-compra-de-carros-electricos-e-hibridos-4548205",
+        "fecha_portada": "",
+        "titulo_fuente": "El impacto de la Ley de Rescate en la compra de carros eléctricos e híbridos",
+        "capturado": "2026-12-16T21:35:23-05:00"
+      },
       {
         "titulo": "Cepal redujo estimación del PIB de Colombia a 2,1% para 2026 y 2% el año entrante",
         "url": "https://www.larepublica.co/globoeconomia/cepal-ajusta-prevision-del-pib-colombiano-a-2-1-en-2026-y-2-el-otro-ano-4548204",
@@ -395,37 +423,16 @@
         "fecha_portada": "",
         "titulo_fuente": "Moody’s Ratings “no ve espacio” para subir la calificación soberana de Colombia",
         "capturado": "2026-12-07T09:36:34-05:00"
-      },
-      {
-        "titulo": "Bogotá ha captado cerca de $7,48 billones mediante el Impuesto de Industria y Comercio",
-        "url": "https://www.larepublica.co/economia/el-plazo-para-pagar-el-impuesto-de-industria-y-comercio-vence-el-viernes-11-de-diciembre-4542184",
-        "fecha_portada": "07/12/2026",
-        "titulo_fuente": "Bogotá ya ha recaudado cerca de $7,48 billones por el Impuesto de Industria y Comercio",
-        "capturado": "2026-12-07T09:36:34-05:00"
-      },
-      {
-        "titulo": "Siete iniciativas del exdirector de la Dian Santiago Pardo para la discusión tributaria",
-        "url": "https://www.larepublica.co/economia/las-siete-propuestas-para-el-debate-tributario-del-exdirector-de-la-dian-santiago-pardo-4541678",
-        "fecha_portada": "",
-        "titulo_fuente": "Las siete propuestas para el debate tributario del exdirector de la Dian Santiago Pardo",
-        "capturado": "2026-12-05T13:13:24-05:00"
-      },
-      {
-        "titulo": "Sepa cuáles son los 20 tributos adicionales a considerar en la nueva Ley de Rescate Fiscal",
-        "url": "https://www.larepublica.co/especiales/asi-va-la-reforma/los-20-nuevos-impuestos-que-debe-tener-en-cuenta-en-la-nueva-reforma-tributaria-4541397",
-        "fecha_portada": "",
-        "titulo_fuente": "Conozca los 20 nuevos impuestos que debe tener en cuenta con la nueva Ley de Rescate Fiscal",
-        "capturado": "2026-12-05T04:16:53-05:00"
-      },
-      {
-        "titulo": "El valor del pollo asado subió más de 8,54% en el año y la media ya supera los $45.000",
-        "url": "https://www.larepublica.co/economia/el-pollo-asado-subio-mas-de-8-54-en-lo-corrido-del-ano-y-ya-supera-los-45-000-4540509",
-        "fecha_portada": "05/12/2026",
-        "titulo_fuente": "El pollo asado subió más de 8,54% en lo corrido del año y el promedio ya supera los $45.000",
-        "capturado": "2026-12-05T04:16:53-05:00"
       }
     ],
     "Bolsas": [
+      {
+        "titulo": "Banco de Occidente y Corficolombiana encabezaron los títulos con mayor alza del día",
+        "url": "https://www.larepublica.co/finanzas/banco-de-occidente-y-corficolombiana-lideraron-acciones-mas-valorizadas-de-la-jornada-4548575",
+        "fecha_portada": "",
+        "titulo_fuente": "Banco de Occidente y Corficolombiana lideraron acciones más valorizadas de la jornada",
+        "capturado": "2026-12-16T21:35:23-05:00"
+      },
       {
         "titulo": "El valor del dólar finalizó $28,29 abajo de la TRM del día, con un precio promedio de $3.476",
         "url": "https://www.larepublica.co/finanzas/precios-del-dolar-y-del-petroleo-hoy-16-de-diciembre-de-2026-4548042",
@@ -837,13 +844,6 @@
         "url": "https://www.larepublica.co/finanzas/wall-street-sube-impulsada-por-las-acciones-de-inteligencia-artificial-4535337",
         "fecha_portada": "27/11/2026",
         "titulo_fuente": "Wall Street sube impulsada por las acciones de inteligencia artificial",
-        "capturado": "2026-11-27T13:31:19-05:00"
-      },
-      {
-        "titulo": "El euro se negocia $73,5 abajo en la sesión y marcha hacia su tercer día de descenso",
-        "url": "https://www.larepublica.co/finanzas/el-euro-se-cotiza-73-5-por-debajo-en-la-jornada-y-se-encamina-a-su-tercer-dia-de-caida-4535186",
-        "fecha_portada": "",
-        "titulo_fuente": "El euro se cotiza $73,5 por debajo en la jornada y se encamina a su tercer día de caída",
         "capturado": "2026-11-27T13:31:19-05:00"
       }
     ]
