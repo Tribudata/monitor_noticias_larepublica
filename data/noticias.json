@@ -1,7 +1,7 @@
 {
   "fuente": "https://www.larepublica.co/",
-  "actualizado": "2026-12-17T15:04:05-05:00",
-  "nuevos_en_esta_corrida": 0,
+  "actualizado": "2026-12-17T18:41:56-05:00",
+  "nuevos_en_esta_corrida": 1,
   "etiquetas": {
     "Hacienda": [
       {
@@ -427,6 +427,13 @@
     ],
     "Bolsas": [
       {
+        "titulo": "Mercados bursátiles de Europa y Asia suben jalonados por el BCE y el área tecnológica",
+        "url": "https://www.larepublica.co/finanzas/las-bolsas-de-europa-y-asia-repuntan-impulsadas-por-el-bce-y-el-sector-tecnologico-4549211",
+        "fecha_portada": "",
+        "titulo_fuente": "Las bolsas de Europa y Asia repuntan impulsadas por el BCE y el sector tecnológico",
+        "capturado": "2026-12-17T18:41:56-05:00"
+      },
+      {
         "titulo": "La cotización del dólar está $25 abajo de la TRM del día, a un precio promedio de $3.450",
         "url": "https://www.larepublica.co/finanzas/precio-del-dolar-y-petroleo-hoy-17-de-diciembre-4548937",
         "fecha_portada": "",
@@ -837,13 +844,6 @@
         "url": "https://www.larepublica.co/finanzas/parex-llegara-a-la-bolsa-de-colombia-y-abrira-nueva-alternativa-de-inversion-en-petroleo-4535416",
         "fecha_portada": "27/11/2026",
         "titulo_fuente": "Parex llegará a la Bolsa de Colombia y abrirá nueva alternativa de inversión en petróleo",
-        "capturado": "2026-11-27T20:41:42-05:00"
-      },
-      {
-        "titulo": "El peso colombiano cae casi 10% en noviembre al reducirse el atractivo del carry trade",
-        "url": "https://www.larepublica.co/finanzas/peso-colombiano-pierde-casi-10-en-noviembre-mientras-se-desvanece-atractivo-del-carry-trade-4535417",
-        "fecha_portada": "27/11/2026",
-        "titulo_fuente": "Peso colombiano pierde casi 10% en noviembre mientras se desvanece atractivo del carry trade",
         "capturado": "2026-11-27T20:41:42-05:00"
       }
     ]
