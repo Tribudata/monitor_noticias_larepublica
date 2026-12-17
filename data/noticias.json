@@ -1,9 +1,30 @@
 {
   "fuente": "https://www.larepublica.co/",
-  "actualizado": "2026-12-17T03:58:12-05:00",
-  "nuevos_en_esta_corrida": 1,
+  "actualizado": "2026-12-17T10:34:23-05:00",
+  "nuevos_en_esta_corrida": 5,
   "etiquetas": {
     "Hacienda": [
+      {
+        "titulo": "Por encima del 78% del texto de la reforma fiscal falta por discutirse contra el reloj",
+        "url": "https://www.larepublica.co/economia/mas-de-78-del-articulado-queda-por-debatirse-con-el-reloj-en-contra-4548949",
+        "fecha_portada": "17/12/2026",
+        "titulo_fuente": "Más de 78% del articulado de la tributaria queda por debatirse a contrarreloj",
+        "capturado": "2026-12-17T10:34:23-05:00"
+      },
+      {
+        "titulo": "Aquí están los artículos de la Ley de Rescate que no pasaron luego de las discusiones en plenarias",
+        "url": "https://www.larepublica.co/economia/los-articulos-de-la-ley-de-rescate-que-se-cayeron-tras-los-debates-en-plenarias-4548905",
+        "fecha_portada": "",
+        "titulo_fuente": "Estos son los artículos de la Ley de Rescate que se cayeron tras los debates en plenarias",
+        "capturado": "2026-12-17T10:34:23-05:00"
+      },
+      {
+        "titulo": "Aval de la Cámara a los artículos de la reforma fiscal sobre la disminución del gasto",
+        "url": "https://www.larepublica.co/economia/luz-verde-de-la-camara-a-articulos-de-la-tributaria-sobre-la-reduccion-del-gasto-4548735",
+        "fecha_portada": "",
+        "titulo_fuente": "Luz verde de la Cámara a artículos de la tributaria sobre la reducción del gasto",
+        "capturado": "2026-12-17T10:34:23-05:00"
+      },
       {
         "titulo": "Con 105 votos la Cámara de Representantes aprobó la ponencia mayoritaria",
         "url": "https://www.larepublica.co/economia/camara-de-representantes-avalo-con-105-votos-la-ponencia-de-la-ley-de-rescate-fiscal-4548368",
@@ -402,30 +423,23 @@
         "fecha_portada": "07/12/2026",
         "titulo_fuente": "Regasificadora del Pacífico alista las operaciones con la llegada de buque Pargo Rojo",
         "capturado": "2026-12-07T22:50:58-05:00"
-      },
-      {
-        "titulo": "Plantean bono obligatorio para compañías y menor impuesto de renta en Ley de Rescate",
-        "url": "https://www.larepublica.co/economia/proponen-bono-forzoso-a-empresas-y-reducirles-pago-de-renta-en-ley-de-rescate-4542435",
-        "fecha_portada": "07/12/2026",
-        "titulo_fuente": "Proponen bono forzoso a empresas y reducir pago de renta en Ley de Rescate",
-        "capturado": "2026-12-07T22:50:58-05:00"
-      },
-      {
-        "titulo": "Murgas señala que la inflación de 6,62% requiere rigor al negociar el salario mínimo",
-        "url": "https://www.larepublica.co/economia/murgas-advierte-que-inflacion-de-6-62-exige-rigor-en-la-negociacion-del-salario-minimo-4542782",
-        "fecha_portada": "07/12/2026",
-        "titulo_fuente": "Murgas advierte que inflación de 6,62% exige rigor en la negociación del salario mínimo",
-        "capturado": "2026-12-07T22:50:58-05:00"
-      },
-      {
-        "titulo": "Más de 9.000 empresas formales estarán sujetas al impuesto de renta de hasta 40%",
-        "url": "https://www.larepublica.co/economia/impuesto-de-renta-de-hasta-40-aplicara-a-mas-de-9-000-empresas-formales-4540515",
-        "fecha_portada": "07/12/2026",
-        "titulo_fuente": "El impuesto de renta de hasta 40% le aplicará a más de 9.000 empresas formales",
-        "capturado": "2026-12-07T09:36:34-05:00"
       }
     ],
     "Bolsas": [
+      {
+        "titulo": "La cotización del dólar está $25 abajo de la TRM del día, a un precio promedio de $3.450",
+        "url": "https://www.larepublica.co/finanzas/precio-del-dolar-y-petroleo-hoy-17-de-diciembre-4548937",
+        "fecha_portada": "",
+        "titulo_fuente": "El precio del dólar cotiza $25 por debajo de la TRM del día, a un valor promedio de $3.450",
+        "capturado": "2026-12-17T10:34:23-05:00"
+      },
+      {
+        "titulo": "Oro aumenta mientras el alza del dólar se frena y la atención se enfoca en la FED",
+        "url": "https://www.larepublica.co/finanzas/oro-sube-mientras-repunte-del-dolar-se-estanca-y-la-atencion-se-centra-en-la-fed-4548895",
+        "fecha_portada": "",
+        "titulo_fuente": "Oro sube mientras repunte del dólar se estanca y la atención se centra en la FED",
+        "capturado": "2026-12-17T10:34:23-05:00"
+      },
       {
         "titulo": "Banco de Occidente y Corficolombiana encabezaron los títulos con mayor alza del día",
         "url": "https://www.larepublica.co/finanzas/banco-de-occidente-y-corficolombiana-lideraron-acciones-mas-valorizadas-de-la-jornada-4548575",
@@ -831,20 +845,6 @@
         "fecha_portada": "27/11/2026",
         "titulo_fuente": "Peso colombiano pierde casi 10% en noviembre mientras se desvanece atractivo del carry trade",
         "capturado": "2026-11-27T20:41:42-05:00"
-      },
-      {
-        "titulo": "El dólar finalizó en un precio medio de $3.498,33, cayó $132,56 frente a la TRM, $3.630,89",
-        "url": "https://www.larepublica.co/finanzas/precio-del-dolar-y-petroleo-hoy-27-de-noviembre-de-2026-4535004",
-        "fecha_portada": "",
-        "titulo_fuente": "El dólar cerró en un precio promedio de $3.498,33, bajó $132,56 frente a la TRM, $3.630,89",
-        "capturado": "2026-11-27T13:31:19-05:00"
-      },
-      {
-        "titulo": "Wall Street avanza empujada por los títulos de inteligencia artificial",
-        "url": "https://www.larepublica.co/finanzas/wall-street-sube-impulsada-por-las-acciones-de-inteligencia-artificial-4535337",
-        "fecha_portada": "27/11/2026",
-        "titulo_fuente": "Wall Street sube impulsada por las acciones de inteligencia artificial",
-        "capturado": "2026-11-27T13:31:19-05:00"
       }
     ]
   }
