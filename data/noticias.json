@@ -1,9 +1,16 @@
 {
   "fuente": "https://www.larepublica.co/",
-  "actualizado": "2026-12-16T21:35:23-05:00",
-  "nuevos_en_esta_corrida": 5,
+  "actualizado": "2026-12-17T03:58:12-05:00",
+  "nuevos_en_esta_corrida": 1,
   "etiquetas": {
     "Hacienda": [
+      {
+        "titulo": "Con 105 votos la Cámara de Representantes aprobó la ponencia mayoritaria",
+        "url": "https://www.larepublica.co/economia/camara-de-representantes-avalo-con-105-votos-la-ponencia-de-la-ley-de-rescate-fiscal-4548368",
+        "fecha_portada": "",
+        "titulo_fuente": "Cámara de Representantes avaló con 105 votos la ponencia mayoritaria",
+        "capturado": "2026-12-17T03:58:12-05:00"
+      },
       {
         "titulo": "Colombia y EE.UU. concretan un pacto que quitaría las tarifas a los envíos al exterior",
         "url": "https://www.larepublica.co/economia/colombia-y-ee-uu-cierran-acuerdo-que-eximiria-de-aranceles-81-de-las-exportaciones-4548618",
@@ -415,13 +422,6 @@
         "url": "https://www.larepublica.co/economia/impuesto-de-renta-de-hasta-40-aplicara-a-mas-de-9-000-empresas-formales-4540515",
         "fecha_portada": "07/12/2026",
         "titulo_fuente": "El impuesto de renta de hasta 40% le aplicará a más de 9.000 empresas formales",
-        "capturado": "2026-12-07T09:36:34-05:00"
-      },
-      {
-        "titulo": "Moody’s Ratings no halla margen para incrementar la calificación soberana de Colombia",
-        "url": "https://www.larepublica.co/economia/moody-s-no-ve-espacio-para-subir-la-calificacion-soberana-de-colombia-4541468",
-        "fecha_portada": "",
-        "titulo_fuente": "Moody’s Ratings “no ve espacio” para subir la calificación soberana de Colombia",
         "capturado": "2026-12-07T09:36:34-05:00"
       }
     ],
