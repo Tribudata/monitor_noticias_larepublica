@@ -1,9 +1,23 @@
 {
   "fuente": "https://www.larepublica.co/",
-  "actualizado": "2026-12-18T03:55:33-05:00",
-  "nuevos_en_esta_corrida": 4,
+  "actualizado": "2026-12-18T10:27:49-05:00",
+  "nuevos_en_esta_corrida": 2,
   "etiquetas": {
     "Hacienda": [
+      {
+        "titulo": "Claves de la Ley de Rescate que avaló el Senado durante el segundo debate del proyecto",
+        "url": "https://www.larepublica.co/economia/este-es-el-abece-de-la-ley-de-rescate-que-aprobo-el-senado-en-segundo-debate-4549652",
+        "fecha_portada": "18/12/2026",
+        "titulo_fuente": "Este es el abecé de la Ley de Rescate que aprobó el Senado en segundo debate del proyecto",
+        "capturado": "2026-12-18T10:27:49-05:00"
+      },
+      {
+        "titulo": "Las tasas de interés seguirán sin modificación en 12,25% en la junta final del año del Emisor",
+        "url": "https://www.larepublica.co/economia/tasas-de-interes-se-mantendran-inalteradas-en-12-25-en-la-ultima-junta-del-ano-4549725",
+        "fecha_portada": "",
+        "titulo_fuente": "Tasas de interés se mantendrán inalteradas en 12,25% en la última junta del año del Emisor",
+        "capturado": "2026-12-18T10:27:49-05:00"
+      },
       {
         "titulo": "El Parlamento autorizó al mandatario De la Espriella a modificar el Estado mediante decreto",
         "url": "https://www.larepublica.co/economia/camara-le-da-via-libre-al-presidente-de-la-espriella-para-reformar-el-estado-por-decreto-4549493",
@@ -409,20 +423,6 @@
         "fecha_portada": "",
         "titulo_fuente": "Concejo de Bogotá aprobó presupuesto para 2027 por $42,65 billones para la capital",
         "capturado": "2026-12-09T07:58:50-05:00"
-      },
-      {
-        "titulo": "El mercado proyecta la tasa de la FED en el rango del 4% al 4,25% tras la última reunión de 2026",
-        "url": "https://www.larepublica.co/globoeconomia/mercado-preve-tasa-de-la-fed-en-4-25-luego-de-la-ultima-reunion-de-2026-4542696",
-        "fecha_portada": "",
-        "titulo_fuente": "Mercado prevé tasa de la FED en el rango de 4% a 4,25% luego de la última reunión de 2026",
-        "capturado": "2026-12-09T07:58:50-05:00"
-      },
-      {
-        "titulo": "Carf alerta que la Ley de Rescate no alcanza para estabilizar la deuda",
-        "url": "https://www.larepublica.co/economia/carf-advierte-que-la-ley-de-rescate-es-insuficiente-para-estabilizar-la-deuda-publica-4542960",
-        "fecha_portada": "08/12/2026",
-        "titulo_fuente": "Carf advierte que la Ley de Rescate es insuficiente para estabilizar la deuda",
-        "capturado": "2026-12-08T20:05:49-05:00"
       }
     ],
     "Bolsas": [
