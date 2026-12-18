@@ -1,9 +1,37 @@
 {
   "fuente": "https://www.larepublica.co/",
-  "actualizado": "2026-12-18T10:27:49-05:00",
-  "nuevos_en_esta_corrida": 2,
+  "actualizado": "2026-12-18T14:54:37-05:00",
+  "nuevos_en_esta_corrida": 4,
   "etiquetas": {
     "Hacienda": [
+      {
+        "titulo": "En la sesión final del año, el Banco de la República incrementó las tasas al 12,50%",
+        "url": "https://www.larepublica.co/economia/en-su-ultima-reunion-del-ano-banco-de-la-republica-subio-las-tasas-a-12-50-4549921",
+        "fecha_portada": "18/12/2026",
+        "titulo_fuente": "En su última reunión del año, Banco de la República subió las tasas hasta 12,50%",
+        "capturado": "2026-12-18T14:54:37-05:00"
+      },
+      {
+        "titulo": "La economía tuvo un avance anual de 0,59% en octubre, la tercera cifra más baja durante 2026",
+        "url": "https://www.larepublica.co/economia/la-economia-tuvo-un-crecimiento-de-0-59-para-octubre-4549826",
+        "fecha_portada": "",
+        "titulo_fuente": "La economía creció 0,59% anual en octubre, el tercer dato más bajo en lo corrido de 2026",
+        "capturado": "2026-12-18T14:54:37-05:00"
+      },
+      {
+        "titulo": "Moody's figura como la sola firma evaluadora que conserva a Colombia con grado de inversión",
+        "url": "https://www.larepublica.co/economia/moody-s-es-la-unica-calificadora-que-mantiene-a-colombia-con-grado-de-inversion-4549843",
+        "fecha_portada": "",
+        "titulo_fuente": "Moody's es la única calificadora que mantiene a Colombia con grado de inversión",
+        "capturado": "2026-12-18T14:54:37-05:00"
+      },
+      {
+        "titulo": "Fedesarrollo critica los incentivos tributarios para grandes inversiones y solicita tarifa de renta única",
+        "url": "https://www.larepublica.co/economia/fedesarrollo-cuestiona-beneficios-tributarios-para-grandes-inversiones-y-pide-una-tarifa-de-renta-unica-4550091",
+        "fecha_portada": "",
+        "titulo_fuente": "Fedesarrollo cuestiona beneficios tributarios para grandes inversiones y pide una tarifa de renta única",
+        "capturado": "2026-12-18T14:54:37-05:00"
+      },
       {
         "titulo": "Claves de la Ley de Rescate que avaló el Senado durante el segundo debate del proyecto",
         "url": "https://www.larepublica.co/economia/este-es-el-abece-de-la-ley-de-rescate-que-aprobo-el-senado-en-segundo-debate-4549652",
@@ -395,34 +423,6 @@
         "fecha_portada": "",
         "titulo_fuente": "Gobierno Nacional mantendrá los subsidios vigentes al galón del diésel y al Soat para motos",
         "capturado": "2026-12-09T22:54:19-05:00"
-      },
-      {
-        "titulo": "Reserva Federal modifica la tasa de interés en 25 pbs y finalizará 2026 en el rango 4%-4,25%",
-        "url": "https://www.larepublica.co/globoeconomia/fed-ajusta-la-tasa-de-interes-en-25-pbs-y-cerrara-2026-en-rango-4-4-25-4543383",
-        "fecha_portada": "",
-        "titulo_fuente": "Reserva Federal ajusta la tasa de interés en 25 pbs. y cerrará 2026 en rango 4%-4,25%",
-        "capturado": "2026-12-09T22:54:19-05:00"
-      },
-      {
-        "titulo": "Contraloría informa retorno de $40.000 millones y advierte sobre déficit en pensiones",
-        "url": "https://www.larepublica.co/economia/contraloria-anuncia-devolucion-de-40-000-millones-y-alerta-por-deficit-en-pensiones-4543450",
-        "fecha_portada": "",
-        "titulo_fuente": "Contraloría anuncia devolución de $40.000 millones y alerta por déficit en pensiones",
-        "capturado": "2026-12-09T22:54:19-05:00"
-      },
-      {
-        "titulo": "Noviembre guiará la concertación del salario mínimo con una inflación anual del 6,62%",
-        "url": "https://www.larepublica.co/economia/noviembre-y-su-inflacion-anual-de-6-62-marcan-pulso-del-salario-minimo-4542162",
-        "fecha_portada": "09/12/2026",
-        "titulo_fuente": "Noviembre marca el pulso de la negociación del salario mínimo con inflación anual de 6,62%",
-        "capturado": "2026-12-09T07:58:50-05:00"
-      },
-      {
-        "titulo": "El Concejo de Bogotá avaló el presupuesto de $42,65 billones para la capital en 2027",
-        "url": "https://www.larepublica.co/economia/concejo-de-bogota-aprobo-el-presupuesto-para-2027-por-42-65-billones-para-la-capital-4543067",
-        "fecha_portada": "",
-        "titulo_fuente": "Concejo de Bogotá aprobó presupuesto para 2027 por $42,65 billones para la capital",
-        "capturado": "2026-12-09T07:58:50-05:00"
       }
     ],
     "Bolsas": [
