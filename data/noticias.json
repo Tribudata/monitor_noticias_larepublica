@@ -1,9 +1,37 @@
 {
   "fuente": "https://www.larepublica.co/",
-  "actualizado": "2026-12-17T21:50:35-05:00",
-  "nuevos_en_esta_corrida": 0,
+  "actualizado": "2026-12-18T03:55:33-05:00",
+  "nuevos_en_esta_corrida": 4,
   "etiquetas": {
     "Hacienda": [
+      {
+        "titulo": "El Parlamento autorizó al mandatario De la Espriella a modificar el Estado mediante decreto",
+        "url": "https://www.larepublica.co/economia/camara-le-da-via-libre-al-presidente-de-la-espriella-para-reformar-el-estado-por-decreto-4549493",
+        "fecha_portada": "18/12/2026",
+        "titulo_fuente": "El Congreso le dio vía libre al presidente De la Espriella para reformar el Estado por decreto",
+        "capturado": "2026-12-18T03:55:33-05:00"
+      },
+      {
+        "titulo": "Moody’s modificó a negativa la visión sobre Colombia, aunque mantuvo la calificación soberana Baa3",
+        "url": "https://www.larepublica.co/economia/moody-s-cambio-a-negativa-la-perspectiva-de-colombia-pero-sostiene-la-nota-soberana-baa3-4549302",
+        "fecha_portada": "",
+        "titulo_fuente": "Moody’s cambió a negativa la perspectiva de Colombia, pero sostiene la nota soberana Baa3",
+        "capturado": "2026-12-18T03:55:33-05:00"
+      },
+      {
+        "titulo": "Colombia encabezará el ingreso de remesas en Sudamérica al finalizar este año",
+        "url": "https://www.larepublica.co/globoeconomia/colombia-liderara-la-recepcion-de-remesas-en-suramerica-al-cierre-de-2026-4549582",
+        "fecha_portada": "18/12/2026",
+        "titulo_fuente": "Colombia liderará la recepción de remesas en Suramérica al cierre de este año",
+        "capturado": "2026-12-18T03:55:33-05:00"
+      },
+      {
+        "titulo": "El Banco Central Europeo fijó la tasa de interés en 2,75%, su nivel más restrictivo en casi dos años",
+        "url": "https://www.larepublica.co/globoeconomia/bce-ajusta-la-tasa-de-interes-al-nivel-mas-restrictivo-en-casi-dos-anos-a-2-75-4549116",
+        "fecha_portada": "",
+        "titulo_fuente": "Banco Central Europeo ajusta la tasa de interés a 2,75%, su nivel más restrictivo en casi dos años",
+        "capturado": "2026-12-18T03:55:33-05:00"
+      },
       {
         "titulo": "Por encima del 78% del texto de la reforma fiscal falta por discutirse contra el reloj",
         "url": "https://www.larepublica.co/economia/mas-de-78-del-articulado-queda-por-debatirse-con-el-reloj-en-contra-4548949",
@@ -395,34 +423,6 @@
         "fecha_portada": "08/12/2026",
         "titulo_fuente": "Carf advierte que la Ley de Rescate es insuficiente para estabilizar la deuda",
         "capturado": "2026-12-08T20:05:49-05:00"
-      },
-      {
-        "titulo": "Chocó obtendrá US$145 millones en fondos para costear 12 proyectos de desarrollo",
-        "url": "https://www.larepublica.co/economia/choco-recibira-us-145-millones-en-recursos-para-financiar-12-proyectos-de-desarrollo-4542935",
-        "fecha_portada": "08/12/2026",
-        "titulo_fuente": "Chocó recibirá US$145 millones en recursos para financiar 12 proyectos de desarrollo",
-        "capturado": "2026-12-08T20:05:49-05:00"
-      },
-      {
-        "titulo": "Pacto Histórico se opone a modificaciones en la rebaja del Soat y el precio del diésel",
-        "url": "https://www.larepublica.co/economia/pacto-historico-rechaza-cambios-al-descuento-del-soat-y-al-precio-del-diesel-4542932",
-        "fecha_portada": "",
-        "titulo_fuente": "Pacto Histórico rechaza cambios al descuento del Soat y al precio del diésel",
-        "capturado": "2026-12-08T20:05:49-05:00"
-      },
-      {
-        "titulo": "El costo de vida anual subió a 6,62% en noviembre debido a restaurantes, alimentos y educación",
-        "url": "https://www.larepublica.co/economia/la-inflacion-anual-llego-a-6-62-en-noviembre-jalonada-por-restaurantes-y-alimentos-4542663",
-        "fecha_portada": "07/12/2026",
-        "titulo_fuente": "La inflación anual llegó a 6,62% en noviembre por restaurantes, alimentos y educación",
-        "capturado": "2026-12-07T22:50:58-05:00"
-      },
-      {
-        "titulo": "Regasificadora del Pacífico prepara funcionamiento tras arribo de la embarcación Pargo Rojo",
-        "url": "https://www.larepublica.co/economia/regasificadora-del-pacifico-alista-las-operaciones-con-la-llegada-de-buque-pargo-rojo-4542589",
-        "fecha_portada": "07/12/2026",
-        "titulo_fuente": "Regasificadora del Pacífico alista las operaciones con la llegada de buque Pargo Rojo",
-        "capturado": "2026-12-07T22:50:58-05:00"
       }
     ],
     "Bolsas": [
