@@ -1,9 +1,23 @@
 {
   "fuente": "https://www.larepublica.co/",
-  "actualizado": "2026-12-18T18:11:33-05:00",
-  "nuevos_en_esta_corrida": 0,
+  "actualizado": "2026-12-18T21:23:16-05:00",
+  "nuevos_en_esta_corrida": 8,
   "etiquetas": {
     "Hacienda": [
+      {
+        "titulo": "Moody's conservó la nota de Ecopetrol en Ba2, aunque continúa negativa",
+        "url": "https://www.larepublica.co/economia/moody-s-mantuvo-la-calificacion-de-ecopetrol-en-ba2-pero-sigue-negativa-4550158",
+        "fecha_portada": "18/12/2026",
+        "titulo_fuente": "Moody's mantuvo la calificación de Ecopetrol en Ba2, pero sigue negativa",
+        "capturado": "2026-12-18T21:23:16-05:00"
+      },
+      {
+        "titulo": "La reforma tributaria conserva la exención del 4x1000 entre cuentas de un mismo titular",
+        "url": "https://www.larepublica.co/economia/reforma-tributaria-mantiene-la-exencion-del-4x1000-entre-las-cuentas-del-mismo-titular-4550101",
+        "fecha_portada": "",
+        "titulo_fuente": "Reforma tributaria mantiene la exención del 4x1000 entre las cuentas del mismo titular",
+        "capturado": "2026-12-18T21:23:16-05:00"
+      },
       {
         "titulo": "En la sesión final del año, el Banco de la República incrementó las tasas al 12,50%",
         "url": "https://www.larepublica.co/economia/en-su-ultima-reunion-del-ano-banco-de-la-republica-subio-las-tasas-a-12-50-4549921",
@@ -409,23 +423,51 @@
         "fecha_portada": "",
         "titulo_fuente": "El fenómeno de El Niño comenzaría a perder fuerza a inicios del próximo año",
         "capturado": "2026-12-10T13:59:22-05:00"
-      },
-      {
-        "titulo": "Dane modificó datos de quienes ganan el mínimo y reportó baja de hasta 22,4%",
-        "url": "https://www.larepublica.co/economia/dane-ajusto-las-cifras-de-quienes-ganan-el-minimo-y-reporto-una-caida-de-hasta-22-4-4543423",
-        "fecha_portada": "09/12/2026",
-        "titulo_fuente": "Dane ajustó las cifras de quienes ganan el mínimo y reportó caída de hasta 22,4%",
-        "capturado": "2026-12-09T22:54:19-05:00"
-      },
-      {
-        "titulo": "Gobierno Nacional conservará los subsidios actuales al galón de diésel y al Soat para motocicletas",
-        "url": "https://www.larepublica.co/economia/gobierno-mantendra-subsidios-al-galon-del-diesel-y-al-soat-para-motos-4543280",
-        "fecha_portada": "",
-        "titulo_fuente": "Gobierno Nacional mantendrá los subsidios vigentes al galón del diésel y al Soat para motos",
-        "capturado": "2026-12-09T22:54:19-05:00"
       }
     ],
     "Bolsas": [
+      {
+        "titulo": "El dólar finalizó en un valor promedio de $3,445.91, $13,52 por debajo de la TRM del día",
+        "url": "https://www.larepublica.co/finanzas/precio-del-dolar-y-petroleo-hoy-18-de-diciembre-4549705",
+        "fecha_portada": "",
+        "titulo_fuente": "El dólar cerró en un precio promedio de $3,445.91, $13,52 menos frente a la TRM del día",
+        "capturado": "2026-12-18T21:23:16-05:00"
+      },
+      {
+        "titulo": "Bitcoin busca mantenerse en US$45.000 mientras el mercado proyecta una nueva caída",
+        "url": "https://www.larepublica.co/globoeconomia/bitcoin-lucha-por-seguir-en-us-45-000-mientras-el-mercado-preve-nueva-caida-4549887",
+        "fecha_portada": "",
+        "titulo_fuente": "Bitcoin lucha por seguir en US$45.000 mientras el mercado prevé una nueva caída",
+        "capturado": "2026-12-18T21:23:16-05:00"
+      },
+      {
+        "titulo": "El valor del oro cayó mientras los inversionistas observan una recuperación del dólar",
+        "url": "https://www.larepublica.co/finanzas/el-precio-del-oro-cayo-mientras-los-inversionistas-observan-un-repunte-del-valor-del-dolar-4549654",
+        "fecha_portada": "",
+        "titulo_fuente": "El precio del oro cayó mientras los inversionistas observan un repunte del dólar",
+        "capturado": "2026-12-18T21:23:16-05:00"
+      },
+      {
+        "titulo": "BVC y Grupo Bolívar encabezaron la bolsa local mientras las internacionales cerraron en positivo",
+        "url": "https://www.larepublica.co/finanzas/bvc-y-grupo-bolivar-lideraron-bolsa-local-mientras-internacionales-cerraron-en-positivo-4550230",
+        "fecha_portada": "18/12/2026",
+        "titulo_fuente": "BVC y Grupo Bolívar lideraron bolsa local mientras internacionales cerraron en positivo",
+        "capturado": "2026-12-18T21:23:16-05:00"
+      },
+      {
+        "titulo": "Mercados de Europa y Asia suben en jornada marcada por las tasas del BCE y tecnología",
+        "url": "https://www.larepublica.co/finanzas/bolsas-de-europa-y-asia-repuntan-en-jornada-marcada-por-tasas-del-bce-y-tecnologia-4549985",
+        "fecha_portada": "",
+        "titulo_fuente": "Bolsas de Europa y Asia repuntan en jornada marcada por tasas del BCE y tecnología",
+        "capturado": "2026-12-18T21:23:16-05:00"
+      },
+      {
+        "titulo": "El peso colombiano fue la segunda moneda emergente que más se apreció en los últimos cinco días",
+        "url": "https://www.larepublica.co/finanzas/peso-colombiano-la-segunda-emergente-que-mas-se-valorizo-en-los-ultimos-cinco-dias-4549992",
+        "fecha_portada": "",
+        "titulo_fuente": "Peso colombiano, la segunda emergente que más se valorizó en los últimos cinco días",
+        "capturado": "2026-12-18T21:23:16-05:00"
+      },
       {
         "titulo": "Mercados bursátiles de Europa y Asia suben jalonados por el BCE y el área tecnológica",
         "url": "https://www.larepublica.co/finanzas/las-bolsas-de-europa-y-asia-repuntan-impulsadas-por-el-bce-y-el-sector-tecnologico-4549211",
@@ -803,48 +845,6 @@
         "fecha_portada": "",
         "titulo_fuente": "ISA lideró las ganancias de la Bolsa de Colombia, mientras Wall Street cerró al alza",
         "capturado": "2026-11-30T19:34:12-05:00"
-      },
-      {
-        "titulo": "El oro cede terreno en los mercados, pero las previsiones al alza se conservan intactas",
-        "url": "https://www.larepublica.co/finanzas/el-oro-pierde-brillo-en-los-mercados-pero-las-perspectivas-alcistas-se-mantienen-intactas-4536615",
-        "fecha_portada": "",
-        "titulo_fuente": "El oro pierde brillo en los mercados, pero las perspectivas alcistas se mantienen intactas",
-        "capturado": "2026-11-30T19:34:12-05:00"
-      },
-      {
-        "titulo": "Preferenciales de Sura y Argos están entre las más atractivas para invertir la prima de Navidad",
-        "url": "https://www.larepublica.co/finanzas/preferencial-de-sura-y-de-argos-entre-las-mas-llamativas-para-invertir-la-prima-de-navidad-4535944",
-        "fecha_portada": "",
-        "titulo_fuente": "Preferencial de Sura y de Argos, entre las más llamativas para invertir la prima de Navidad",
-        "capturado": "2026-11-30T06:55:58-05:00"
-      },
-      {
-        "titulo": "El Ejecutivo informó la emisión de Ecopetrol por US$2.000 millones, con demanda récord",
-        "url": "https://www.larepublica.co/economia/el-gobierno-anuncio-emision-de-us-2-000-millones-de-ecopetrol-con-demanda-record-4536347",
-        "fecha_portada": "",
-        "titulo_fuente": "El Gobierno anunció emisión de US$2.000 millones de Ecopetrol, con demanda récord",
-        "capturado": "2026-11-29T21:16:25-05:00"
-      },
-      {
-        "titulo": "Cotización del dólar en $3.498,46 para el Black Weekend; incrementó $36 en la semana",
-        "url": "https://www.larepublica.co/finanzas/el-precio-del-dolar-esta-en-3-498-46-para-el-black-weekend-subio-36-en-la-semana-4535741",
-        "fecha_portada": "28/11/2026",
-        "titulo_fuente": "Precio del dólar en $3.498,46 para el Black Weekend; subió $36 en la semana",
-        "capturado": "2026-11-28T04:30:24-05:00"
-      },
-      {
-        "titulo": "Los títulos preferenciales de Davivienda Group y Corficolombiana encabezaron la bolsa",
-        "url": "https://www.larepublica.co/finanzas/indices-de-wall-street-suben-impulsados-por-acciones-de-la-inteligencia-artificial-4535337",
-        "fecha_portada": "",
-        "titulo_fuente": "Las acciones preferenciales de Davivienda Group y Corficolombiana lideraron en la bolsa",
-        "capturado": "2026-11-28T04:30:24-05:00"
-      },
-      {
-        "titulo": "Parex ingresará a la Bolsa de Colombia y ofrecerá otra opción para invertir en petróleo",
-        "url": "https://www.larepublica.co/finanzas/parex-llegara-a-la-bolsa-de-colombia-y-abrira-nueva-alternativa-de-inversion-en-petroleo-4535416",
-        "fecha_portada": "27/11/2026",
-        "titulo_fuente": "Parex llegará a la Bolsa de Colombia y abrirá nueva alternativa de inversión en petróleo",
-        "capturado": "2026-11-27T20:41:42-05:00"
       }
     ]
   }
