@@ -1,9 +1,44 @@
 {
   "fuente": "https://www.larepublica.co/",
-  "actualizado": "2026-12-19T19:12:22-05:00",
-  "nuevos_en_esta_corrida": 1,
+  "actualizado": "2026-12-20T00:23:19-05:00",
+  "nuevos_en_esta_corrida": 5,
   "etiquetas": {
     "Hacienda": [
+      {
+        "titulo": "El Senado citó a sesión el domingo para agilizar la conciliación de la Ley de Rescate",
+        "url": "https://www.larepublica.co/economia/senado-convoco-a-sesion-el-domingo-para-avanzar-en-la-conciliacion-de-la-ley-de-rescate-4550647",
+        "fecha_portada": "19/12/2026",
+        "titulo_fuente": "Senado convocó a sesión el domingo para avanzar en conciliación de la Ley de Rescate",
+        "capturado": "2026-12-20T00:23:19-05:00"
+      },
+      {
+        "titulo": "Estos son los tributos a considerar con la reforma aprobada en el Congreso",
+        "url": "https://www.larepublica.co/economia/estos-son-los-mpuestos-a-tener-en-cuenta-con-la-tributaria-aprobada-en-congreso-4550332",
+        "fecha_portada": "",
+        "titulo_fuente": "Estos son los impuestos a tener en cuenta con la tributaria aprobada en Congreso",
+        "capturado": "2026-12-20T00:23:19-05:00"
+      },
+      {
+        "titulo": "Uribe criticó el impuesto al patrimonio que resurgió en la Cámara de Representantes",
+        "url": "https://www.larepublica.co/economia/uribe-cuestiono-el-impuesto-a-la-riqueza-que-revivio-en-la-camara-de-representantes-4550584",
+        "fecha_portada": "",
+        "titulo_fuente": "Uribe cuestionó el impuesto al patrimonio que revivió en la Cámara de Representantes",
+        "capturado": "2026-12-20T00:23:19-05:00"
+      },
+      {
+        "titulo": "Incremento al mínimo y desaceleración económica, determinantes en el alza de tasas del Emisor",
+        "url": "https://www.larepublica.co/economia/alza-al-salario-minimo-y-desaceleracion-economico-cruciales-en-la-subida-de-tasas-del-emisor-4550094",
+        "fecha_portada": "",
+        "titulo_fuente": "Alza al mínimo y desaceleración económica, cruciales en la subida de tasas del Emisor",
+        "capturado": "2026-12-20T00:23:19-05:00"
+      },
+      {
+        "titulo": "La economía avanzó apenas 0,59% anual en octubre por un atraso en el agro y la industria",
+        "url": "https://www.larepublica.co/economia/la-economia-crecio-solo-0-59-anual-en-octubre-por-un-rezago-en-el-agro-y-la-industria-4550333",
+        "fecha_portada": "19/12/2026",
+        "titulo_fuente": "La economía creció solo 0,59% anual en octubre por un rezago en el agro y la industria",
+        "capturado": "2026-12-20T00:23:19-05:00"
+      },
       {
         "titulo": "Moody's conservó la nota de Ecopetrol en Ba2, aunque continúa negativa",
         "url": "https://www.larepublica.co/economia/moody-s-mantuvo-la-calificacion-de-ecopetrol-en-ba2-pero-sigue-negativa-4550158",
@@ -388,41 +423,6 @@
         "fecha_portada": "",
         "titulo_fuente": "Cámara designó a los ocho congresistas que liderarán debate de la Ley de Rescate",
         "capturado": "2026-12-11T04:34:20-05:00"
-      },
-      {
-        "titulo": "El ajuste mediante la Ley de Rescate Económico disminuiría la recaudación en $42 billones",
-        "url": "https://www.larepublica.co/economia/el-ajuste-con-la-ley-de-rescate-economico-se-habria-reducido-en-42-billones-4543197",
-        "fecha_portada": "10/12/2026",
-        "titulo_fuente": "El ajuste con la Ley de Rescate Económico reduciría recaudación en $42 billones",
-        "capturado": "2026-12-11T04:34:20-05:00"
-      },
-      {
-        "titulo": "Fitch conservó la nota de Colombia en BB aunque alerta sobre el déficit fiscal y la deuda",
-        "url": "https://www.larepublica.co/economia/fitch-mantuvo-la-calificacion-de-colombia-en-bb-pero-advierte-por-deficit-fiscal-y-deuda-4544107",
-        "fecha_portada": "10/12/2026",
-        "titulo_fuente": "Fitch mantuvo la calificación de Colombia en BB, pero advierte por déficit fiscal y deuda",
-        "capturado": "2026-12-10T13:59:22-05:00"
-      },
-      {
-        "titulo": "El recaudo de impuestos de la Ocde llega a un récord histórico de 34,2 % del PIB",
-        "url": "https://www.larepublica.co/globoeconomia/los-ingresos-tributarios-de-la-ocde-alcanzan-un-maximo-historico-de-34-2-del-pib-4543856",
-        "fecha_portada": "",
-        "titulo_fuente": "Los ingresos tributarios de la Ocde alcanzan un máximo histórico de 34,2 % del PIB",
-        "capturado": "2026-12-10T13:59:22-05:00"
-      },
-      {
-        "titulo": "La disputa entre el Metro de Bogotá y la Contraloría por cuentas sobre el avance de obras",
-        "url": "https://www.larepublica.co/economia/este-es-el-rifirrafe-entre-el-metro-de-bogota-y-la-contraloria-por-el-avance-en-las-obras-4543813",
-        "fecha_portada": "",
-        "titulo_fuente": "El rifirrafe entre el Metro de Bogotá y la Contraloría por cuentas en avance de obras",
-        "capturado": "2026-12-10T13:59:22-05:00"
-      },
-      {
-        "titulo": "El fenómeno de El Niño empezaría a debilitarse a comienzos del año entrante",
-        "url": "https://www.larepublica.co/economia/el-fenomeno-de-el-nino-comenzaria-a-perder-fuerza-a-inicios-del-proximo-ano-4543798",
-        "fecha_portada": "",
-        "titulo_fuente": "El fenómeno de El Niño comenzaría a perder fuerza a inicios del próximo año",
-        "capturado": "2026-12-10T13:59:22-05:00"
       }
     ],
     "Bolsas": [
