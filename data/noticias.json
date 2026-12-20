@@ -1,9 +1,23 @@
 {
   "fuente": "https://www.larepublica.co/",
-  "actualizado": "2026-12-20T14:39:40-05:00",
-  "nuevos_en_esta_corrida": 1,
+  "actualizado": "2026-12-20T17:54:59-05:00",
+  "nuevos_en_esta_corrida": 2,
   "etiquetas": {
     "Hacienda": [
+      {
+        "titulo": "¿Cómo avanza la Ley de Rescate? Lo aceptado, lo rechazado y lo pendiente para la sesión final",
+        "url": "https://www.larepublica.co/economia/en-que-va-la-ley-de-rescate-lo-que-se-aprobo-se-cayo-y-se-definira-en-la-ultima-sesion-4550954",
+        "fecha_portada": "",
+        "titulo_fuente": "¿En qué va la Ley de Rescate? Lo aprobado, lo que se cayó y se definirá en última sesión",
+        "capturado": "2026-12-20T17:54:59-05:00"
+      },
+      {
+        "titulo": "Andi solicita excluir el impuesto al patrimonio en la conciliación de la Ley de Rescate",
+        "url": "https://www.larepublica.co/economia/impuesto-al-patrimonio-4550991",
+        "fecha_portada": "",
+        "titulo_fuente": "Andi pide que en conciliación de Ley de Rescate se elimine el impuesto a patrimonio",
+        "capturado": "2026-12-20T17:54:59-05:00"
+      },
       {
         "titulo": "El Senado citó a sesión el domingo para agilizar la conciliación de la Ley de Rescate",
         "url": "https://www.larepublica.co/economia/senado-convoco-a-sesion-el-domingo-para-avanzar-en-la-conciliacion-de-la-ley-de-rescate-4550647",
@@ -408,20 +422,6 @@
         "url": "https://www.larepublica.co/economia/ley-de-rescate-economico-se-frena-por-falta-de-publicacion-del-texto-aprobado-en-primer-debate-4544372",
         "fecha_portada": "",
         "titulo_fuente": "Ley de Rescate se frena por falta de publicación del texto que fue aprobado en primer debate",
-        "capturado": "2026-12-11T04:34:20-05:00"
-      },
-      {
-        "titulo": "Deuda externa sumó US$252.902 millones y alcanzó el 46% del PIB a septiembre",
-        "url": "https://www.larepublica.co/economia/deuda-externa-totalizo-us-252-902-millones-y-llego-a-46-del-pib-a-septiembre-4544371",
-        "fecha_portada": "10/12/2026",
-        "titulo_fuente": "Deuda externa totalizó US$252.902 millones y llegó a 46% del PIB a septiembre",
-        "capturado": "2026-12-11T04:34:20-05:00"
-      },
-      {
-        "titulo": "Cámara nombró a los ocho parlamentarios que encabezarán el debate de la Ley de Rescate",
-        "url": "https://www.larepublica.co/economia/camara-designo-a-los-ocho-congresistas-que-lideraran-el-segundo-debate-de-la-ley-de-rescate-economico-4544271",
-        "fecha_portada": "",
-        "titulo_fuente": "Cámara designó a los ocho congresistas que liderarán debate de la Ley de Rescate",
         "capturado": "2026-12-11T04:34:20-05:00"
       }
     ],
