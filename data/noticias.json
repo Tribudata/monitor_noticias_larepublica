@@ -1,7 +1,7 @@
 {
   "fuente": "https://www.larepublica.co/",
-  "actualizado": "2026-12-20T10:55:05-05:00",
-  "nuevos_en_esta_corrida": 0,
+  "actualizado": "2026-12-20T14:39:40-05:00",
+  "nuevos_en_esta_corrida": 1,
   "etiquetas": {
     "Hacienda": [
       {
@@ -427,6 +427,13 @@
     ],
     "Bolsas": [
       {
+        "titulo": "Desde Pimco hasta BlackRock, las proyecciones en los mercados emergentes para 2027",
+        "url": "https://www.larepublica.co/globoeconomia/de-pimco-a-blackrock-las-mejores-apuestas-en-los-mercados-emergentes-para-2027-4550938",
+        "fecha_portada": "",
+        "titulo_fuente": "De Pimco a BlackRock, las apuestas en los mercados emergentes para 2027",
+        "capturado": "2026-12-20T14:39:40-05:00"
+      },
+      {
         "titulo": "Factores macroeconómicos y Ftse Russell ejercieron presión sobre la Bolsa de Colombia",
         "url": "https://www.larepublica.co/finanzas/ftse-russell-y-factores-macroeconomicos-presionaron-a-la-bolsa-de-colombia-4550350",
         "fecha_portada": "19/12/2026",
@@ -837,13 +844,6 @@
         "url": "https://www.larepublica.co/finanzas/precio-del-dolar-y-petroleo-hoy-30-de-noviembre-4536688",
         "fecha_portada": "30/11/2026",
         "titulo_fuente": "Dólar cerró levemente a la baja, mientras el mercado prevé aumento de tasas de la FED",
-        "capturado": "2026-11-30T19:34:12-05:00"
-      },
-      {
-        "titulo": "El Ibex 35 sube por la expectativa tras el triunfo del PP y el repunte de la IA",
-        "url": "https://www.larepublica.co/globoeconomia/el-ibex-35-avanza-ante-la-expectativa-tras-la-victoria-del-pp-y-el-rebote-en-la-ia-4536680",
-        "fecha_portada": "30/11/2026",
-        "titulo_fuente": "El Ibex 35 avanza ante la expectativa tras la victoria del PP y el rebote en la IA",
         "capturado": "2026-11-30T19:34:12-05:00"
       }
     ]
