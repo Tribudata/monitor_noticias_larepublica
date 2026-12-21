@@ -1,9 +1,51 @@
 {
   "fuente": "https://www.larepublica.co/",
-  "actualizado": "2026-12-21T12:29:28-05:00",
-  "nuevos_en_esta_corrida": 0,
+  "actualizado": "2026-12-21T18:44:34-05:00",
+  "nuevos_en_esta_corrida": 10,
   "etiquetas": {
     "Hacienda": [
+      {
+        "titulo": "Guía de tributos avalados en el Congreso de la República por la Ley de Rescate Económico",
+        "url": "https://www.larepublica.co/economia/abc-de-los-impuestos-aprobados-en-el-congreso-de-la-ley-de-rescate-economico-4551249",
+        "fecha_portada": "",
+        "titulo_fuente": "ABC de los impuestos aprobados en el Congreso de la República de la Ley de Rescate Económico",
+        "capturado": "2026-12-21T18:44:34-05:00"
+      },
+      {
+        "titulo": "Bogotá alcanzará temperaturas de hasta 22 °C el 21 de diciembre, según reportes del Ideam",
+        "url": "https://www.larepublica.co/economia/bogota-tendra-temperaturas-de-hasta-22-c-este-21-de-diciembre-segun-el-ideam-4551386",
+        "fecha_portada": "21/12/2026",
+        "titulo_fuente": "Bogotá tendrá temperaturas de hasta 22 °C este 21 de diciembre, según reportes de Ideam",
+        "capturado": "2026-12-21T18:44:34-05:00"
+      },
+      {
+        "titulo": "Supersalud remitió 123 hallazgos de las EPS intervenidas a entes de control",
+        "url": "https://www.larepublica.co/economia/supersalud-traslado-123-hallazgos-de-eps-y-hospitales-intervenidos-a-organismos-de-control-4551324",
+        "fecha_portada": "",
+        "titulo_fuente": "Supersalud trasladó 123 hallazgos de EPS intervenidos a organismos de control",
+        "capturado": "2026-12-21T18:44:34-05:00"
+      },
+      {
+        "titulo": "La Dian reportó medidas preventivas en algunos de sus servicios digitales",
+        "url": "https://www.larepublica.co/economia/la-dian-informo-de-acciones-preventivas-al-algunos-de-sus-servicios-digitales-4551683",
+        "fecha_portada": "21/12/2026",
+        "titulo_fuente": "La Dian informó de acciones preventivas en algunos de sus servicios digitales",
+        "capturado": "2026-12-21T18:44:34-05:00"
+      },
+      {
+        "titulo": "Minhacienda alerta que la Ley de Rescate no bastará para estabilizar las finanzas",
+        "url": "https://www.larepublica.co/economia/minhacienda-advierte-que-la-ley-de-rescate-no-sera-suficiente-para-estabilizar-las-finanzas-4551524",
+        "fecha_portada": "",
+        "titulo_fuente": "Minhacienda advierte que la Ley de Rescate no será suficiente para estabilizar las finanzas",
+        "capturado": "2026-12-21T18:44:34-05:00"
+      },
+      {
+        "titulo": "Así se fijaron los nuevos tributos para cigarrillos, vapeadores, tabaco, licores y cervezas",
+        "url": "https://www.larepublica.co/economia/asi-quedaron-los-nuevos-impuestos-para-cigarrillos-vapeadores-tabaco-licores-y-cervezas-4551277",
+        "fecha_portada": "",
+        "titulo_fuente": "Así quedaron los nuevos impuestos para cigarrillos, vapeadores, tabaco, licores y cervezas",
+        "capturado": "2026-12-21T18:44:34-05:00"
+      },
       {
         "titulo": "Por la Ley de Rescate, las empresas abonarán más impuesto de renta si el PIB no aumenta",
         "url": "https://www.larepublica.co/economia/las-empresas-pagaran-mas-impuesto-de-renta-si-el-pib-nacional-no-crece-con-la-ley-de-ajuste-fiscal-rescate-4551058",
@@ -381,51 +423,37 @@
         "fecha_portada": "12/12/2026",
         "titulo_fuente": "Augusto Beltrán llega a presidir Fedegán tras la salida de José Félix Lafaurie del gremio",
         "capturado": "2026-12-12T12:28:57-05:00"
-      },
-      {
-        "titulo": "Montería pone en marcha Businú, el primer sistema de transporte público fluvial del país",
-        "url": "https://www.larepublica.co/economia/monteria-pone-en-funcionamiento-businu-el-primer-sistema-de-transporte-publico-fluvial-del-pais-4545665",
-        "fecha_portada": "12/12/2026",
-        "titulo_fuente": "Montería pone en funcionamiento Businú, el primer sistema de transporte público fluvial del país",
-        "capturado": "2026-12-12T12:28:57-05:00"
-      },
-      {
-        "titulo": "Luego de confirmarse calificación de Fitch, Gobierno afirma que es esencial la Ley de Rescate",
-        "url": "https://www.larepublica.co/economia/tras-ratificarse-nota-de-fitch-gobierno-dice-que-es-indispensable-la-ley-de-rescate-4545047",
-        "fecha_portada": "",
-        "titulo_fuente": "Tras ratificarse nota de Fitch, Gobierno dice que es indispensable la Ley de Rescate",
-        "capturado": "2026-12-11T21:55:44-05:00"
-      },
-      {
-        "titulo": "Los ítems atados al mínimo registraron una inflación acumulada de 9,5% hasta noviembre",
-        "url": "https://www.larepublica.co/economia/los-rubros-indexados-al-salario-minimo-acumularon-una-inflacion-de-9-5-a-noviembre-4544736",
-        "fecha_portada": "11/12/2026",
-        "titulo_fuente": "Los rubros indexados al mínimo acumularon una inflación de 9,5% hasta noviembre",
-        "capturado": "2026-12-11T21:55:44-05:00"
-      },
-      {
-        "titulo": "MinVivienda lanza nueva postulación habitacional para los afectados por el terremoto",
-        "url": "https://www.larepublica.co/economia/minvivienda-abre-nueva-convocatoria-para-viviendas-de-damnificados-por-terremoto-4545060",
-        "fecha_portada": "11/12/2026",
-        "titulo_fuente": "MinVivienda abre nueva convocatoria para viviendas de damnificados por terremoto",
-        "capturado": "2026-12-11T21:55:44-05:00"
-      },
-      {
-        "titulo": "El viceministro de Hacienda afirma que las crisis fiscales no se avisan y son crueles",
-        "url": "https://www.larepublica.co/economia/las-crisis-fiscales-no-se-anuncian-y-son-crueles-viceministro-de-hacienda-4544996",
-        "fecha_portada": "",
-        "titulo_fuente": "\"Las crisis fiscales no se anuncian y son crueles\", viceministro de Hacienda",
-        "capturado": "2026-12-11T21:55:44-05:00"
-      },
-      {
-        "titulo": "Advierten sobre un eventual beneficio tributario al sector financiero en la Ley de Rescate",
-        "url": "https://www.larepublica.co/economia/alertan-por-posible-beneficio-tributario-al-sector-financiero-en-la-ley-de-rescate-4544779",
-        "fecha_portada": "",
-        "titulo_fuente": "Alertan por posible beneficio tributario al sector financiero en la Ley de Rescate",
-        "capturado": "2026-12-11T21:55:44-05:00"
       }
     ],
     "Bolsas": [
+      {
+        "titulo": "El dólar finalizó en $3.406,11, una baja de $39 frente a la TRM, que quedó en $3.445,69",
+        "url": "https://www.larepublica.co/finanzas/precio-del-dolar-y-petroleo-hoy-21-de-diciembre-4551289",
+        "fecha_portada": "",
+        "titulo_fuente": "El dólar cierra en $3.406,11, una caída de $39 frente a la TRM, que se ubicó en $3.445,69",
+        "capturado": "2026-12-21T18:44:34-05:00"
+      },
+      {
+        "titulo": "TransMilenio finalizó titularización por $2,99 billones para costear dos troncales",
+        "url": "https://www.larepublica.co/finanzas/transmilenio-completo-titularizacion-por-2-99-billones-para-financiar-dos-troncales-4551450",
+        "fecha_portada": "",
+        "titulo_fuente": "TransMilenio completó titularización por $2,99 billones para financiar dos troncales",
+        "capturado": "2026-12-21T18:44:34-05:00"
+      },
+      {
+        "titulo": "El oro sigue estable mientras el dólar pierde terreno por datos de inflación en EE.UU.",
+        "url": "https://www.larepublica.co/finanzas/oro-se-mantiene-estable-mientras-el-dolar-se-debilita-por-los-datos-de-inflacion-en-ee-uu-4551230",
+        "fecha_portada": "",
+        "titulo_fuente": "Oro se mantiene estable mientras dólar se debilita por datos de inflación en EE.UU.",
+        "capturado": "2026-12-21T18:44:34-05:00"
+      },
+      {
+        "titulo": "Binance Pay sobrepasó los 36 millones de pagos entre enero y noviembre de 2026",
+        "url": "https://www.larepublica.co/finanzas/binance-pay-supero-los-36-millones-de-pagos-entre-enero-y-noviembre-de-2026-4551412",
+        "fecha_portada": "",
+        "titulo_fuente": "Binance Pay superó los 36 millones de pagos entre enero y noviembre de 2026",
+        "capturado": "2026-12-21T18:44:34-05:00"
+      },
       {
         "titulo": "Desde Pimco hasta BlackRock, las proyecciones en los mercados emergentes para 2027",
         "url": "https://www.larepublica.co/globoeconomia/de-pimco-a-blackrock-las-mejores-apuestas-en-los-mercados-emergentes-para-2027-4550938",
@@ -817,34 +845,6 @@
         "fecha_portada": "",
         "titulo_fuente": "Global66 lanzó cuenta de inversiones para comprar 7.000 acciones en el mercado de EE.UU.",
         "capturado": "2026-12-04T04:02:09-05:00"
-      },
-      {
-        "titulo": "Bancóldex emitió bonos sociales por $150.000 millones en lotes sucesivos",
-        "url": "https://www.larepublica.co/finanzas/bancoldex-hizo-una-colocacion-de-bonos-sociales-por-lotes-sucesivos-por-150-000-millones-4540095",
-        "fecha_portada": "03/12/2026",
-        "titulo_fuente": "Bancóldex hizo colocación de bonos sociales por $150.000 millones en lotes sucesivos",
-        "capturado": "2026-12-04T04:02:09-05:00"
-      },
-      {
-        "titulo": "Trii alcanza US$17 millones en financiamiento al cerrar ronda Serie A de US$9 millones",
-        "url": "https://www.larepublica.co/finanzas/trii-completa-us-17-millones-en-fondeo-tras-cerrar-ronda-serie-a-de-us-9-millones-4539954",
-        "fecha_portada": "",
-        "titulo_fuente": "Trii completa US$17 millones en fondeo tras cerrar ronda Serie A de US$9 millones",
-        "capturado": "2026-12-04T04:02:09-05:00"
-      },
-      {
-        "titulo": "Preferencial de Davivienda Group y Grupo Argos fueron las de mayor valorización en la bolsa local",
-        "url": "https://www.larepublica.co/finanzas/mercados-internacionales-siguen-atentos-a-jensen-huang-y-el-futuro-de-nvidia-4539964",
-        "fecha_portada": "",
-        "titulo_fuente": "Preferencial de Davivienda Group y Grupo Argos, las más valorizadas en la bolsa local",
-        "capturado": "2026-12-04T04:02:09-05:00"
-      },
-      {
-        "titulo": "El dólar finalizó con ligera caída mientras el mercado anticipa alza de tasas de la FED",
-        "url": "https://www.larepublica.co/finanzas/precio-del-dolar-y-petroleo-hoy-30-de-noviembre-4536688",
-        "fecha_portada": "30/11/2026",
-        "titulo_fuente": "Dólar cerró levemente a la baja, mientras el mercado prevé aumento de tasas de la FED",
-        "capturado": "2026-11-30T19:34:12-05:00"
       }
     ]
   }
