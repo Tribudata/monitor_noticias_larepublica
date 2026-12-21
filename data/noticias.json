@@ -1,9 +1,37 @@
 {
   "fuente": "https://www.larepublica.co/",
-  "actualizado": "2026-12-20T20:38:27-05:00",
-  "nuevos_en_esta_corrida": 0,
+  "actualizado": "2026-12-21T02:58:18-05:00",
+  "nuevos_en_esta_corrida": 4,
   "etiquetas": {
     "Hacienda": [
+      {
+        "titulo": "Por la Ley de Rescate, las empresas abonarán más impuesto de renta si el PIB no aumenta",
+        "url": "https://www.larepublica.co/economia/las-empresas-pagaran-mas-impuesto-de-renta-si-el-pib-nacional-no-crece-con-la-ley-de-ajuste-fiscal-rescate-4551058",
+        "fecha_portada": "21/12/2026",
+        "titulo_fuente": "Con la Ley de Rescate, empresas pagarán más impuesto de renta si el PIB no crece",
+        "capturado": "2026-12-21T02:58:18-05:00"
+      },
+      {
+        "titulo": "Colombia se posiciona entre los cinco salarios mínimos más elevados de la región para 2027",
+        "url": "https://www.larepublica.co/globoeconomia/colombia-se-ubica-entre-los-cinco-salarios-minimos-mas-altos-de-la-region-para-2027-4551009",
+        "fecha_portada": "",
+        "titulo_fuente": "Colombia se ubica entre los cinco salarios mínimos más altos de la región para 2027",
+        "capturado": "2026-12-21T02:58:18-05:00"
+      },
+      {
+        "titulo": "El cronograma electoral de 2027 contempla comicios presidenciales en Argentina y Francia",
+        "url": "https://www.larepublica.co/globoeconomia/calendario-electoral-de-2027-incluye-elecciones-en-argentina-y-francia-4551014",
+        "fecha_portada": "21/12/2026",
+        "titulo_fuente": "El calendario electoral de 2027 incluye comicios presidenciales en Argentina y Francia",
+        "capturado": "2026-12-21T02:58:18-05:00"
+      },
+      {
+        "titulo": "Miguel Gómez sostuvo un encuentro con los conciliadores de la Ley de Rescate de ambas cámaras",
+        "url": "https://www.larepublica.co/economia/conciliadores-de-la-ley-de-rescate-4551072",
+        "fecha_portada": "20/12/2026",
+        "titulo_fuente": "Miguel Gómez se reunió con los conciliadores de la Ley de Rescate de ambas cámaras",
+        "capturado": "2026-12-21T02:58:18-05:00"
+      },
       {
         "titulo": "¿Cómo avanza la Ley de Rescate? Lo aceptado, lo rechazado y lo pendiente para la sesión final",
         "url": "https://www.larepublica.co/economia/en-que-va-la-ley-de-rescate-lo-que-se-aprobo-se-cayo-y-se-definira-en-la-ultima-sesion-4550954",
@@ -395,34 +423,6 @@
         "fecha_portada": "",
         "titulo_fuente": "Alertan por posible beneficio tributario al sector financiero en la Ley de Rescate",
         "capturado": "2026-12-11T21:55:44-05:00"
-      },
-      {
-        "titulo": "La tributación nacional sobre el PIB representa la segunda más reducida en la Ocde",
-        "url": "https://www.larepublica.co/globoeconomia/recaudo-tributario-nacional-frente-al-pib-es-el-segundo-mas-bajo-de-la-ocde-4544411",
-        "fecha_portada": "",
-        "titulo_fuente": "El recaudo tributario nacional frente al PIB es el segundo con cifra más baja de la Ocde",
-        "capturado": "2026-12-11T04:34:20-05:00"
-      },
-      {
-        "titulo": "Mi Casa en Bogotá incrementa las opciones para obtener vivienda y mejorar condiciones",
-        "url": "https://www.larepublica.co/economia/mi-casa-en-bogota-amplia-las-alternativas-para-acceder-a-vivienda-propia-y-mejorar-las-condiciones-4544401",
-        "fecha_portada": "",
-        "titulo_fuente": "Mi Casa en Bogotá amplía las alternativas para acceder a vivienda y mejorar condiciones",
-        "capturado": "2026-12-11T04:34:20-05:00"
-      },
-      {
-        "titulo": "Fitch confirmó la calificación de Colombia en BB, pero advirtió sobre la subida del déficit fiscal",
-        "url": "https://www.larepublica.co/economia/fitch-ratifico-la-nota-de-colombia-en-bb-aunque-alerto-por-el-aumento-del-deficit-fiscal-4544388",
-        "fecha_portada": "11/12/2026",
-        "titulo_fuente": "Fitch ratificó la nota de Colombia en BB, aunque alertó por el aumento del déficit fiscal",
-        "capturado": "2026-12-11T04:34:20-05:00"
-      },
-      {
-        "titulo": "Ley de Rescate se detiene debido a que no se ha publicado el texto avalado en primer debate",
-        "url": "https://www.larepublica.co/economia/ley-de-rescate-economico-se-frena-por-falta-de-publicacion-del-texto-aprobado-en-primer-debate-4544372",
-        "fecha_portada": "",
-        "titulo_fuente": "Ley de Rescate se frena por falta de publicación del texto que fue aprobado en primer debate",
-        "capturado": "2026-12-11T04:34:20-05:00"
       }
     ],
     "Bolsas": [
