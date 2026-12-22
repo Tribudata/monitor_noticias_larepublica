@@ -1,9 +1,37 @@
 {
   "fuente": "https://www.larepublica.co/",
-  "actualizado": "2026-12-22T06:55:28-05:00",
-  "nuevos_en_esta_corrida": 0,
+  "actualizado": "2026-12-22T13:22:35-05:00",
+  "nuevos_en_esta_corrida": 4,
   "etiquetas": {
     "Hacienda": [
+      {
+        "titulo": "Dian dispone citas para pedir el reintegro del IVA en carros eléctricos e híbridos",
+        "url": "https://www.larepublica.co/economia/dian-habilita-turnos-para-solicitar-devolucion-del-iva-de-vehiculos-electricos-e-hibridos-4552255",
+        "fecha_portada": "",
+        "titulo_fuente": "Dian habilita turnos para solicitar devolución del IVA de vehículos eléctricos e híbridos",
+        "capturado": "2026-12-22T13:22:35-05:00"
+      },
+      {
+        "titulo": "El Consejo Directivo de Aliadas nombró a Ana Karina Quessep en la vicepresidencia",
+        "url": "https://www.larepublica.co/economia/consejo-directivo-de-aliadas-eligio-a-ana-karina-quessep-como-vicepresidente-4552302",
+        "fecha_portada": "",
+        "titulo_fuente": "Consejo Directivo de Aliadas eligió a Ana Karina Quessep como vicepresidente",
+        "capturado": "2026-12-22T13:22:35-05:00"
+      },
+      {
+        "titulo": "Promigas mantuvo nota de Moody's a pesar de la perspectiva negativa del Gobierno",
+        "url": "https://www.larepublica.co/empresas/promigas-conservo-el-grado-de-inversion-de-moody-s-pese-a-perspectiva-negativa-del-gobierno-4552205",
+        "fecha_portada": "",
+        "titulo_fuente": "Promigas conservó calificación de Moody's pese a perspectiva negativa del Gobierno",
+        "capturado": "2026-12-22T13:22:35-05:00"
+      },
+      {
+        "titulo": "Colombia contará con arancel cero para 16 líneas de productos provenientes de El Salvador",
+        "url": "https://www.larepublica.co/economia/colombia-tendra-arancel-cero-para-16-lineas-de-productos-industriales-en-el-salvador-4551988",
+        "fecha_portada": "",
+        "titulo_fuente": "Colombia tendrá arancel cero para 16 líneas de productos desde El Salvador",
+        "capturado": "2026-12-22T13:22:35-05:00"
+      },
       {
         "titulo": "Guía de tributos avalados en el Congreso de la República por la Ley de Rescate Económico",
         "url": "https://www.larepublica.co/economia/abc-de-los-impuestos-aprobados-en-el-congreso-de-la-ley-de-rescate-economico-4551249",
@@ -395,34 +423,6 @@
         "fecha_portada": "",
         "titulo_fuente": "Ponencia de la Ley de Rescate se presentará esta tarde y se debatirá a partir de mañana",
         "capturado": "2026-12-15T02:47:46-05:00"
-      },
-      {
-        "titulo": "Sugerencias de los tributaristas del Icdt para modificar la Ley de Rescate",
-        "url": "https://www.larepublica.co/economia/las-propuestas-de-los-tributaristas-del-icdt-para-ajustar-la-ley-de-rescate-economico-4545872",
-        "fecha_portada": "",
-        "titulo_fuente": "Las propuestas de los tributaristas del Icdt para ajustar la Ley de Rescate",
-        "capturado": "2026-12-13T17:35:31-05:00"
-      },
-      {
-        "titulo": "Nueva York, San Francisco, Zúrich y Singapur son las urbes con los alquileres más altos",
-        "url": "https://www.larepublica.co/alta-gerencia/nueva-york-zurich-y-singapur-las-ciudades-con-los-arriendos-mas-caros-en-el-mundo-4545632",
-        "fecha_portada": "",
-        "titulo_fuente": "Nueva York, Sann Francisco, Zúrich y Singapur, las ciudades con los arriendos más caros",
-        "capturado": "2026-12-13T01:59:19-05:00"
-      },
-      {
-        "titulo": "León XIV consideraría viajar a Colombia en su siguiente recorrido por América del Sur",
-        "url": "https://www.larepublica.co/globoeconomia/leon-xiv-contemplaria-visitar-colombia-en-una-proxima-gira-por-sudamerica-4545781",
-        "fecha_portada": "",
-        "titulo_fuente": "León XIV contemplaría visitar Colombia en una próxima gira por Sudamérica",
-        "capturado": "2026-12-13T01:59:19-05:00"
-      },
-      {
-        "titulo": "Augusto Beltrán asume la presidencia de Fedegán tras la partida de José Félix Lafaurie del gremio",
-        "url": "https://www.larepublica.co/economia/augusto-beltran-llega-a-fedegan-tras-la-salida-de-jose-felix-lafaurie-del-gremio-4545281",
-        "fecha_portada": "12/12/2026",
-        "titulo_fuente": "Augusto Beltrán llega a presidir Fedegán tras la salida de José Félix Lafaurie del gremio",
-        "capturado": "2026-12-12T12:28:57-05:00"
       }
     ],
     "Bolsas": [
