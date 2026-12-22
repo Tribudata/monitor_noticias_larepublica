@@ -1,7 +1,7 @@
 {
   "fuente": "https://www.larepublica.co/",
-  "actualizado": "2026-12-22T13:22:35-05:00",
-  "nuevos_en_esta_corrida": 4,
+  "actualizado": "2026-12-22T18:22:51-05:00",
+  "nuevos_en_esta_corrida": 5,
   "etiquetas": {
     "Hacienda": [
       {
@@ -427,6 +427,41 @@
     ],
     "Bolsas": [
       {
+        "titulo": "El dólar finalizó en $3.473,33, con un incremento de $67,5 frente a la TRM del día de $3.405,82",
+        "url": "https://www.larepublica.co/finanzas/precios-del-dolar-y-del-petroleo-hoy-22-de-diciembre-de-2026-4552114",
+        "fecha_portada": "",
+        "titulo_fuente": "Dólar cerró en $3.473,33, un alza de $67,5 frente a la TRM del día, que se ubicó en $3.405,82",
+        "capturado": "2026-12-22T18:22:51-05:00"
+      },
+      {
+        "titulo": "El oro continúa a la baja tras el alza esperada de tasas y la inflación en Estados Unidos",
+        "url": "https://www.larepublica.co/finanzas/el-oro-sigue-cayendo-ante-la-subida-prevista-de-tasas-y-la-inflacion-de-estados-unidos-4552112",
+        "fecha_portada": "22/12/2026",
+        "titulo_fuente": "El oro sigue cayendo ante la subida prevista de tasas y la inflación de Estados Unidos",
+        "capturado": "2026-12-22T18:22:51-05:00"
+      },
+      {
+        "titulo": "Ecopetrol encabeza el mercado local, Europa sube y Asia baja debido a temores por la IA",
+        "url": "https://www.larepublica.co/finanzas/ecopetrol-lidera-bolsa-local-mientras-europa-avanza-y-asia-cae-por-temores-a-la-ia-4552657",
+        "fecha_portada": "22/12/2026",
+        "titulo_fuente": "Ecopetrol lidera bolsa local, mientras Europa avanza y Asia cae por temores a la IA",
+        "capturado": "2026-12-22T18:22:51-05:00"
+      },
+      {
+        "titulo": "Frenos a chips para China afectan a Wall Street y causan bajas en las bolsas asiáticas",
+        "url": "https://www.larepublica.co/finanzas/restricciones-de-chips-a-china-golpean-a-wall-street-y-provocan-caidas-en-bolsas-asiaticas-4552599",
+        "fecha_portada": "",
+        "titulo_fuente": "Restricciones de chips a China golpean a Wall Street y provocan caídas en bolsas asiáticas",
+        "capturado": "2026-12-22T18:22:51-05:00"
+      },
+      {
+        "titulo": "GEB y Sura están entre los títulos nacionales sugeridos para invertir el año entrante",
+        "url": "https://www.larepublica.co/finanzas/geb-y-sura-entre-las-acciones-locales-recomendadas-para-invertir-el-proximo-ano-4551939",
+        "fecha_portada": "",
+        "titulo_fuente": "GEB y Sura, entre las acciones locales recomendadas para invertir el próximo año",
+        "capturado": "2026-12-22T18:22:51-05:00"
+      },
+      {
         "titulo": "El dólar finalizó en $3.406,11, una baja de $39 frente a la TRM, que quedó en $3.445,69",
         "url": "https://www.larepublica.co/finanzas/precio-del-dolar-y-petroleo-hoy-21-de-diciembre-4551289",
         "fecha_portada": "",
@@ -810,41 +845,6 @@
         "fecha_portada": "",
         "titulo_fuente": "El dólar cerró la jornada al alza en $3.523,08, con un aumento de $5,65 frente a la TRM",
         "capturado": "2026-12-04T13:10:28-05:00"
-      },
-      {
-        "titulo": "Nuam informó ingresos operacionales de US$52,34 millones para el tercer trimestre",
-        "url": "https://www.larepublica.co/finanzas/nuam-reporto-ingresos-operacionales-por-us-52-34-millones-para-el-tercer-trimestre-4540769",
-        "fecha_portada": "",
-        "titulo_fuente": "Nuam reportó ingresos operacionales por US$52,34 millones para el tercer trimestre",
-        "capturado": "2026-12-04T13:10:28-05:00"
-      },
-      {
-        "titulo": "El oro baja presionado por la fortaleza del dólar previo a la publicación de datos de empleo en EE. UU",
-        "url": "https://www.larepublica.co/finanzas/el-oro-cae-lastrado-por-la-fortaleza-del-dolar-antes-de-datos-de-empleo-en-ee-uu-4540537",
-        "fecha_portada": "",
-        "titulo_fuente": "Oro cae lastrado por fortaleza del dólar antes de publicación de datos de empleo en EE.UU.",
-        "capturado": "2026-12-04T13:10:28-05:00"
-      },
-      {
-        "titulo": "El Stoxx Europe 600 avanzó un 0,2%, acumulando su séptima jornada seguida de ganancias",
-        "url": "https://www.larepublica.co/finanzas/el-stoxx-europe-600-subio-0-2-acumulando-su-septimo-dia-consecutivo-de-ganancias-4540941",
-        "fecha_portada": "04/12/2026",
-        "titulo_fuente": "El Stoxx Europe 600 subió 0,2%, acumulando su séptimo día consecutivo de ganancias",
-        "capturado": "2026-12-04T13:10:28-05:00"
-      },
-      {
-        "titulo": "La estimación media del dólar para el cierre de este año aumentó de $3.281 a $3.444",
-        "url": "https://www.larepublica.co/finanzas/de-3-281-a-3-444-subio-la-proyeccion-promedio-del-dolar-para-cierre-de-este-ano-4540303",
-        "fecha_portada": "",
-        "titulo_fuente": "De $3.281 a $3.444 subió la proyección promedio del dólar para cierre de este año",
-        "capturado": "2026-12-04T04:02:09-05:00"
-      },
-      {
-        "titulo": "Global66 presentó cuenta de inversión para adquirir 7.000 acciones en el mercado de EE.UU.",
-        "url": "https://www.larepublica.co/finanzas/global66-lanzo-cuenta-de-inversiones-para-comprar-7-000-acciones-en-el-mercado-de-ee-uu-4540385",
-        "fecha_portada": "",
-        "titulo_fuente": "Global66 lanzó cuenta de inversiones para comprar 7.000 acciones en el mercado de EE.UU.",
-        "capturado": "2026-12-04T04:02:09-05:00"
       }
     ]
   }
