@@ -1,9 +1,58 @@
 {
   "fuente": "https://www.larepublica.co/",
-  "actualizado": "2026-12-23T05:35:38-05:00",
-  "nuevos_en_esta_corrida": 0,
+  "actualizado": "2026-12-23T12:38:59-05:00",
+  "nuevos_en_esta_corrida": 14,
   "etiquetas": {
     "Hacienda": [
+      {
+        "titulo": "Desempeño de altos funcionarios en la Gran Encuesta Empresarial",
+        "url": "https://www.larepublica.co/especiales/la-gran-encuesta-empresarial-xxxi/asi-les-fue-a-altos-funcionarios-del-gobierno-de-la-espriella-en-la-primera-encuesta-empresarial-del-diario-la-republica-4552620",
+        "fecha_portada": "",
+        "titulo_fuente": "Así les fue a altos funcionarios en la Gran Encuesta Empresarial",
+        "capturado": "2026-12-23T12:38:59-05:00"
+      },
+      {
+        "titulo": "Gobierno avaló 103 proyectos de paz por $702.598 millones en nueve subregiones Pdet",
+        "url": "https://www.larepublica.co/economia/gobierno-aprobo-103-proyectos-de-paz-por-702-598-millones-en-nueve-subregiones-pdet-4553386",
+        "fecha_portada": "",
+        "titulo_fuente": "Gobierno aprobó 103 proyectos de paz por $702.598 millones en nueve subregiones Pdet",
+        "capturado": "2026-12-23T12:38:59-05:00"
+      },
+      {
+        "titulo": "El 31 de diciembre Bogotá suspenderá el pico y placa a vehículos particulares",
+        "url": "https://www.larepublica.co/economia/bogota-levantara-el-pico-y-placa-para-los-vehiculos-particulares-el-31-de-diciembre-4553246",
+        "fecha_portada": "23/12/2026",
+        "titulo_fuente": "Bogotá levantará el pico y placa para los vehículos particulares el 31 de diciembre",
+        "capturado": "2026-12-23T12:38:59-05:00"
+      },
+      {
+        "titulo": "Ecopetrol recortaría 30% de su personal de vigilancia afectando cerca de 900 trabajadores",
+        "url": "https://www.larepublica.co/economia/ecopetrol-reduciria-30-el-personal-de-vigilancia-recorte-afectaria-a-cerca-de-900-trabajadores-4553252",
+        "fecha_portada": "",
+        "titulo_fuente": "Ecopetrol reduciría 30% el personal de vigilancia afectando cerca de 900 trabajadores",
+        "capturado": "2026-12-23T12:38:59-05:00"
+      },
+      {
+        "titulo": "La nueva tributaria brindaría una mejora fiscal equivalente a 2% del PIB para 2027",
+        "url": "https://www.larepublica.co/economia/la-nueva-tributaria-generaria-una-mejora-fiscal-equivalente-a-2-del-pib-en-2027-segun-bancolombia-y-grupo-cibest-4552461",
+        "fecha_portada": "23/12/2026",
+        "titulo_fuente": "La nueva tributaria generaría una mejora fiscal equivalente a 2% del PIB para 2027",
+        "capturado": "2026-12-23T12:38:59-05:00"
+      },
+      {
+        "titulo": "Aerocivil prevé inversiones por $1 billón para modernizar los sistemas de navegación",
+        "url": "https://www.larepublica.co/economia/aerocivil-proyecta-inversiones-por-1-billon-para-modernizar-los-sistemas-de-navegacion-4553331",
+        "fecha_portada": "",
+        "titulo_fuente": "Aerocivil proyecta inversiones por $1 billón para modernizar los sistemas de navegación",
+        "capturado": "2026-12-23T12:38:59-05:00"
+      },
+      {
+        "titulo": "Sueldos desde $5 millones tributarán casi $700.000 en renta a partir de 2027",
+        "url": "https://www.larepublica.co/especiales/la-cascada-tributaria/salarios-desde-5-millones-al-mes-pagaran-casi-700-000-en-impuesto-de-renta-desde-2027-con-la-nueva-tributaria-4551222",
+        "fecha_portada": "22/12/2026",
+        "titulo_fuente": "Salarios desde $5 millones pagarán casi $700.000 en renta desde 2027",
+        "capturado": "2026-12-23T12:38:59-05:00"
+      },
       {
         "titulo": "Dian dispone citas para pedir el reintegro del IVA en carros eléctricos e híbridos",
         "url": "https://www.larepublica.co/economia/dian-habilita-turnos-para-solicitar-devolucion-del-iva-de-vehiculos-electricos-e-hibridos-4552255",
@@ -374,58 +423,58 @@
         "fecha_portada": "15/12/2026",
         "titulo_fuente": "Panorama en Colombia de cara al aumento de más de 10% del salario mínimo para 2027",
         "capturado": "2026-12-15T22:15:40-05:00"
-      },
-      {
-        "titulo": "Pequeñas y medianas cervecerías plantean impuesto por escalas de $55 en la tributaria",
-        "url": "https://www.larepublica.co/economia/pequenas-y-medianas-cervecerias-proponen-impuesto-escalonado-de-55-en-la-tributaria-en-el-congreso-con-la-ley-de-rescate-4547685",
-        "fecha_portada": "",
-        "titulo_fuente": "Pequeñas y medianas cervecerías proponen impuesto escalonado de $55 en la tributaria",
-        "capturado": "2026-12-15T22:15:40-05:00"
-      },
-      {
-        "titulo": "Fenalco solicita revisar los impuestos a la cerveza y a las bebidas azucaradas",
-        "url": "https://www.larepublica.co/economia/fenalco-pide-revisar-los-impuestos-a-la-cerveza-y-a-las-bebidas-azucaradas-4547358",
-        "fecha_portada": "",
-        "titulo_fuente": "Fenalco pide revisar los impuestos a la cerveza y a las bebidas azucaradas",
-        "capturado": "2026-12-15T22:15:40-05:00"
-      },
-      {
-        "titulo": "Acuerdo se abre camino con el paso de la Ley de Rescate a segundo debate",
-        "url": "https://www.larepublica.co/economia/ley-de-rescate-llega-a-segundo-debate-con-40-billones-menos-en-recaudacion-4546782",
-        "fecha_portada": "15/12/2026",
-        "titulo_fuente": "Concertación se abre paso con avance de la Ley de Rescate para segundo debate",
-        "capturado": "2026-12-15T02:47:46-05:00"
-      },
-      {
-        "titulo": "El G20 agrupa 85% del PIB mundial; tensiones comerciales y geopolíticas son temas a tratar",
-        "url": "https://www.larepublica.co/globoeconomia/el-g20-reune-85-del-pib-mundial-en-miami-4546975",
-        "fecha_portada": "",
-        "titulo_fuente": "El G20 reúne 85% del PIB mundial, tensiones comerciales y geopolíticas, temas a tratar",
-        "capturado": "2026-12-15T02:47:46-05:00"
-      },
-      {
-        "titulo": "Ponencia de la Ley de Rescate plantea nuevos tributos al sistema eléctrico nacional",
-        "url": "https://www.larepublica.co/economia/nueva-ponencia-de-la-ley-de-rescate-propone-nuevos-impuestos-al-sistema-electrico-4546919",
-        "fecha_portada": "",
-        "titulo_fuente": "Ponencia de la Ley de Rescate propone nuevos impuestos al sistema eléctrico nacional",
-        "capturado": "2026-12-15T02:47:46-05:00"
-      },
-      {
-        "titulo": "Abelardo de la Espriella comunicó que Colombia cortó relaciones con Cuba y Nicaragua",
-        "url": "https://www.larepublica.co/economia/ruptura-de-relaciones-de-colombia-con-cuba-y-nicaragua-4547023",
-        "fecha_portada": "14/12/2026",
-        "titulo_fuente": "Abelardo de la Espriella informó que Colombia rompió relaciones con Cuba y Nicaragua",
-        "capturado": "2026-12-15T02:47:46-05:00"
-      },
-      {
-        "titulo": "La ponencia de la Ley de Rescate se expondrá esta tarde y se discutirá desde mañana",
-        "url": "https://www.larepublica.co/economia/ponencia-de-la-ley-de-rescate-se-presentara-esta-tarde-y-se-debatira-a-partir-de-manana-4546565",
-        "fecha_portada": "",
-        "titulo_fuente": "Ponencia de la Ley de Rescate se presentará esta tarde y se debatirá a partir de mañana",
-        "capturado": "2026-12-15T02:47:46-05:00"
       }
     ],
     "Bolsas": [
+      {
+        "titulo": "El dólar cambió de rumbo y se ubica en $3.468.97, $6,73 menos que la TRM de $3.472,70",
+        "url": "https://www.larepublica.co/finanzas/precios-del-dolar-y-del-petroleo-hoy-23-de-diciembre-de-2026-4553236",
+        "fecha_portada": "",
+        "titulo_fuente": "El dólar revirtió la tendencia y cotiza en $3.468.97, $6,73 por debajo de la TRM, $3.472,70",
+        "capturado": "2026-12-23T12:38:59-05:00"
+      },
+      {
+        "titulo": "Moody’s fue la firma que más se aproximó al valor actual del dólar para el cierre de año",
+        "url": "https://www.larepublica.co/finanzas/moody-s-fue-la-entidad-que-mas-se-acerco-al-precio-actual-del-dolar-para-final-de-ano-4552819",
+        "fecha_portada": "23/12/2026",
+        "titulo_fuente": "Moody’s fue la entidad que más se acercó al precio actual del dólar para final de año",
+        "capturado": "2026-12-23T12:38:59-05:00"
+      },
+      {
+        "titulo": "El oro sigue sin variaciones mientras los operadores aguardan cifras de inflación",
+        "url": "https://www.larepublica.co/finanzas/el-oro-se-mantiene-estable-mientras-los-operadores-esperan-datos-clave-sobre-la-inflacion-4553282",
+        "fecha_portada": "",
+        "titulo_fuente": "El oro se mantiene estable mientras los operadores esperan datos de inflación",
+        "capturado": "2026-12-23T12:38:59-05:00"
+      },
+      {
+        "titulo": "Los mercados bursátiles más importantes de Europa vivieron una sesión positiva",
+        "url": "https://www.larepublica.co/finanzas/los-principales-mercados-bursatiles-de-europa-registraron-una-jornada-positiva-4553489",
+        "fecha_portada": "23/12/2026",
+        "titulo_fuente": "Los principales mercados bursátiles de Europa registraron una jornada positiva",
+        "capturado": "2026-12-23T12:38:59-05:00"
+      },
+      {
+        "titulo": "Grupo Éxito informó el desembolso del tercer pago de dividendos por $69.000 millones",
+        "url": "https://www.larepublica.co/finanzas/grupo-exito-anuncio-pago-de-la-tercera-cuota-de-dividendos-por-69-000-millones-4553461",
+        "fecha_portada": "",
+        "titulo_fuente": "Grupo Éxito anunció pago de la tercera cuota de dividendos por $69.000 millones",
+        "capturado": "2026-12-23T12:38:59-05:00"
+      },
+      {
+        "titulo": "Davivienda Corredores informó que entregará más de $13.618 millones por rendimientos",
+        "url": "https://www.larepublica.co/finanzas/davivienda-corredores-anuncio-que-pagara-13-618-en-rendimientos-4553435",
+        "fecha_portada": "",
+        "titulo_fuente": "Davivienda Corredores anunció que pagará más de $13.618 millones en rendimientos",
+        "capturado": "2026-12-23T12:38:59-05:00"
+      },
+      {
+        "titulo": "Nuam aplicará jornadas especiales de funcionamiento en sus tres mercados por fin de año",
+        "url": "https://www.larepublica.co/finanzas/nuam-tendra-horarios-especiales-de-operacion-en-sus-tres-mercados-por-el-cierre-de-ano-4553270",
+        "fecha_portada": "",
+        "titulo_fuente": "Nuam tendrá horarios especiales de operación en sus tres mercados por el cierre de año",
+        "capturado": "2026-12-23T12:38:59-05:00"
+      },
       {
         "titulo": "El dólar finalizó en $3.473,33, con un incremento de $67,5 frente a la TRM del día de $3.405,82",
         "url": "https://www.larepublica.co/finanzas/precios-del-dolar-y-del-petroleo-hoy-22-de-diciembre-de-2026-4552114",
@@ -796,55 +845,6 @@
         "fecha_portada": "07/12/2026",
         "titulo_fuente": "Oro se estabiliza tras máximo en dos semanas, con foco en reunión de la FED",
         "capturado": "2026-12-07T09:36:34-05:00"
-      },
-      {
-        "titulo": "BlackRock recomienda dar más peso a los bonos estadounidenses para el siguiente año",
-        "url": "https://www.larepublica.co/finanzas/blackrock-recomienda-dar-mayor-protagonismo-a-los-bonos-norteamericanos-en-2027-4540980",
-        "fecha_portada": "",
-        "titulo_fuente": "BlackRock aconseja dar mayor relevancia a los bonos norteamericanos para el próximo año",
-        "capturado": "2026-12-07T09:36:34-05:00"
-      },
-      {
-        "titulo": "El bitcoin logra estabilidad luego de recibir garantías frente a las amenazas al cifrado de IA",
-        "url": "https://www.larepublica.co/globoeconomia/el-bitcoin-se-estabiliza-tras-las-garantias-recibidas-sobre-las-amenazas-al-cifrado-mediante-ia-4541959",
-        "fecha_portada": "",
-        "titulo_fuente": "El bitcoin se estabiliza tras las garantías recibidas sobre las amenazas al cifrado de IA",
-        "capturado": "2026-12-06T17:58:54-05:00"
-      },
-      {
-        "titulo": "El dólar subió 19,1% entre agosto y noviembre en medio de tensiones globales",
-        "url": "https://www.larepublica.co/finanzas/el-dolar-repunto-19-1-entre-agosto-y-noviembre-en-medio-de-tensiones-globales-4541119",
-        "fecha_portada": "05/12/2026",
-        "titulo_fuente": "El dólar repuntó 19,1% entre agosto y noviembre en medio de tensiones globales",
-        "capturado": "2026-12-05T13:13:24-05:00"
-      },
-      {
-        "titulo": "El indicador de temor en el mercado de bitcoin y criptoactivos llega a su punto más bajo",
-        "url": "https://www.larepublica.co/globoeconomia/el-indice-del-miedo-en-bitcoin-y-las-criptomonedas-esta-tocando-fondo-4541146",
-        "fecha_portada": "",
-        "titulo_fuente": "El índice del miedo en el mercado de bitcoin y criptomonedas está tocando fondo",
-        "capturado": "2026-12-05T04:16:53-05:00"
-      },
-      {
-        "titulo": "El desplome del bitcoin se intensifica a US$51.000 por miedos a la IA y a la computación cuántica",
-        "url": "https://www.larepublica.co/globoeconomia/caida-de-bitcoin-se-agudiza-por-temores-a-la-ia-y-la-computacion-cuantica-4540935",
-        "fecha_portada": "",
-        "titulo_fuente": "Caída de bitcoin se agudiza a US$51.000 por temores a la IA y la computación cuántica",
-        "capturado": "2026-12-04T20:05:52-05:00"
-      },
-      {
-        "titulo": "Dividendos mundiales subieron 7,1% en el tercer trimestre y Colombia distribuyó US$700 millones",
-        "url": "https://www.larepublica.co/finanzas/dividendos-globales-crecieron-7-1-en-el-tercer-trimestre-4540958",
-        "fecha_portada": "",
-        "titulo_fuente": "Dividendos globales crecieron 7,1% en el tercer trimestre y Colombia repartió US$700 millones",
-        "capturado": "2026-12-04T20:05:52-05:00"
-      },
-      {
-        "titulo": "El dólar finalizó la sesión al alza en $3.523,08, subiendo $5,65 frente a la TRM",
-        "url": "https://www.larepublica.co/finanzas/precio-del-dolar-y-petroleo-hoy-4-de-diciembre-4540663",
-        "fecha_portada": "",
-        "titulo_fuente": "El dólar cerró la jornada al alza en $3.523,08, con un aumento de $5,65 frente a la TRM",
-        "capturado": "2026-12-04T13:10:28-05:00"
       }
     ]
   }
