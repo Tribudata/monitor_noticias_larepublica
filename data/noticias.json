@@ -1,9 +1,23 @@
 {
   "fuente": "https://www.larepublica.co/",
-  "actualizado": "2026-12-23T12:38:59-05:00",
-  "nuevos_en_esta_corrida": 14,
+  "actualizado": "2026-12-23T17:19:25-05:00",
+  "nuevos_en_esta_corrida": 4,
   "etiquetas": {
     "Hacienda": [
+      {
+        "titulo": "Las notarías modificarán sus horarios de atención en las fiestas",
+        "url": "https://www.larepublica.co/economia/notarias-tendran-horarios-especiales-durante-las-festividades-estas-son-las-fechas-clave-4553576",
+        "fecha_portada": "23/12/2026",
+        "titulo_fuente": "Notarías tendrán horarios especiales durante las festividades",
+        "capturado": "2026-12-23T17:19:25-05:00"
+      },
+      {
+        "titulo": "Moody’s Ratings asignó nota de Baa3 con perspectiva negativa al Grupo Energía Bogotá",
+        "url": "https://www.larepublica.co/finanzas/moody-s-ratings-califico-al-grupo-energia-bogota-en-baa3-con-perspectiva-negativa-4553557",
+        "fecha_portada": "",
+        "titulo_fuente": "Moody’s Ratings calificó al Grupo Energía Bogotá en Baa3 con perspectiva negativa",
+        "capturado": "2026-12-23T17:19:25-05:00"
+      },
       {
         "titulo": "Desempeño de altos funcionarios en la Gran Encuesta Empresarial",
         "url": "https://www.larepublica.co/especiales/la-gran-encuesta-empresarial-xxxi/asi-les-fue-a-altos-funcionarios-del-gobierno-de-la-espriella-en-la-primera-encuesta-empresarial-del-diario-la-republica-4552620",
@@ -409,23 +423,23 @@
         "fecha_portada": "15/12/2026",
         "titulo_fuente": "Gobierno presenta el Plan de Destrabe para poder agilizar trámites y facilitar la inversión",
         "capturado": "2026-12-15T22:15:40-05:00"
-      },
-      {
-        "titulo": "El gasto pensional por elevar el salario mínimo ascendería a $61 billones en 30 años",
-        "url": "https://www.larepublica.co/economia/el-costo-pensional-de-subir-el-salario-minimo-seria-de-61-billones-en-30-anos-4547313",
-        "fecha_portada": "",
-        "titulo_fuente": "El costo pensional de aumentar el salario mínimo ascendería a $61 billones en 30 años",
-        "capturado": "2026-12-15T22:15:40-05:00"
-      },
-      {
-        "titulo": "Escenario en Colombia ante el incremento superior a 10% del salario mínimo para 2027",
-        "url": "https://www.larepublica.co/economia/panorama-en-colombia-de-cara-al-aumento-de-mas-de-10-del-salario-minimo-para-2027-4547982",
-        "fecha_portada": "15/12/2026",
-        "titulo_fuente": "Panorama en Colombia de cara al aumento de más de 10% del salario mínimo para 2027",
-        "capturado": "2026-12-15T22:15:40-05:00"
       }
     ],
     "Bolsas": [
+      {
+        "titulo": "Precio del dólar en casas de cambio y billeteras luego de alcanzar tope de $3.500",
+        "url": "https://www.larepublica.co/finanzas/asi-quedo-el-dolar-en-casas-de-cambio-y-billeteras-tras-tocar-maximo-de-3-500-4553659",
+        "fecha_portada": "23/12/2026",
+        "titulo_fuente": "Así quedó el dólar en casas de cambio y billeteras tras tocar máximo de $3.500",
+        "capturado": "2026-12-23T17:19:25-05:00"
+      },
+      {
+        "titulo": "Corficolombiana encabezó ganancias locales mientras Europa y Wall Street finalizaron al alza",
+        "url": "https://www.larepublica.co/finanzas/corficolombiana-lidero-ganancias-locales-mientras-europa-y-wall-street-cerraron-al-alza-4553489",
+        "fecha_portada": "",
+        "titulo_fuente": "Corficolombiana lideró ganancias locales mientras Europa y Wall Street cerraron al alza",
+        "capturado": "2026-12-23T17:19:25-05:00"
+      },
       {
         "titulo": "El dólar cambió de rumbo y se ubica en $3.468.97, $6,73 menos que la TRM de $3.472,70",
         "url": "https://www.larepublica.co/finanzas/precios-del-dolar-y-del-petroleo-hoy-23-de-diciembre-de-2026-4553236",
@@ -830,20 +844,6 @@
         "url": "https://www.larepublica.co/finanzas/precio-del-dolar-y-petroleo-hoy-7-de-diciembre-4542236",
         "fecha_portada": "",
         "titulo_fuente": "El dólar cotiza a la baja mientras inversionistas están expectantes al IPC de noviembre",
-        "capturado": "2026-12-07T09:36:34-05:00"
-      },
-      {
-        "titulo": "El bitcoin se repone y asciende hasta 10% tras los fuertes descensos de días recientes",
-        "url": "https://www.larepublica.co/globoeconomia/el-bitcoin-rebota-hasta-10-tras-desplomarse-30-y-tocar-minimos-desde-enero-de-2024-4542270",
-        "fecha_portada": "",
-        "titulo_fuente": "El bitcoin se recupera y sube hasta 10% tras las fuertes caídas de los últimos días",
-        "capturado": "2026-12-07T09:36:34-05:00"
-      },
-      {
-        "titulo": "El oro se equilibra tras el máximo de dos semanas, atento a la reunión de la FED",
-        "url": "https://www.larepublica.co/finanzas/precio-del-oro-hoy-7-de-diciembre-4542168",
-        "fecha_portada": "07/12/2026",
-        "titulo_fuente": "Oro se estabiliza tras máximo en dos semanas, con foco en reunión de la FED",
         "capturado": "2026-12-07T09:36:34-05:00"
       }
     ]
