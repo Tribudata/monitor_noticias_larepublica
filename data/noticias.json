@@ -1,9 +1,16 @@
 {
   "fuente": "https://www.larepublica.co/",
-  "actualizado": "2026-12-23T17:19:25-05:00",
-  "nuevos_en_esta_corrida": 4,
+  "actualizado": "2026-12-23T21:48:25-05:00",
+  "nuevos_en_esta_corrida": 1,
   "etiquetas": {
     "Hacienda": [
+      {
+        "titulo": "Banrep alerta que la inflación mantendría presiones en 2027 por el salario mínimo y El Niño",
+        "url": "https://www.larepublica.co/economia/banrep-advierte-que-inflacion-seguiria-presionada-en-2027-por-salario-minimo-y-el-nino-4553850",
+        "fecha_portada": "23/12/2026",
+        "titulo_fuente": "Banrep advierte que inflación seguiría presionada en 2027 por salario mínimo y El Niño",
+        "capturado": "2026-12-23T21:48:25-05:00"
+      },
       {
         "titulo": "Las notarías modificarán sus horarios de atención en las fiestas",
         "url": "https://www.larepublica.co/economia/notarias-tendran-horarios-especiales-durante-las-festividades-estas-son-las-fechas-clave-4553576",
@@ -415,13 +422,6 @@
         "url": "https://www.larepublica.co/economia/cut-y-cpc-se-apartan-del-acuerdo-sobre-el-aumento-del-salario-minimo-4547496",
         "fecha_portada": "15/12/2026",
         "titulo_fuente": "Central Unitaria de Trabajadores se aparta del acuerdo sobre salario mínimo",
-        "capturado": "2026-12-15T22:15:40-05:00"
-      },
-      {
-        "titulo": "Gobierno lanza el Plan de Destrabe para agilizar trámites y facilitar la inversión",
-        "url": "https://www.larepublica.co/economia/gobierno-presenta-el-plan-de-destrabe-para-poder-agilizar-tramites-y-facilitar-la-inversion-4547193",
-        "fecha_portada": "15/12/2026",
-        "titulo_fuente": "Gobierno presenta el Plan de Destrabe para poder agilizar trámites y facilitar la inversión",
         "capturado": "2026-12-15T22:15:40-05:00"
       }
     ],
