@@ -1,9 +1,37 @@
 {
   "fuente": "https://www.larepublica.co/",
-  "actualizado": "2026-12-24T04:32:46-05:00",
-  "nuevos_en_esta_corrida": 5,
+  "actualizado": "2026-12-24T11:53:15-05:00",
+  "nuevos_en_esta_corrida": 6,
   "etiquetas": {
     "Hacienda": [
+      {
+        "titulo": "Cundinamarca progresa en declarar calamidad pública por impactos de El Niño",
+        "url": "https://www.larepublica.co/economia/cundinamarca-avanza-en-declaratoria-de-calamidad-publica-por-efectos-de-el-nino-4553978",
+        "fecha_portada": "24/12/2026",
+        "titulo_fuente": "Cundinamarca avanza en declaratoria de calamidad pública por efectos de El Niño",
+        "capturado": "2026-12-24T11:53:15-05:00"
+      },
+      {
+        "titulo": "Colombia y Ucrania pactan trabajo conjunto en tecnología y desminado humanitario",
+        "url": "https://www.larepublica.co/globoeconomia/colombia-y-ucrania-acuerdan-cooperacion-en-tecnologia-militar-y-desminado-humanitario-4554066",
+        "fecha_portada": "24/12/2026",
+        "titulo_fuente": "Colombia y Ucrania acuerdan cooperación en tecnología y desminado humanitario",
+        "capturado": "2026-12-24T11:53:15-05:00"
+      },
+      {
+        "titulo": "Coviandina aplicará carril reversible en la ruta Bogotá Villavicencio por Navidad",
+        "url": "https://www.larepublica.co/economia/coviandina-implementara-reversible-en-la-via-de-bogota-villavicencio-por-navidad-4554036",
+        "fecha_portada": "24/12/2026",
+        "titulo_fuente": "Coviandina implementará reversible en la vía de Bogotá Villavicencio por Navidad",
+        "capturado": "2026-12-24T11:53:15-05:00"
+      },
+      {
+        "titulo": "Designan a José Fernando Flórez Ruiz como embajador alterno de Colombia ante la ONU",
+        "url": "https://www.larepublica.co/economia/jose-fernando-florez-ruiz-fue-nombrado-embajador-alterno-de-colombia-ante-la-onu-4554099",
+        "fecha_portada": "24/12/2026",
+        "titulo_fuente": "José Fernando Flórez Ruiz fue nombrado embajador alterno de Colombia ante la ONU",
+        "capturado": "2026-12-24T11:53:15-05:00"
+      },
       {
         "titulo": "Pese a la Ley de Ajuste Fiscal, el déficit del país alcanzaría mínimo $150 billones en 2027",
         "url": "https://www.larepublica.co/economia/aun-con-ley-de-ajuste-fiscal-el-deficit-nacional-llegaria-a-al-menos-150-billones-para-2027-4553471",
@@ -395,37 +423,23 @@
         "fecha_portada": "",
         "titulo_fuente": "El impacto de la Ley de Rescate en la compra de carros eléctricos e híbridos",
         "capturado": "2026-12-16T21:35:23-05:00"
-      },
-      {
-        "titulo": "Cepal redujo estimación del PIB de Colombia a 2,1% para 2026 y 2% el año entrante",
-        "url": "https://www.larepublica.co/globoeconomia/cepal-ajusta-prevision-del-pib-colombiano-a-2-1-en-2026-y-2-el-otro-ano-4548204",
-        "fecha_portada": "16/12/2026",
-        "titulo_fuente": "Cepal revisó a la baja previsión del PIB colombiano a 2,1% en 2026 y 2% el otro año",
-        "capturado": "2026-12-16T17:25:06-05:00"
-      },
-      {
-        "titulo": "En noviembre la confianza del consumidor pasó a terreno negativo y llegó a -1,7%",
-        "url": "https://www.larepublica.co/economia/confianza-del-consumidor-cayo-a-terreno-negativo-y-se-ubico-en-1-7-en-noviembre-4548209",
-        "fecha_portada": "16/12/2026",
-        "titulo_fuente": "Confianza del consumidor cayó a terreno negativo y se ubicó en -1,7% en noviembre",
-        "capturado": "2026-12-16T17:25:06-05:00"
-      },
-      {
-        "titulo": "La Dian ratificó un nuevo remate de bienes y joyas decomisadas o aprehendidas",
-        "url": "https://www.larepublica.co/economia/la-dian-confirmo-una-nueva-subasta-de-joyas-aprehendidas-o-decomisadas-4548198",
-        "fecha_portada": "16/12/2026",
-        "titulo_fuente": "La Dian confirmó una nueva subasta de artículos y joyas aprehendidas o decomisadas",
-        "capturado": "2026-12-16T17:25:06-05:00"
-      },
-      {
-        "titulo": "Pactan el salario mínimo en $2,2 millones con auxilio de transporte incluido",
-        "url": "https://www.larepublica.co/economia/salario-minimo-se-acordo-en-2-2-millones-incluyendo-auxilio-de-transporte-4547101",
-        "fecha_portada": "",
-        "titulo_fuente": "Salario mínimo se acordó en $2,2 millones, incluyendo el auxilio de transporte",
-        "capturado": "2026-12-16T17:25:06-05:00"
       }
     ],
     "Bolsas": [
+      {
+        "titulo": "La cotización del dólar está $65 abajo de la TRM con una media de $3.385,03",
+        "url": "https://www.larepublica.co/finanzas/precio-del-dolar-y-petroleo-hoy-24-de-diciembre-4553939",
+        "fecha_portada": "",
+        "titulo_fuente": "El precio del dólar cotiza $65 por debajo de la TRM, a un valor promedio de $3.385,03",
+        "capturado": "2026-12-24T11:53:15-05:00"
+      },
+      {
+        "titulo": "El oro aumenta mientras operadores analizan el descenso del petróleo y las tasas de la FED",
+        "url": "https://www.larepublica.co/finanzas/el-oro-sube-mientras-los-operadores-sopesan-la-caida-del-petroleo-y-las-tasas-de-la-fed-4553928",
+        "fecha_portada": "",
+        "titulo_fuente": "El oro sube mientras los operadores sopesan la caída del petróleo y las tasas de la FED",
+        "capturado": "2026-12-24T11:53:15-05:00"
+      },
       {
         "titulo": "Precio del dólar en casas de cambio y billeteras luego de alcanzar tope de $3.500",
         "url": "https://www.larepublica.co/finanzas/asi-quedo-el-dolar-en-casas-de-cambio-y-billeteras-tras-tocar-maximo-de-3-500-4553659",
@@ -831,20 +845,6 @@
         "fecha_portada": "07/12/2026",
         "titulo_fuente": "Parex Resources comenzará a cotizar sus acciones en la bolsa local el 9 de diciembre",
         "capturado": "2026-12-07T22:50:58-05:00"
-      },
-      {
-        "titulo": "Bolsa de Colombia y Cementos Argos son los títulos que más se valorizan en el mercado local",
-        "url": "https://www.larepublica.co/finanzas/bolsas-caen-ante-presion-tecnologica-y-expectativa-por-decision-de-la-fed-4542423",
-        "fecha_portada": "",
-        "titulo_fuente": "La Bolsa de Colombia y Cementos Argos son las acciones más valorizadas de la bolsa local",
-        "capturado": "2026-12-07T22:50:58-05:00"
-      },
-      {
-        "titulo": "El dólar cae mientras los inversionistas están pendientes del IPC de noviembre",
-        "url": "https://www.larepublica.co/finanzas/precio-del-dolar-y-petroleo-hoy-7-de-diciembre-4542236",
-        "fecha_portada": "",
-        "titulo_fuente": "El dólar cotiza a la baja mientras inversionistas están expectantes al IPC de noviembre",
-        "capturado": "2026-12-07T09:36:34-05:00"
       }
     ]
   }
