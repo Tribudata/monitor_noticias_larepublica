@@ -1,9 +1,16 @@
 {
   "fuente": "https://www.larepublica.co/",
-  "actualizado": "2026-12-24T11:53:15-05:00",
-  "nuevos_en_esta_corrida": 6,
+  "actualizado": "2026-12-24T16:42:07-05:00",
+  "nuevos_en_esta_corrida": 2,
   "etiquetas": {
     "Hacienda": [
+      {
+        "titulo": "Grupo Energía Bogotá obtuvo cerca de US$43,8 millones por dividendos desde Brasil",
+        "url": "https://www.larepublica.co/finanzas/grupo-energia-bogota-recibio-dividendos-de-brasil-por-cerca-de-us-43-8-millones-4554153",
+        "fecha_portada": "",
+        "titulo_fuente": "Grupo Energía Bogotá recibió dividendos de Brasil por cerca de US$43,8 millones",
+        "capturado": "2026-12-24T16:42:07-05:00"
+      },
       {
         "titulo": "Cundinamarca progresa en declarar calamidad pública por impactos de El Niño",
         "url": "https://www.larepublica.co/economia/cundinamarca-avanza-en-declaratoria-de-calamidad-publica-por-efectos-de-el-nino-4553978",
@@ -416,16 +423,16 @@
         "fecha_portada": "",
         "titulo_fuente": "Cámara aprobó facultades extraordinarias para que el presidente pueda reorganizar el Estado",
         "capturado": "2026-12-16T21:35:23-05:00"
-      },
-      {
-        "titulo": "El efecto de la Ley de Rescate en la adquisición de vehículos eléctricos e híbridos",
-        "url": "https://www.larepublica.co/finanzas/este-es-el-impacto-de-la-ley-de-rescate-sobre-la-compra-de-carros-electricos-e-hibridos-4548205",
-        "fecha_portada": "",
-        "titulo_fuente": "El impacto de la Ley de Rescate en la compra de carros eléctricos e híbridos",
-        "capturado": "2026-12-16T21:35:23-05:00"
       }
     ],
     "Bolsas": [
+      {
+        "titulo": "Europa alcanza récords y Wall Street sube, pero las dudas sobre la IA detienen a Asia",
+        "url": "https://www.larepublica.co/finanzas/europa-marca-maximos-y-wall-street-avanza-pero-las-dudas-sobre-la-ia-frenan-a-asia-4554234",
+        "fecha_portada": "",
+        "titulo_fuente": "Europa marca máximos y Wall Street avanza, pero las dudas sobre la IA frenan a Asia",
+        "capturado": "2026-12-24T16:42:07-05:00"
+      },
       {
         "titulo": "La cotización del dólar está $65 abajo de la TRM con una media de $3.385,03",
         "url": "https://www.larepublica.co/finanzas/precio-del-dolar-y-petroleo-hoy-24-de-diciembre-4553939",
@@ -838,13 +845,6 @@
         "fecha_portada": "08/12/2026",
         "titulo_fuente": "Bolsas europeas suben mientras la bajada del petróleo mejora el ánimo del mercado",
         "capturado": "2026-12-08T09:57:41-05:00"
-      },
-      {
-        "titulo": "Parex Resources iniciará la negociación de sus acciones en el mercado local el 9 de diciembre",
-        "url": "https://www.larepublica.co/finanzas/parex-resources-comenzara-a-cotizar-sus-acciones-en-la-bolsa-local-el-9-de-diciembre-4542446",
-        "fecha_portada": "07/12/2026",
-        "titulo_fuente": "Parex Resources comenzará a cotizar sus acciones en la bolsa local el 9 de diciembre",
-        "capturado": "2026-12-07T22:50:58-05:00"
       }
     ]
   }
