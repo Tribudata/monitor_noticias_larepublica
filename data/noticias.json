@@ -1,9 +1,44 @@
 {
   "fuente": "https://www.larepublica.co/",
-  "actualizado": "2026-12-23T21:48:25-05:00",
-  "nuevos_en_esta_corrida": 1,
+  "actualizado": "2026-12-24T04:32:46-05:00",
+  "nuevos_en_esta_corrida": 5,
   "etiquetas": {
     "Hacienda": [
+      {
+        "titulo": "Pese a la Ley de Ajuste Fiscal, el déficit del país alcanzaría mínimo $150 billones en 2027",
+        "url": "https://www.larepublica.co/economia/aun-con-ley-de-ajuste-fiscal-el-deficit-nacional-llegaria-a-al-menos-150-billones-para-2027-4553471",
+        "fecha_portada": "",
+        "titulo_fuente": "Aún con Ley de Ajuste Fiscal, el déficit nacional llegaría a al menos $150 billones para 2027",
+        "capturado": "2026-12-24T04:32:46-05:00"
+      },
+      {
+        "titulo": "El Fondo Monetario Internacional aplaudió la aprobación de la Ley de Rescate Económico",
+        "url": "https://www.larepublica.co/economia/el-fondo-monetario-internacional-celebro-la-aprobacion-de-la-ley-de-rescate-4553496",
+        "fecha_portada": "24/12/2026",
+        "titulo_fuente": "Fondo Monetario Internacional celebró la aprobación de la Ley de Rescate Económico",
+        "capturado": "2026-12-24T04:32:46-05:00"
+      },
+      {
+        "titulo": "La reducción del gasto público motiva en Colombia el ajuste fiscal más grande en 35 años",
+        "url": "https://www.larepublica.co/economia/el-recorte-del-gasto-publico-impulsa-el-mayor-ajuste-fiscal-de-colombia-en-35-anos-4553439",
+        "fecha_portada": "",
+        "titulo_fuente": "El mayor ajuste fiscal en 35 años es impulsado por el recorte del gasto público en Colombia",
+        "capturado": "2026-12-24T04:32:46-05:00"
+      },
+      {
+        "titulo": "De esta forma se dio la primera evaluación empresarial al gabinete de Abelardo de la Espriella",
+        "url": "https://www.larepublica.co/especiales/la-gran-encuesta-empresarial-xxxi/asi-fue-la-primera-calificacion-empresarial-del-gabinete-de-abelardo-de-la-espriella-4552590",
+        "fecha_portada": "",
+        "titulo_fuente": "Así fue la primera calificación empresarial del gabinete de Abelardo de la Espriella",
+        "capturado": "2026-12-24T04:32:46-05:00"
+      },
+      {
+        "titulo": "Para 2027, más de 516.000 personas cumplirán la edad de jubilación",
+        "url": "https://www.larepublica.co/especiales/mis-documentos-2026-ii/en-2027-516-000-personas-llegaran-a-la-edad-de-pension-4553130",
+        "fecha_portada": "23/12/2026",
+        "titulo_fuente": "En 2027, más de 516.000 personas llegarán a la edad de pensión",
+        "capturado": "2026-12-24T04:32:46-05:00"
+      },
       {
         "titulo": "Banrep alerta que la inflación mantendría presiones en 2027 por el salario mínimo y El Niño",
         "url": "https://www.larepublica.co/economia/banrep-advierte-que-inflacion-seguiria-presionada-en-2027-por-salario-minimo-y-el-nino-4553850",
@@ -388,41 +423,6 @@
         "fecha_portada": "",
         "titulo_fuente": "Salario mínimo se acordó en $2,2 millones, incluyendo el auxilio de transporte",
         "capturado": "2026-12-16T17:25:06-05:00"
-      },
-      {
-        "titulo": "Divulgan hoja de vida de William de Jesús Soto para la embajada en Guatemala",
-        "url": "https://www.larepublica.co/economia/publican-hoja-de-vida-de-william-de-jesus-soto-para-embajada-en-guatemala-4548337",
-        "fecha_portada": "16/12/2026",
-        "titulo_fuente": "Publican hoja de vida de William de Jesús Soto para embajada en Guatemala",
-        "capturado": "2026-12-16T17:25:06-05:00"
-      },
-      {
-        "titulo": "Citan a sesiones extraordinarias en el Congreso para discutir y votar la reforma tributaria",
-        "url": "https://www.larepublica.co/economia/convocan-a-sesiones-extra-en-el-congreso-para-debatir-y-aprobar-la-tributaria-4548057",
-        "fecha_portada": "",
-        "titulo_fuente": "Convocan a sesiones extra en el Congreso para debatir y aprobar la reforma tributaria",
-        "capturado": "2026-12-16T17:25:06-05:00"
-      },
-      {
-        "titulo": "Incremento del sueldo mínimo se pactó en 10,10% para 2027 y alcanzará $1.927.746",
-        "url": "https://www.larepublica.co/economia/salario-minimo-en-colombia-subira-un-10-10-para-2027-y-llegara-a-1-927-746-4547429",
-        "fecha_portada": "15/12/2026",
-        "titulo_fuente": "Alza del salario mínimo se acordó en 10,10% para 2027 y llegará a $1.927.746",
-        "capturado": "2026-12-15T22:15:40-05:00"
-      },
-      {
-        "titulo": "Tras nuevo aumento de 10,1% al mínimo, el salario integral asciende a $25 millones",
-        "url": "https://www.larepublica.co/economia/con-nuevo-incremento-de-10-1-al-minimo-el-salario-integral-queda-de-25-millones-4547507",
-        "fecha_portada": "",
-        "titulo_fuente": "Con nuevo incremento de 10,1% al mínimo, el salario integral queda de $25 millones",
-        "capturado": "2026-12-15T22:15:40-05:00"
-      },
-      {
-        "titulo": "Central Unitaria de Trabajadores se retira del pacto sobre el salario mínimo",
-        "url": "https://www.larepublica.co/economia/cut-y-cpc-se-apartan-del-acuerdo-sobre-el-aumento-del-salario-minimo-4547496",
-        "fecha_portada": "15/12/2026",
-        "titulo_fuente": "Central Unitaria de Trabajadores se aparta del acuerdo sobre salario mínimo",
-        "capturado": "2026-12-15T22:15:40-05:00"
       }
     ],
     "Bolsas": [
