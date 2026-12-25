@@ -1,9 +1,37 @@
 {
   "fuente": "https://www.larepublica.co/",
-  "actualizado": "2026-12-24T20:56:53-05:00",
-  "nuevos_en_esta_corrida": 2,
+  "actualizado": "2026-12-25T03:21:40-05:00",
+  "nuevos_en_esta_corrida": 4,
   "etiquetas": {
     "Hacienda": [
+      {
+        "titulo": "El efecto fiscal de la Ley de Rescate sería de $204 billones entre 2027 y 2030",
+        "url": "https://www.larepublica.co/economia/la-ley-de-rescate-tendria-un-impacto-fiscal-de-204-billones-entre-2027-y-2030-4554161",
+        "fecha_portada": "",
+        "titulo_fuente": "La Ley de Rescate tendría un impacto fiscal de $204 billones entre 2027 y 2030",
+        "capturado": "2026-12-25T03:21:40-05:00"
+      },
+      {
+        "titulo": "Descubra los siete aspectos que retarán a la economía colombiana en 2027",
+        "url": "https://www.larepublica.co/economia/conozca-los-siete-factores-que-pondran-a-prueba-la-economia-colombiana-en-2027-4554151",
+        "fecha_portada": "25/12/2026",
+        "titulo_fuente": "Conozca los siete factores que pondrán a prueba la economía colombiana en 2027",
+        "capturado": "2026-12-25T03:21:40-05:00"
+      },
+      {
+        "titulo": "Inversiones con alivios fiscales dirigidas a disminuir el impuesto de renta",
+        "url": "https://www.larepublica.co/finanzas/las-inversiones-que-generan-beneficios-tributarios-4554108",
+        "fecha_portada": "",
+        "titulo_fuente": "Inversiones con beneficios tributarios para reducir el impuesto de renta",
+        "capturado": "2026-12-25T03:21:40-05:00"
+      },
+      {
+        "titulo": "De la Espriella promulgó la Ley de Rescate Económico que contiene recorte de gasto",
+        "url": "https://www.larepublica.co/economia/de-la-espriella-sanciono-la-ley-de-rescate-economico-que-incluye-recorte-de-gasto-4554498",
+        "fecha_portada": "24/12/2026",
+        "titulo_fuente": "De la Espriella sancionó la Ley de Rescate Económico que incluye recorte de gasto",
+        "capturado": "2026-12-25T03:21:40-05:00"
+      },
       {
         "titulo": "Grupo Energía Bogotá obtuvo cerca de US$43,8 millones por dividendos desde Brasil",
         "url": "https://www.larepublica.co/finanzas/grupo-energia-bogota-recibio-dividendos-de-brasil-por-cerca-de-us-43-8-millones-4554153",
@@ -395,34 +423,6 @@
         "fecha_portada": "",
         "titulo_fuente": "Luz verde de la Cámara a artículos de la tributaria sobre la reducción del gasto",
         "capturado": "2026-12-17T10:34:23-05:00"
-      },
-      {
-        "titulo": "Con 105 votos la Cámara de Representantes aprobó la ponencia mayoritaria",
-        "url": "https://www.larepublica.co/economia/camara-de-representantes-avalo-con-105-votos-la-ponencia-de-la-ley-de-rescate-fiscal-4548368",
-        "fecha_portada": "",
-        "titulo_fuente": "Cámara de Representantes avaló con 105 votos la ponencia mayoritaria",
-        "capturado": "2026-12-17T03:58:12-05:00"
-      },
-      {
-        "titulo": "Colombia y EE.UU. concretan un pacto que quitaría las tarifas a los envíos al exterior",
-        "url": "https://www.larepublica.co/economia/colombia-y-ee-uu-cierran-acuerdo-que-eximiria-de-aranceles-81-de-las-exportaciones-4548618",
-        "fecha_portada": "16/12/2026",
-        "titulo_fuente": "Colombia y EE.UU. cierran acuerdo que removería aranceles a las exportaciones",
-        "capturado": "2026-12-16T21:35:23-05:00"
-      },
-      {
-        "titulo": "El DNP solicita prevenir ajustes excesivos en la inversión ante la ponencia de la Ley de Rescate",
-        "url": "https://www.larepublica.co/economia/el-dnp-pide-evitar-sobreajustes-en-la-inversion-frente-a-la-ponencia-de-ley-de-rescate-4548777",
-        "fecha_portada": "16/12/2026",
-        "titulo_fuente": "El DNP pide evitar sobreajustes en la inversión frente a la ponencia de Ley de Rescate",
-        "capturado": "2026-12-16T21:35:23-05:00"
-      },
-      {
-        "titulo": "La Cámara autorizó poderes especiales al presidente para reestructurar el Estado",
-        "url": "https://www.larepublica.co/economia/camara-aprobo-facultades-extraordinarias-para-que-el-presidente-pueda-reorganizar-el-estado-4548765",
-        "fecha_portada": "",
-        "titulo_fuente": "Cámara aprobó facultades extraordinarias para que el presidente pueda reorganizar el Estado",
-        "capturado": "2026-12-16T21:35:23-05:00"
       }
     ],
     "Bolsas": [
