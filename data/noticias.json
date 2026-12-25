@@ -1,6 +1,6 @@
 {
   "fuente": "https://www.larepublica.co/",
-  "actualizado": "2026-12-24T16:42:07-05:00",
+  "actualizado": "2026-12-24T20:56:53-05:00",
   "nuevos_en_esta_corrida": 2,
   "etiquetas": {
     "Hacienda": [
@@ -427,6 +427,20 @@
     ],
     "Bolsas": [
       {
+        "titulo": "S&P 500 comenzó el impulso navideño con utilidades; se aguarda repunte en 2027",
+        "url": "https://www.larepublica.co/finanzas/s-p-500-comenzo-el-rally-navideno-con-ganancias-el-mercado-espera-un-repunte-en-2027-4554377",
+        "fecha_portada": "",
+        "titulo_fuente": "S&P 500 inició el rally navideño con ganancias; se espera repunte en 2027",
+        "capturado": "2026-12-24T20:56:53-05:00"
+      },
+      {
+        "titulo": "Grupo Sura encabezó en Nochebuena, al tiempo que Europa y Wall Street finalizaron con ganancias",
+        "url": "https://www.larepublica.co/finanzas/grupo-sura-lidero-en-nochebuena-mientras-europa-y-wall-street-cerraron-al-alza-4554234",
+        "fecha_portada": "",
+        "titulo_fuente": "Grupo Sura lideró en Nochebuena, mientras Europa y Wall Street cerraron al alza",
+        "capturado": "2026-12-24T20:56:53-05:00"
+      },
+      {
         "titulo": "Europa alcanza récords y Wall Street sube, pero las dudas sobre la IA detienen a Asia",
         "url": "https://www.larepublica.co/finanzas/europa-marca-maximos-y-wall-street-avanza-pero-las-dudas-sobre-la-ia-frenan-a-asia-4554234",
         "fecha_portada": "",
@@ -831,20 +845,6 @@
         "fecha_portada": "09/12/2026",
         "titulo_fuente": "Aproveche que las compras decembrinas serán más baratas por la caída del dólar en un año",
         "capturado": "2026-12-09T07:58:50-05:00"
-      },
-      {
-        "titulo": "El valor del oro opera en un margen reducido antes de la decisión de la Reserva Federal",
-        "url": "https://www.larepublica.co/finanzas/el-precio-del-oro-cotiza-en-un-rango-estrecho-antes-de-la-decision-de-la-reserva-federal-4543061",
-        "fecha_portada": "",
-        "titulo_fuente": "El precio del oro cotiza en un rango estrecho antes de la decisión de la Reserva Federal",
-        "capturado": "2026-12-09T07:58:50-05:00"
-      },
-      {
-        "titulo": "Mercados de Europa ganan terreno a la vez que el descenso del crudo estimula el clima bursátil",
-        "url": "https://www.larepublica.co/globoeconomia/bolsas-europeas-suben-mientras-la-bajada-del-petroleo-mejora-el-animo-del-mercado-4542817",
-        "fecha_portada": "08/12/2026",
-        "titulo_fuente": "Bolsas europeas suben mientras la bajada del petróleo mejora el ánimo del mercado",
-        "capturado": "2026-12-08T09:57:41-05:00"
       }
     ]
   }
