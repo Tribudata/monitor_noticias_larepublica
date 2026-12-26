@@ -1,9 +1,16 @@
 {
   "fuente": "https://www.larepublica.co/",
-  "actualizado": "2026-12-26T01:49:12-05:00",
+  "actualizado": "2026-12-26T08:49:58-05:00",
   "nuevos_en_esta_corrida": 1,
   "etiquetas": {
     "Hacienda": [
+      {
+        "titulo": "Elevado costo del endeudamiento e inflación lideran las amenazas económicas para 2027",
+        "url": "https://www.larepublica.co/globoeconomia/altos-costos-de-endeudamiento-e-inflacion-encabezan-los-riesgos-economicos-para-2027-4554586",
+        "fecha_portada": "",
+        "titulo_fuente": "Altos costos de endeudamiento e inflación encabezan los riesgos económicos para 2027",
+        "capturado": "2026-12-26T08:49:58-05:00"
+      },
       {
         "titulo": "Nuevos tributos entrarán en vigencia a partir de enero de 2027 y así será su cronograma",
         "url": "https://www.larepublica.co/economia/nuevos-impuestos-comenzaran-a-regir-desde-enero-de-2027-y-este-sera-su-calendario-4554628",
@@ -415,13 +422,6 @@
         "url": "https://www.larepublica.co/economia/mas-de-78-del-articulado-queda-por-debatirse-con-el-reloj-en-contra-4548949",
         "fecha_portada": "17/12/2026",
         "titulo_fuente": "Más de 78% del articulado de la tributaria queda por debatirse a contrarreloj",
-        "capturado": "2026-12-17T10:34:23-05:00"
-      },
-      {
-        "titulo": "Aquí están los artículos de la Ley de Rescate que no pasaron luego de las discusiones en plenarias",
-        "url": "https://www.larepublica.co/economia/los-articulos-de-la-ley-de-rescate-que-se-cayeron-tras-los-debates-en-plenarias-4548905",
-        "fecha_portada": "",
-        "titulo_fuente": "Estos son los artículos de la Ley de Rescate que se cayeron tras los debates en plenarias",
         "capturado": "2026-12-17T10:34:23-05:00"
       }
     ],
