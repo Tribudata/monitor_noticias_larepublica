@@ -1,9 +1,23 @@
 {
   "fuente": "https://www.larepublica.co/",
-  "actualizado": "2026-12-26T08:49:58-05:00",
-  "nuevos_en_esta_corrida": 1,
+  "actualizado": "2026-12-26T13:29:37-05:00",
+  "nuevos_en_esta_corrida": 2,
   "etiquetas": {
     "Hacienda": [
+      {
+        "titulo": "La Ley de Rescate Económico podría elevar la inflación hasta en 0,70 puntos",
+        "url": "https://www.larepublica.co/economia/ley-de-rescate-economico-podria-sumar-hasta-0-70-puntos-a-la-inflacion-de-2027-4554679",
+        "fecha_portada": "26/12/2026",
+        "titulo_fuente": "Ley de Rescate Económico podría sumar hasta 0,70 puntos a la inflación",
+        "capturado": "2026-12-26T13:29:37-05:00"
+      },
+      {
+        "titulo": "El mandatario De La Espriella dialogó con Trump acerca de seguridad y cooperación",
+        "url": "https://www.larepublica.co/economia/presidente-de-la-espriella-tuvo-conversacion-con-trump-sobre-seguridad-y-cooperacion-4554723",
+        "fecha_portada": "",
+        "titulo_fuente": "Presidente De La Espriella tuvo conversación con Trump sobre seguridad y cooperación",
+        "capturado": "2026-12-26T13:29:37-05:00"
+      },
       {
         "titulo": "Elevado costo del endeudamiento e inflación lideran las amenazas económicas para 2027",
         "url": "https://www.larepublica.co/globoeconomia/altos-costos-de-endeudamiento-e-inflacion-encabezan-los-riesgos-economicos-para-2027-4554586",
@@ -409,20 +423,6 @@
         "fecha_portada": "18/12/2026",
         "titulo_fuente": "Colombia liderará la recepción de remesas en Suramérica al cierre de este año",
         "capturado": "2026-12-18T03:55:33-05:00"
-      },
-      {
-        "titulo": "El Banco Central Europeo fijó la tasa de interés en 2,75%, su nivel más restrictivo en casi dos años",
-        "url": "https://www.larepublica.co/globoeconomia/bce-ajusta-la-tasa-de-interes-al-nivel-mas-restrictivo-en-casi-dos-anos-a-2-75-4549116",
-        "fecha_portada": "",
-        "titulo_fuente": "Banco Central Europeo ajusta la tasa de interés a 2,75%, su nivel más restrictivo en casi dos años",
-        "capturado": "2026-12-18T03:55:33-05:00"
-      },
-      {
-        "titulo": "Por encima del 78% del texto de la reforma fiscal falta por discutirse contra el reloj",
-        "url": "https://www.larepublica.co/economia/mas-de-78-del-articulado-queda-por-debatirse-con-el-reloj-en-contra-4548949",
-        "fecha_portada": "17/12/2026",
-        "titulo_fuente": "Más de 78% del articulado de la tributaria queda por debatirse a contrarreloj",
-        "capturado": "2026-12-17T10:34:23-05:00"
       }
     ],
     "Bolsas": [
