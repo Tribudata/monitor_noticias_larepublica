@@ -1,9 +1,30 @@
 {
   "fuente": "https://www.larepublica.co/",
-  "actualizado": "2026-12-27T14:14:55-05:00",
+  "actualizado": "2026-12-27T18:00:20-05:00",
   "nuevos_en_esta_corrida": 3,
   "etiquetas": {
     "Hacienda": [
+      {
+        "titulo": "Abelardo de la Espriella pretende recolocar a empleados que salgan del sector público",
+        "url": "https://www.larepublica.co/economia/de-la-espriella-convoco-al-sector-privado-para-reubicar-a-funcionarios-que-salgan-del-estado-4554904",
+        "fecha_portada": "",
+        "titulo_fuente": "Abelardo de la Espriella busca reubicar a funcionarios que salgan del Estado",
+        "capturado": "2026-12-27T18:00:20-05:00"
+      },
+      {
+        "titulo": "De La Espriella inicia un plan para reducir el Estado y examina OPS, CAR y embajadas",
+        "url": "https://www.larepublica.co/economia/de-la-espriella-activa-plan-para-recortar-el-estado-y-revisa-ops-car-y-embajadas-4554874",
+        "fecha_portada": "",
+        "titulo_fuente": "De La Espriella activa plan para recortar el Estado y revisa OPS, CAR y embajadas",
+        "capturado": "2026-12-27T18:00:20-05:00"
+      },
+      {
+        "titulo": "Es momento de que el sector público se haga responsable y disminuya la burocracia",
+        "url": "https://www.larepublica.co/economia/jaime-alberto-cabal-presidente-de-fenalco-resplado-la-iniciativa-del-gobierno-nacional-4554869",
+        "fecha_portada": "",
+        "titulo_fuente": "“Es hora de que el sector público asuma su responsabilidad y reduzca la burocracia”",
+        "capturado": "2026-12-27T18:00:20-05:00"
+      },
       {
         "titulo": "Ataque cibernético reciente a sitio de Certificados de Origen pone en alerta a la Dian",
         "url": "https://www.larepublica.co/economia/la-dian-en-alerta-por-ataque-digital-a-su-portal-de-certificados-de-origen-4554862",
@@ -402,27 +423,6 @@
         "fecha_portada": "",
         "titulo_fuente": "La economía creció 0,59% anual en octubre, el tercer dato más bajo en lo corrido de 2026",
         "capturado": "2026-12-18T14:54:37-05:00"
-      },
-      {
-        "titulo": "Moody's figura como la sola firma evaluadora que conserva a Colombia con grado de inversión",
-        "url": "https://www.larepublica.co/economia/moody-s-es-la-unica-calificadora-que-mantiene-a-colombia-con-grado-de-inversion-4549843",
-        "fecha_portada": "",
-        "titulo_fuente": "Moody's es la única calificadora que mantiene a Colombia con grado de inversión",
-        "capturado": "2026-12-18T14:54:37-05:00"
-      },
-      {
-        "titulo": "Fedesarrollo critica los incentivos tributarios para grandes inversiones y solicita tarifa de renta única",
-        "url": "https://www.larepublica.co/economia/fedesarrollo-cuestiona-beneficios-tributarios-para-grandes-inversiones-y-pide-una-tarifa-de-renta-unica-4550091",
-        "fecha_portada": "",
-        "titulo_fuente": "Fedesarrollo cuestiona beneficios tributarios para grandes inversiones y pide una tarifa de renta única",
-        "capturado": "2026-12-18T14:54:37-05:00"
-      },
-      {
-        "titulo": "Claves de la Ley de Rescate que avaló el Senado durante el segundo debate del proyecto",
-        "url": "https://www.larepublica.co/economia/este-es-el-abece-de-la-ley-de-rescate-que-aprobo-el-senado-en-segundo-debate-4549652",
-        "fecha_portada": "18/12/2026",
-        "titulo_fuente": "Este es el abecé de la Ley de Rescate que aprobó el Senado en segundo debate del proyecto",
-        "capturado": "2026-12-18T10:27:49-05:00"
       }
     ],
     "Bolsas": [
