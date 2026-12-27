@@ -1,9 +1,30 @@
 {
   "fuente": "https://www.larepublica.co/",
-  "actualizado": "2026-12-27T09:53:43-05:00",
-  "nuevos_en_esta_corrida": 0,
+  "actualizado": "2026-12-27T14:14:55-05:00",
+  "nuevos_en_esta_corrida": 3,
   "etiquetas": {
     "Hacienda": [
+      {
+        "titulo": "Ataque cibernético reciente a sitio de Certificados de Origen pone en alerta a la Dian",
+        "url": "https://www.larepublica.co/economia/la-dian-en-alerta-por-ataque-digital-a-su-portal-de-certificados-de-origen-4554862",
+        "fecha_portada": "",
+        "titulo_fuente": "La Dian en alerta por reciente ataque digital a su portal de Certificados de Origen",
+        "capturado": "2026-12-27T14:14:55-05:00"
+      },
+      {
+        "titulo": "El Gobierno prevé economizar $88.983 millones al año con la supresión de MinIgualdad",
+        "url": "https://www.larepublica.co/economia/gobierno-proyecta-ahorrar-88-983-millones-al-ano-con-el-desmonte-de-minigualdad-4554848",
+        "fecha_portada": "",
+        "titulo_fuente": "Gobierno proyecta ahorrar $88.983 millones al año con el desmonte de MinIgualdad",
+        "capturado": "2026-12-27T14:14:55-05:00"
+      },
+      {
+        "titulo": "Presidente De La Espriella dispone programa de trabajo privado para servidores salientes",
+        "url": "https://www.larepublica.co/economia/presidente-de-la-espriella-ordena-plan-de-empleo-privado-para-funcionarios-salientes-4554863",
+        "fecha_portada": "27/12/2026",
+        "titulo_fuente": "Presidente De La Espriella ordena plan de empleo privado para funcionarios salientes",
+        "capturado": "2026-12-27T14:14:55-05:00"
+      },
       {
         "titulo": "De la Espriella dispuso una reforma estatal para bajar 40% el costo de la burocracia",
         "url": "https://www.larepublica.co/economia/abelardo-de-la-espriella-ordena-reducir-40-el-costo-burocratico-del-estado-4554755",
@@ -402,27 +423,6 @@
         "fecha_portada": "18/12/2026",
         "titulo_fuente": "Este es el abecé de la Ley de Rescate que aprobó el Senado en segundo debate del proyecto",
         "capturado": "2026-12-18T10:27:49-05:00"
-      },
-      {
-        "titulo": "Las tasas de interés seguirán sin modificación en 12,25% en la junta final del año del Emisor",
-        "url": "https://www.larepublica.co/economia/tasas-de-interes-se-mantendran-inalteradas-en-12-25-en-la-ultima-junta-del-ano-4549725",
-        "fecha_portada": "",
-        "titulo_fuente": "Tasas de interés se mantendrán inalteradas en 12,25% en la última junta del año del Emisor",
-        "capturado": "2026-12-18T10:27:49-05:00"
-      },
-      {
-        "titulo": "El Parlamento autorizó al mandatario De la Espriella a modificar el Estado mediante decreto",
-        "url": "https://www.larepublica.co/economia/camara-le-da-via-libre-al-presidente-de-la-espriella-para-reformar-el-estado-por-decreto-4549493",
-        "fecha_portada": "18/12/2026",
-        "titulo_fuente": "El Congreso le dio vía libre al presidente De la Espriella para reformar el Estado por decreto",
-        "capturado": "2026-12-18T03:55:33-05:00"
-      },
-      {
-        "titulo": "Moody’s modificó a negativa la visión sobre Colombia, aunque mantuvo la calificación soberana Baa3",
-        "url": "https://www.larepublica.co/economia/moody-s-cambio-a-negativa-la-perspectiva-de-colombia-pero-sostiene-la-nota-soberana-baa3-4549302",
-        "fecha_portada": "",
-        "titulo_fuente": "Moody’s cambió a negativa la perspectiva de Colombia, pero sostiene la nota soberana Baa3",
-        "capturado": "2026-12-18T03:55:33-05:00"
       }
     ],
     "Bolsas": [
