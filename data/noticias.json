@@ -1,9 +1,23 @@
 {
   "fuente": "https://www.larepublica.co/",
-  "actualizado": "2026-12-28T05:50:04-05:00",
-  "nuevos_en_esta_corrida": 0,
+  "actualizado": "2026-12-28T16:12:53-05:00",
+  "nuevos_en_esta_corrida": 7,
   "etiquetas": {
     "Hacienda": [
+      {
+        "titulo": "Gobierno establecerá un registro de currículos para servidores que salgan del sector público",
+        "url": "https://www.larepublica.co/economia/gobierno-creara-banco-de-hojas-de-vida-para-funcionarios-que-salgan-del-sector-publico-4555181",
+        "fecha_portada": "",
+        "titulo_fuente": "Gobierno creará banco de hojas de vida para funcionarios que salgan del sector público",
+        "capturado": "2026-12-28T16:12:53-05:00"
+      },
+      {
+        "titulo": "De la Espriella apoyó las arremetidas de Trump contra Cuba y solicitó defender la libertad de la isla",
+        "url": "https://www.larepublica.co/economia/de-la-espriella-respaldo-los-ataques-de-trump-a-cuba-y-pidio-defender-la-libertad-de-la-isla-4555005",
+        "fecha_portada": "28/12/2026",
+        "titulo_fuente": "De la Espriella respaldó los ataques de Trump a Cuba y pidió defender la libertad de la isla",
+        "capturado": "2026-12-28T16:12:53-05:00"
+      },
       {
         "titulo": "Abelardo de la Espriella pretende recolocar a empleados que salgan del sector público",
         "url": "https://www.larepublica.co/economia/de-la-espriella-convoco-al-sector-privado-para-reubicar-a-funcionarios-que-salgan-del-estado-4554904",
@@ -409,23 +423,44 @@
         "fecha_portada": "",
         "titulo_fuente": "Reforma tributaria mantiene la exención del 4x1000 entre las cuentas del mismo titular",
         "capturado": "2026-12-18T21:23:16-05:00"
-      },
-      {
-        "titulo": "En la sesión final del año, el Banco de la República incrementó las tasas al 12,50%",
-        "url": "https://www.larepublica.co/economia/en-su-ultima-reunion-del-ano-banco-de-la-republica-subio-las-tasas-a-12-50-4549921",
-        "fecha_portada": "18/12/2026",
-        "titulo_fuente": "En su última reunión del año, Banco de la República subió las tasas hasta 12,50%",
-        "capturado": "2026-12-18T14:54:37-05:00"
-      },
-      {
-        "titulo": "La economía tuvo un avance anual de 0,59% en octubre, la tercera cifra más baja durante 2026",
-        "url": "https://www.larepublica.co/economia/la-economia-tuvo-un-crecimiento-de-0-59-para-octubre-4549826",
-        "fecha_portada": "",
-        "titulo_fuente": "La economía creció 0,59% anual en octubre, el tercer dato más bajo en lo corrido de 2026",
-        "capturado": "2026-12-18T14:54:37-05:00"
       }
     ],
     "Bolsas": [
+      {
+        "titulo": "Mercados de acciones caen luego del ataque de Estados Unidos a Cuba",
+        "url": "https://www.larepublica.co/finanzas/asi-reaccionan-las-bolsas-tras-la-ofensiva-de-estados-unidos-contra-cuba-4555231",
+        "fecha_portada": "28/12/2026",
+        "titulo_fuente": "Índices bursátiles reaccionan a la baja tras la ofensiva de Estados Unidos contra Cuba",
+        "capturado": "2026-12-28T16:12:53-05:00"
+      },
+      {
+        "titulo": "El dólar terminó la sesión en aumento mientras los mercados vigilan los ataques en Cuba",
+        "url": "https://www.larepublica.co/finanzas/precio-del-dolar-y-petroleo-hoy-28-de-diciembre-4554974",
+        "fecha_portada": "",
+        "titulo_fuente": "El dólar cerró la jornada al alza mientras los mercados están atentos a los ataques en Cuba",
+        "capturado": "2026-12-28T16:12:53-05:00"
+      },
+      {
+        "titulo": "Bitcoin profundiza su descenso por debajo de los US$50.000 tras el ataque de EE.UU. a Cuba",
+        "url": "https://www.larepublica.co/globoeconomia/bitcoin-amplia-su-caida-por-debajo-de-los-us-50-000-tras-el-ataque-de-ee-uu-a-cuba-4554971",
+        "fecha_portada": "28/12/2026",
+        "titulo_fuente": "Bitcoin amplía su caída por debajo de los US$50.000 tras el ataque de EE.UU. a Cuba",
+        "capturado": "2026-12-28T16:12:53-05:00"
+      },
+      {
+        "titulo": "El oro opera presionado por el repunte del dólar y la previsión de incrementos en las tasas de la FED",
+        "url": "https://www.larepublica.co/finanzas/el-oro-cotiza-bajo-presion-por-alza-del-dolar-y-expectativas-de-subidas-de-tasas-fed-4554933",
+        "fecha_portada": "28/12/2026",
+        "titulo_fuente": "Oro cotiza bajo presión por alza del dólar y expectativas de subidas de tasas de la FED",
+        "capturado": "2026-12-28T16:12:53-05:00"
+      },
+      {
+        "titulo": "Grupo Sura vincula a Larrain Vial para brindar liquidez a sus títulos en la Bolsa de Colombia",
+        "url": "https://www.larepublica.co/finanzas/grupo-sura-suma-a-larrain-vial-para-dar-liquidez-a-sus-acciones-en-bolsa-de-colombia-4555328",
+        "fecha_portada": "",
+        "titulo_fuente": "Grupo Sura suma a Larrain Vial para dar liquidez a sus acciones en Bolsa de Colombia",
+        "capturado": "2026-12-28T16:12:53-05:00"
+      },
       {
         "titulo": "S&P 500 comenzó el impulso navideño con utilidades; se aguarda repunte en 2027",
         "url": "https://www.larepublica.co/finanzas/s-p-500-comenzo-el-rally-navideno-con-ganancias-el-mercado-espera-un-repunte-en-2027-4554377",
@@ -810,41 +845,6 @@
         "fecha_portada": "",
         "titulo_fuente": "Bbva Valores estructuró y colocó segunda emisión de bono de RCI Colombia por $162.134 millones",
         "capturado": "2026-12-11T04:34:20-05:00"
-      },
-      {
-        "titulo": "Bitcoin se repone tras la ola masiva de ventas y cotiza sobre US$50.000",
-        "url": "https://www.larepublica.co/globoeconomia/bitcoin-se-recupera-de-ola-de-ventas-y-se-cotiza-por-encima-de-us-50-000-4543324",
-        "fecha_portada": "09/12/2026",
-        "titulo_fuente": "Bitcoin se recupera de la ola masiva de ventas y se cotiza por encima de US$50.000",
-        "capturado": "2026-12-09T22:54:19-05:00"
-      },
-      {
-        "titulo": "El dólar baja $4,3 frente a la TRM del día y finaliza en $3.486,19 antes de la decisión de la FED",
-        "url": "https://www.larepublica.co/finanzas/precio-del-dolar-y-petroleo-hoy-9-de-diciembre-4543086",
-        "fecha_portada": "09/12/2026",
-        "titulo_fuente": "El dólar cae $4,3 frente a la TRM del día y cierra a $3.486,19 previo a decisión de la FED",
-        "capturado": "2026-12-09T22:54:19-05:00"
-      },
-      {
-        "titulo": "Parex Resources ingresó a la Bolsa de Colombia para expandir su base de inversionistas",
-        "url": "https://www.larepublica.co/finanzas/parex-resources-llego-a-la-bolsa-de-colombia-para-ampliar-su-base-de-inversionistas-4543239",
-        "fecha_portada": "09/12/2026",
-        "titulo_fuente": "Parex Resources llegó a la Bolsa de Colombia para ampliar su base de inversionistas",
-        "capturado": "2026-12-09T22:54:19-05:00"
-      },
-      {
-        "titulo": "Grupo Argos, ISA y Cibest, las acciones con mayor alza en la bolsa local durante la jornada",
-        "url": "https://www.larepublica.co/finanzas/el-grupo-argos-isa-y-cibest-fueron-las-acciones-mas-valorizadas-de-la-bolsa-local-4543513",
-        "fecha_portada": "09/12/2026",
-        "titulo_fuente": "Grupo Argos, ISA y Cibest, las acciones más valorizadas en la bolsa local durante la jornada",
-        "capturado": "2026-12-09T22:54:19-05:00"
-      },
-      {
-        "titulo": "Saque provecho de que las compras de diciembre costarán menos por la baja del dólar en un año",
-        "url": "https://www.larepublica.co/finanzas/las-compras-decembrinas-seran-8-86-mas-baratas-por-la-caida-del-dolar-en-un-ano-4542677",
-        "fecha_portada": "09/12/2026",
-        "titulo_fuente": "Aproveche que las compras decembrinas serán más baratas por la caída del dólar en un año",
-        "capturado": "2026-12-09T07:58:50-05:00"
       }
     ]
   }
