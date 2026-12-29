@@ -1,9 +1,23 @@
 {
   "fuente": "https://www.larepublica.co/",
-  "actualizado": "2026-12-28T16:12:53-05:00",
-  "nuevos_en_esta_corrida": 7,
+  "actualizado": "2026-12-28T22:47:27-05:00",
+  "nuevos_en_esta_corrida": 2,
   "etiquetas": {
     "Hacienda": [
+      {
+        "titulo": "La Supersubsidio asumió el control de Comfenalco Santander durante 12 meses",
+        "url": "https://www.larepublica.co/economia/supersubsidio-intervino-a-comfenalco-santander-por-12-meses-4555688",
+        "fecha_portada": "28/12/2026",
+        "titulo_fuente": "Supersubsidio intervino a Comfenalco Santander por 12 meses",
+        "capturado": "2026-12-28T22:47:27-05:00"
+      },
+      {
+        "titulo": "De la Espriella solicitó indagar si los drones empleados contra la nación provienen de Cuba",
+        "url": "https://www.larepublica.co/economia/de-la-espriella-pidio-investigar-si-drones-usados-contra-el-pais-tienen-origen-en-cuba-4555535",
+        "fecha_portada": "",
+        "titulo_fuente": "De la Espriella pidió investigar si drones usados contra el país tienen origen en Cuba",
+        "capturado": "2026-12-28T22:47:27-05:00"
+      },
       {
         "titulo": "Gobierno establecerá un registro de currículos para servidores que salgan del sector público",
         "url": "https://www.larepublica.co/economia/gobierno-creara-banco-de-hojas-de-vida-para-funcionarios-que-salgan-del-sector-publico-4555181",
@@ -409,20 +423,6 @@
         "fecha_portada": "19/12/2026",
         "titulo_fuente": "La economía creció solo 0,59% anual en octubre por un rezago en el agro y la industria",
         "capturado": "2026-12-20T00:23:19-05:00"
-      },
-      {
-        "titulo": "Moody's conservó la nota de Ecopetrol en Ba2, aunque continúa negativa",
-        "url": "https://www.larepublica.co/economia/moody-s-mantuvo-la-calificacion-de-ecopetrol-en-ba2-pero-sigue-negativa-4550158",
-        "fecha_portada": "18/12/2026",
-        "titulo_fuente": "Moody's mantuvo la calificación de Ecopetrol en Ba2, pero sigue negativa",
-        "capturado": "2026-12-18T21:23:16-05:00"
-      },
-      {
-        "titulo": "La reforma tributaria conserva la exención del 4x1000 entre cuentas de un mismo titular",
-        "url": "https://www.larepublica.co/economia/reforma-tributaria-mantiene-la-exencion-del-4x1000-entre-las-cuentas-del-mismo-titular-4550101",
-        "fecha_portada": "",
-        "titulo_fuente": "Reforma tributaria mantiene la exención del 4x1000 entre las cuentas del mismo titular",
-        "capturado": "2026-12-18T21:23:16-05:00"
       }
     ],
     "Bolsas": [
