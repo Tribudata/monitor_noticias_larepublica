@@ -1,9 +1,58 @@
 {
   "fuente": "https://www.larepublica.co/",
-  "actualizado": "2026-12-29T06:46:13-05:00",
-  "nuevos_en_esta_corrida": 0,
+  "actualizado": "2026-12-29T14:16:00-05:00",
+  "nuevos_en_esta_corrida": 12,
   "etiquetas": {
     "Hacienda": [
+      {
+        "titulo": "De la Espriella y el Ministerio de Hacienda progresan en plan para achicar el Estado",
+        "url": "https://www.larepublica.co/economia/de-la-espriella-y-minhacienda-avanzan-en-estrategia-para-reducir-el-tamano-del-estado-4555973",
+        "fecha_portada": "",
+        "titulo_fuente": "De la Espriella y MinHacienda avanzan en estrategia para reducir el tamaño del Estado",
+        "capturado": "2026-12-29T14:16:00-05:00"
+      },
+      {
+        "titulo": "De la Espriella solicitó a los embajadores de Centroamérica mantenerse en sus cargos",
+        "url": "https://www.larepublica.co/economia/de-la-espriella-pidio-a-embajadores-de-centroamerica-estar-en-sus-puestos-en-fin-de-ano-4555843",
+        "fecha_portada": "",
+        "titulo_fuente": "De la Espriella pidió a los embajadores de Centroamérica permanecer en sus puestos",
+        "capturado": "2026-12-29T14:16:00-05:00"
+      },
+      {
+        "titulo": "Restrepo se desplazó a EE.UU. para asistir a la cena de líderes del Escudo de las Américas",
+        "url": "https://www.larepublica.co/economia/restrepo-viajo-a-ee-uu-para-participar-en-la-cena-de-lideres-del-escudo-de-las-americas-4555892",
+        "fecha_portada": "29/12/2026",
+        "titulo_fuente": "Restrepo viajó a EE.UU. para participar en la cena de líderes del Escudo de las Américas",
+        "capturado": "2026-12-29T14:16:00-05:00"
+      },
+      {
+        "titulo": "Bogotá fijó el calendario de impuestos de 2027 con rebajas en predial y vehículos",
+        "url": "https://www.larepublica.co/economia/bogota-definio-el-calendario-tributario-de-2027-con-descuentos-en-predial-y-vehiculos-4555868",
+        "fecha_portada": "",
+        "titulo_fuente": "Bogotá definió el calendario tributario de 2027 con descuentos en predial y vehículos",
+        "capturado": "2026-12-29T14:16:00-05:00"
+      },
+      {
+        "titulo": "El TransMiCable de San Cristóbal entra en servicio y conectará a 400.000 habitantes",
+        "url": "https://www.larepublica.co/economia/transmicable-de-san-cristobal-inicia-operaciones-y-conectara-a-400-000-habitantes-4555913",
+        "fecha_portada": "",
+        "titulo_fuente": "TransMiCable de San Cristóbal inicia operaciones y conectará a 400.000 habitantes",
+        "capturado": "2026-12-29T14:16:00-05:00"
+      },
+      {
+        "titulo": "Colombia se proclama víctima directa del régimen cubano ante la asamblea de la ONU",
+        "url": "https://www.larepublica.co/economia/colombia-se-declara-victima-directa-del-regimen-cubano-ante-asamblea-de-la-onu-4556103",
+        "fecha_portada": "29/12/2026",
+        "titulo_fuente": "Colombia se declara \"víctima directa del régimen cubano\" ante asamblea de la ONU",
+        "capturado": "2026-12-29T14:16:00-05:00"
+      },
+      {
+        "titulo": "Servicios del hogar, salud y transporte son los más vulnerables al incremento del salario mínimo",
+        "url": "https://www.larepublica.co/economia/salud-transporte-y-servicios-tendrian-alzas-desde-8-con-el-nuevo-salario-minimo-4555402",
+        "fecha_portada": "",
+        "titulo_fuente": "Servicios de hogar, salud y transporte, los más expuestos al alza del salario mínimo",
+        "capturado": "2026-12-29T14:16:00-05:00"
+      },
       {
         "titulo": "La Supersubsidio asumió el control de Comfenalco Santander durante 12 meses",
         "url": "https://www.larepublica.co/economia/supersubsidio-intervino-a-comfenalco-santander-por-12-meses-4555688",
@@ -374,58 +423,44 @@
         "fecha_portada": "20/12/2026",
         "titulo_fuente": "Miguel Gómez se reunió con los conciliadores de la Ley de Rescate de ambas cámaras",
         "capturado": "2026-12-21T02:58:18-05:00"
-      },
-      {
-        "titulo": "¿Cómo avanza la Ley de Rescate? Lo aceptado, lo rechazado y lo pendiente para la sesión final",
-        "url": "https://www.larepublica.co/economia/en-que-va-la-ley-de-rescate-lo-que-se-aprobo-se-cayo-y-se-definira-en-la-ultima-sesion-4550954",
-        "fecha_portada": "",
-        "titulo_fuente": "¿En qué va la Ley de Rescate? Lo aprobado, lo que se cayó y se definirá en última sesión",
-        "capturado": "2026-12-20T17:54:59-05:00"
-      },
-      {
-        "titulo": "Andi solicita excluir el impuesto al patrimonio en la conciliación de la Ley de Rescate",
-        "url": "https://www.larepublica.co/economia/impuesto-al-patrimonio-4550991",
-        "fecha_portada": "",
-        "titulo_fuente": "Andi pide que en conciliación de Ley de Rescate se elimine el impuesto a patrimonio",
-        "capturado": "2026-12-20T17:54:59-05:00"
-      },
-      {
-        "titulo": "El Senado citó a sesión el domingo para agilizar la conciliación de la Ley de Rescate",
-        "url": "https://www.larepublica.co/economia/senado-convoco-a-sesion-el-domingo-para-avanzar-en-la-conciliacion-de-la-ley-de-rescate-4550647",
-        "fecha_portada": "19/12/2026",
-        "titulo_fuente": "Senado convocó a sesión el domingo para avanzar en conciliación de la Ley de Rescate",
-        "capturado": "2026-12-20T00:23:19-05:00"
-      },
-      {
-        "titulo": "Estos son los tributos a considerar con la reforma aprobada en el Congreso",
-        "url": "https://www.larepublica.co/economia/estos-son-los-mpuestos-a-tener-en-cuenta-con-la-tributaria-aprobada-en-congreso-4550332",
-        "fecha_portada": "",
-        "titulo_fuente": "Estos son los impuestos a tener en cuenta con la tributaria aprobada en Congreso",
-        "capturado": "2026-12-20T00:23:19-05:00"
-      },
-      {
-        "titulo": "Uribe criticó el impuesto al patrimonio que resurgió en la Cámara de Representantes",
-        "url": "https://www.larepublica.co/economia/uribe-cuestiono-el-impuesto-a-la-riqueza-que-revivio-en-la-camara-de-representantes-4550584",
-        "fecha_portada": "",
-        "titulo_fuente": "Uribe cuestionó el impuesto al patrimonio que revivió en la Cámara de Representantes",
-        "capturado": "2026-12-20T00:23:19-05:00"
-      },
-      {
-        "titulo": "Incremento al mínimo y desaceleración económica, determinantes en el alza de tasas del Emisor",
-        "url": "https://www.larepublica.co/economia/alza-al-salario-minimo-y-desaceleracion-economico-cruciales-en-la-subida-de-tasas-del-emisor-4550094",
-        "fecha_portada": "",
-        "titulo_fuente": "Alza al mínimo y desaceleración económica, cruciales en la subida de tasas del Emisor",
-        "capturado": "2026-12-20T00:23:19-05:00"
-      },
-      {
-        "titulo": "La economía avanzó apenas 0,59% anual en octubre por un atraso en el agro y la industria",
-        "url": "https://www.larepublica.co/economia/la-economia-crecio-solo-0-59-anual-en-octubre-por-un-rezago-en-el-agro-y-la-industria-4550333",
-        "fecha_portada": "19/12/2026",
-        "titulo_fuente": "La economía creció solo 0,59% anual en octubre por un rezago en el agro y la industria",
-        "capturado": "2026-12-20T00:23:19-05:00"
       }
     ],
     "Bolsas": [
+      {
+        "titulo": "La cotización del dólar terminó la sesión en $3.419,60, subiendo $12,69 respecto a la TRM",
+        "url": "https://www.larepublica.co/finanzas/precio-del-dolar-y-petroleo-hoy-29-de-diciembre-4555754",
+        "fecha_portada": "",
+        "titulo_fuente": "El precio del dólar cerró la jornada $12,69 al alza en $3.419,60, frente a la TRM",
+        "capturado": "2026-12-29T14:16:00-05:00"
+      },
+      {
+        "titulo": "El Brent aumenta por temor en el abastecimiento tras ataques a buques petroleros en Ormuz",
+        "url": "https://www.larepublica.co/globoeconomia/precio-del-petroleo-hoy-29-de-diciembre-4555749",
+        "fecha_portada": "29/12/2026",
+        "titulo_fuente": "Brent sube ante preocupación sobre suministro tras ataques a petroleros en Ormuz",
+        "capturado": "2026-12-29T14:16:00-05:00"
+      },
+      {
+        "titulo": "El valor del oro se eleva mientras el mercado fija su atención en las actas de la FED",
+        "url": "https://www.larepublica.co/finanzas/precio-del-oro-hoy-29-de-diciembre-4555740",
+        "fecha_portada": "",
+        "titulo_fuente": "Precio del oro sube mientras el mercado centra su atención en las minutas de la FED",
+        "capturado": "2026-12-29T14:16:00-05:00"
+      },
+      {
+        "titulo": "Bolsas de Europa terminan cerca de niveles récord por incremento de títulos energéticos",
+        "url": "https://www.larepublica.co/finanzas/bolsas-europeas-cierran-cerca-de-niveles-record-gracias-al-alza-de-las-acciones-energeticas-4555999",
+        "fecha_portada": "",
+        "titulo_fuente": "Bolsas europeas cierran cerca de niveles récord por alza de las acciones energéticas",
+        "capturado": "2026-12-29T14:16:00-05:00"
+      },
+      {
+        "titulo": "Los 10 títulos más apreciados y depreciados en la Bolsa de Colombia",
+        "url": "https://www.larepublica.co/finanzas/las-10-acciones-mas-valorizadas-y-desvalorizadas-en-la-bolsa-de-colombia-durante-el-ano-4555941",
+        "fecha_portada": "",
+        "titulo_fuente": "Las 10 acciones más valorizadas y desvalorizadas en la Bolsa de Colombia",
+        "capturado": "2026-12-29T14:16:00-05:00"
+      },
       {
         "titulo": "Mercados de acciones caen luego del ataque de Estados Unidos a Cuba",
         "url": "https://www.larepublica.co/finanzas/asi-reaccionan-las-bolsas-tras-la-ofensiva-de-estados-unidos-contra-cuba-4555231",
@@ -810,41 +845,6 @@
         "fecha_portada": "11/12/2026",
         "titulo_fuente": "TES lideran opciones de inversión para 2027 si salario mínimo y Ley de Rescate acompañan",
         "capturado": "2026-12-11T21:55:44-05:00"
-      },
-      {
-        "titulo": "Nutresa encabeza las ganancias nacionales y las plazas internacionales varían entre IA y tasas",
-        "url": "https://www.larepublica.co/finanzas/nutresa-lidera-las-alzas-locales-y-los-mercados-globales-oscilan-entre-ia-y-tasas-4545185",
-        "fecha_portada": "",
-        "titulo_fuente": "Nutresa lidera las alzas locales y los mercados globales oscilan entre IA y tasas",
-        "capturado": "2026-12-11T21:55:44-05:00"
-      },
-      {
-        "titulo": "CAF regresa a la Bolsa de Valores de Colombia luego de 17 años de su última emisión",
-        "url": "https://www.larepublica.co/finanzas/el-caf-volvio-a-la-bolsa-de-valores-de-colombia-tras-17-anos-desde-su-ultima-emision-4544403",
-        "fecha_portada": "11/12/2026",
-        "titulo_fuente": "El CAF está de regresó en la Bolsa de Valores de Colombia a 17 años de su última emisión",
-        "capturado": "2026-12-11T04:34:20-05:00"
-      },
-      {
-        "titulo": "Cibest y Ecopetrol resultaron los títulos más valorizados en la jornada de la bolsa local",
-        "url": "https://www.larepublica.co/finanzas/cibest-y-ecopetrol-fueron-las-acciones-mas-valorizadas-durante-la-jornada-de-la-bolsa-local-4544458",
-        "fecha_portada": "10/12/2026",
-        "titulo_fuente": "Cibest y Ecopetrol fueron las acciones más valorizadas durante la jornada de la bolsa local",
-        "capturado": "2026-12-11T04:34:20-05:00"
-      },
-      {
-        "titulo": "S&P 500 y Dow Jones bajan debido al incremento en las apuestas sobre subida de tasas de la Reserva Federal",
-        "url": "https://www.larepublica.co/finanzas/s-p-500-y-dow-jones-caen-por-aumento-de-apuestas-alzas-tasas-de-la-reserva-federal-4544068",
-        "fecha_portada": "",
-        "titulo_fuente": "S&P 500 y Dow Jones caen por el aumento de las apuestas de alza de tasas de la Reserva Federal",
-        "capturado": "2026-12-11T04:34:20-05:00"
-      },
-      {
-        "titulo": "Bbva Valores diseñó y colocó la segunda emisión de bono de RCI Colombia por $162.134 millones",
-        "url": "https://www.larepublica.co/finanzas/bbva-valores-estructuro-y-coloco-segunda-emision-de-bono-de-rci-colombia-por-162-134-millones-4544060",
-        "fecha_portada": "",
-        "titulo_fuente": "Bbva Valores estructuró y colocó segunda emisión de bono de RCI Colombia por $162.134 millones",
-        "capturado": "2026-12-11T04:34:20-05:00"
       }
     ]
   }
