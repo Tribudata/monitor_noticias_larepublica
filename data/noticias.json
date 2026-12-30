@@ -1,6 +1,6 @@
 {
   "fuente": "https://www.larepublica.co/",
-  "actualizado": "2026-12-29T19:51:08-05:00",
+  "actualizado": "2026-12-30T02:25:15-05:00",
   "nuevos_en_esta_corrida": 1,
   "etiquetas": {
     "Hacienda": [
@@ -427,6 +427,13 @@
     ],
     "Bolsas": [
       {
+        "titulo": "Bancolombia, Citi y Moody’s fueron las más cercanas al valor del dólar a final de año",
+        "url": "https://www.larepublica.co/finanzas/bancolombia-citi-y-moody-s-las-entidades-que-mas-se-acercaron-al-precio-del-dolar-de-fin-de-ano-4556382",
+        "fecha_portada": "30/12/2026",
+        "titulo_fuente": "Bancolombia, Citi y Moody’s, las que más se acercaron al precio del dólar de fin de año",
+        "capturado": "2026-12-30T02:25:15-05:00"
+      },
+      {
         "titulo": "La cotización del dólar terminó la sesión en $3.419,60, subiendo $12,69 respecto a la TRM",
         "url": "https://www.larepublica.co/finanzas/precio-del-dolar-y-petroleo-hoy-29-de-diciembre-4555754",
         "fecha_portada": "",
@@ -837,13 +844,6 @@
         "url": "https://www.larepublica.co/globoeconomia/bitcoin-retoma-niveles-de-us-46-000-ante-una-oleada-de-ventas-por-liquidez-4544931",
         "fecha_portada": "",
         "titulo_fuente": "Bitcoin retoma niveles de US$46.000 ante una oleada de ventas por liquidez",
-        "capturado": "2026-12-11T21:55:44-05:00"
-      },
-      {
-        "titulo": "TES encabezan alternativas de inversión hacia 2027 si el salario mínimo y la Ley de Rescate respaldan",
-        "url": "https://www.larepublica.co/finanzas/tes-lideran-opciones-de-inversion-para-2027-si-salario-minimo-y-ley-de-rescate-acompanan-4545195",
-        "fecha_portada": "11/12/2026",
-        "titulo_fuente": "TES lideran opciones de inversión para 2027 si salario mínimo y Ley de Rescate acompañan",
         "capturado": "2026-12-11T21:55:44-05:00"
       }
     ]
