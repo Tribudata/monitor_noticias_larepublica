@@ -1,9 +1,44 @@
 {
   "fuente": "https://www.larepublica.co/",
-  "actualizado": "2026-12-30T10:20:48-05:00",
-  "nuevos_en_esta_corrida": 0,
+  "actualizado": "2026-12-30T16:29:24-05:00",
+  "nuevos_en_esta_corrida": 10,
   "etiquetas": {
     "Hacienda": [
+      {
+        "titulo": "Aprueban expedición de TES por $150,8 billones con el fin de costear el presupuesto de 2027",
+        "url": "https://www.larepublica.co/economia/gobierno-autoriza-emision-de-tes-por-150-8-billones-para-financiar-el-presupuesto-de-2027-4556302",
+        "fecha_portada": "30/12/2026",
+        "titulo_fuente": "Se autoriza emisión de TES por $150,8 billones para financiar el presupuesto de 2027",
+        "capturado": "2026-12-30T16:29:24-05:00"
+      },
+      {
+        "titulo": "El Ejecutivo desembolsará $9,92 billones el año entrante a Ecopetrol y Reficar por deuda del Fepc",
+        "url": "https://www.larepublica.co/economia/gobierno-girara-9-92-billones-el-proximo-ano-para-ecopetrol-y-reficar-de-deuda-del-fepc-4556447",
+        "fecha_portada": "30/12/2026",
+        "titulo_fuente": "Gobierno girará $9,92 billones el próximo año para Ecopetrol y Reficar de deuda del Fepc",
+        "capturado": "2026-12-30T16:29:24-05:00"
+      },
+      {
+        "titulo": "Dian puso en marcha plan de emergencia tras ataque informático que impactó certificados de origen",
+        "url": "https://www.larepublica.co/economia/dian-activo-plan-de-contingencia-tras-ciberataque-que-afecto-los-certificados-de-origen-4556465",
+        "fecha_portada": "",
+        "titulo_fuente": "Dian activó plan de contingencia tras ciberataque que afectó los certificados de origen",
+        "capturado": "2026-12-30T16:29:24-05:00"
+      },
+      {
+        "titulo": "Beneficios fiscales en Bogotá generaron un recaudo que supera los $772.000 millones",
+        "url": "https://www.larepublica.co/economia/alivios-tributarios-en-bogota-dejaron-recaudo-superior-a-772-000-millones-4556828",
+        "fecha_portada": "30/12/2026",
+        "titulo_fuente": "Alivios tributarios en Bogotá dejaron recaudo superior a $772.000 millones",
+        "capturado": "2026-12-30T16:29:24-05:00"
+      },
+      {
+        "titulo": "Mauricio Gómez le contestó a Cepeda luego del anuncio de denuncia por traición diplomática",
+        "url": "https://www.larepublica.co/economia/mauricio-gomez-respondio-a-cepeda-tras-anuncio-de-denuncia-por-traicion-diplomatica-4556658",
+        "fecha_portada": "",
+        "titulo_fuente": "Mauricio Gómez respondió a Cepeda tras anuncio de denuncia por traición diplomática",
+        "capturado": "2026-12-30T16:29:24-05:00"
+      },
       {
         "titulo": "La Dian determinó la UVT para 2027 en $55.673, luego de un aumento de 6,3% por la inflación",
         "url": "https://www.larepublica.co/economia/dian-fijo-la-uvt-en-55-673-para-2027-tras-un-incremento-de-6-3-por-la-inflacion-4556150",
@@ -388,44 +423,44 @@
         "fecha_portada": "21/12/2026",
         "titulo_fuente": "La Dian informó de acciones preventivas en algunos de sus servicios digitales",
         "capturado": "2026-12-21T18:44:34-05:00"
-      },
-      {
-        "titulo": "Minhacienda alerta que la Ley de Rescate no bastará para estabilizar las finanzas",
-        "url": "https://www.larepublica.co/economia/minhacienda-advierte-que-la-ley-de-rescate-no-sera-suficiente-para-estabilizar-las-finanzas-4551524",
-        "fecha_portada": "",
-        "titulo_fuente": "Minhacienda advierte que la Ley de Rescate no será suficiente para estabilizar las finanzas",
-        "capturado": "2026-12-21T18:44:34-05:00"
-      },
-      {
-        "titulo": "Así se fijaron los nuevos tributos para cigarrillos, vapeadores, tabaco, licores y cervezas",
-        "url": "https://www.larepublica.co/economia/asi-quedaron-los-nuevos-impuestos-para-cigarrillos-vapeadores-tabaco-licores-y-cervezas-4551277",
-        "fecha_portada": "",
-        "titulo_fuente": "Así quedaron los nuevos impuestos para cigarrillos, vapeadores, tabaco, licores y cervezas",
-        "capturado": "2026-12-21T18:44:34-05:00"
-      },
-      {
-        "titulo": "Por la Ley de Rescate, las empresas abonarán más impuesto de renta si el PIB no aumenta",
-        "url": "https://www.larepublica.co/economia/las-empresas-pagaran-mas-impuesto-de-renta-si-el-pib-nacional-no-crece-con-la-ley-de-ajuste-fiscal-rescate-4551058",
-        "fecha_portada": "21/12/2026",
-        "titulo_fuente": "Con la Ley de Rescate, empresas pagarán más impuesto de renta si el PIB no crece",
-        "capturado": "2026-12-21T02:58:18-05:00"
-      },
-      {
-        "titulo": "Colombia se posiciona entre los cinco salarios mínimos más elevados de la región para 2027",
-        "url": "https://www.larepublica.co/globoeconomia/colombia-se-ubica-entre-los-cinco-salarios-minimos-mas-altos-de-la-region-para-2027-4551009",
-        "fecha_portada": "",
-        "titulo_fuente": "Colombia se ubica entre los cinco salarios mínimos más altos de la región para 2027",
-        "capturado": "2026-12-21T02:58:18-05:00"
-      },
-      {
-        "titulo": "El cronograma electoral de 2027 contempla comicios presidenciales en Argentina y Francia",
-        "url": "https://www.larepublica.co/globoeconomia/calendario-electoral-de-2027-incluye-elecciones-en-argentina-y-francia-4551014",
-        "fecha_portada": "21/12/2026",
-        "titulo_fuente": "El calendario electoral de 2027 incluye comicios presidenciales en Argentina y Francia",
-        "capturado": "2026-12-21T02:58:18-05:00"
       }
     ],
     "Bolsas": [
+      {
+        "titulo": "El dólar finalizó $46,79 sobre la TRM en la última jornada cambiaria del año",
+        "url": "https://www.larepublica.co/finanzas/precio-del-dolar-y-petroleo-hoy-30-de-diciembre-4556405",
+        "fecha_portada": "",
+        "titulo_fuente": "El dólar cerró $46,79 por encima de la TRM en el último día cambiario de cotización del año",
+        "capturado": "2026-12-30T16:29:24-05:00"
+      },
+      {
+        "titulo": "De esta manera concluyen el año los indicadores financieros principales del mercado",
+        "url": "https://www.larepublica.co/finanzas/asi-va-el-cierre-de-ano-de-los-principales-indicadores-financieros-del-mercado-4556485",
+        "fecha_portada": "30/12/2026",
+        "titulo_fuente": "Así va el cierre de año de los principales indicadores financieros del mercado",
+        "capturado": "2026-12-30T16:29:24-05:00"
+      },
+      {
+        "titulo": "El oro aumenta por compras de oportunidad, aunque la solidez del dólar frena su incremento",
+        "url": "https://www.larepublica.co/finanzas/el-oro-sube-gracias-a-compras-de-oportunidad-pero-fortaleza-del-dolar-limita-su-alza-4556395",
+        "fecha_portada": "",
+        "titulo_fuente": "El oro sube por compras de oportunidad, pero la fortaleza del dólar limita su alza",
+        "capturado": "2026-12-30T16:29:24-05:00"
+      },
+      {
+        "titulo": "Las bolsas suben con prudencia al cierre de 2026 aguardando las actas de la FED",
+        "url": "https://www.larepublica.co/finanzas/bolsas-avanzan-con-cautela-en-la-recta-final-de-2026-a-la-espera-de-las-actas-de-la-fed-4556597",
+        "fecha_portada": "",
+        "titulo_fuente": "Bolsas avanzan con cautela en la recta final de 2026 a la espera de las actas de la FED",
+        "capturado": "2026-12-30T16:29:24-05:00"
+      },
+      {
+        "titulo": "Fitch Ratings ubica en perspectiva negativa al Grupo Energía Bogotá y a su filial TGI",
+        "url": "https://www.larepublica.co/finanzas/fitch-ratings-pone-bajo-perspectiva-negativa-al-grupo-energia-bogota-y-su-filial-tgi-4556518",
+        "fecha_portada": "",
+        "titulo_fuente": "Fitch Ratings pone bajo perspectiva negativa al Grupo Energía Bogotá y su filial TGI",
+        "capturado": "2026-12-30T16:29:24-05:00"
+      },
       {
         "titulo": "Bancolombia, Citi y Moody’s fueron las más cercanas al valor del dólar a final de año",
         "url": "https://www.larepublica.co/finanzas/bancolombia-citi-y-moody-s-las-entidades-que-mas-se-acercaron-al-precio-del-dolar-de-fin-de-ano-4556382",
@@ -810,41 +845,6 @@
         "fecha_portada": "",
         "titulo_fuente": "Un eurotrip por las ciudades principales cuesta $2,2 millones menos que hace un año",
         "capturado": "2026-12-15T02:47:46-05:00"
-      },
-      {
-        "titulo": "Acciones de Estados Unidos bajan mientras aguardan los resultados de Oracle",
-        "url": "https://www.larepublica.co/finanzas/comportamiento-de-las-bolsas-hoy-14-de-diciembre-4546482",
-        "fecha_portada": "14/12/2026",
-        "titulo_fuente": "Acciones estadounidenses caen mientras esperan los resultados de Oracle",
-        "capturado": "2026-12-15T02:47:46-05:00"
-      },
-      {
-        "titulo": "Colombia está entre los mercados principales para ARQ y el volumen subió 280%",
-        "url": "https://www.larepublica.co/finanzas/benjamin-sanchez-director-de-operaciones-de-arq-colombia-hablo-sobre-el-cambio-de-divisas-4544159",
-        "fecha_portada": "",
-        "titulo_fuente": "\"Colombia es uno de los mercados líderes para ARQ, el volumen ha crecido 280%\"",
-        "capturado": "2026-12-12T12:28:57-05:00"
-      },
-      {
-        "titulo": "¿De qué forma se puede invertir en bitcoin durante la baja del precio del criptoactivo?",
-        "url": "https://www.larepublica.co/finanzas/como-se-puede-invertir-en-bitcoin-en-medio-de-la-caida-del-precio-del-criptoactivo-4544871",
-        "fecha_portada": "",
-        "titulo_fuente": "¿Cómo se puede invertir en bitcoin en medio de la caída del precio del criptoactivo?",
-        "capturado": "2026-12-12T12:28:57-05:00"
-      },
-      {
-        "titulo": "La cotización del dólar finalizó la sesión $26 abajo luego de revelarse la inflación de EE.UU.",
-        "url": "https://www.larepublica.co/finanzas/precio-del-dolar-y-petroleo-hoy-11-de-diciembre-4544717",
-        "fecha_portada": "11/12/2026",
-        "titulo_fuente": "El precio del dólar cerró la jornada $26 a la baja tras conocerse la inflación de EE.UU.",
-        "capturado": "2026-12-11T21:55:44-05:00"
-      },
-      {
-        "titulo": "Bitcoin vuelve a valores de US$46.000 frente a una ola de ventas por liquidez",
-        "url": "https://www.larepublica.co/globoeconomia/bitcoin-retoma-niveles-de-us-46-000-ante-una-oleada-de-ventas-por-liquidez-4544931",
-        "fecha_portada": "",
-        "titulo_fuente": "Bitcoin retoma niveles de US$46.000 ante una oleada de ventas por liquidez",
-        "capturado": "2026-12-11T21:55:44-05:00"
       }
     ]
   }
