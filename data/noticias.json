@@ -1,9 +1,16 @@
 {
   "fuente": "https://www.larepublica.co/",
-  "actualizado": "2026-12-29T14:16:00-05:00",
-  "nuevos_en_esta_corrida": 12,
+  "actualizado": "2026-12-29T19:51:08-05:00",
+  "nuevos_en_esta_corrida": 1,
   "etiquetas": {
     "Hacienda": [
+      {
+        "titulo": "La Dian determinó la UVT para 2027 en $55.673, luego de un aumento de 6,3% por la inflación",
+        "url": "https://www.larepublica.co/economia/dian-fijo-la-uvt-en-55-673-para-2027-tras-un-incremento-de-6-3-por-la-inflacion-4556150",
+        "fecha_portada": "29/12/2026",
+        "titulo_fuente": "Dian fijó la UVT en $55.673 para 2027, tras un incremento de 6,3% por la inflación",
+        "capturado": "2026-12-29T19:51:08-05:00"
+      },
       {
         "titulo": "De la Espriella y el Ministerio de Hacienda progresan en plan para achicar el Estado",
         "url": "https://www.larepublica.co/economia/de-la-espriella-y-minhacienda-avanzan-en-estrategia-para-reducir-el-tamano-del-estado-4555973",
@@ -415,13 +422,6 @@
         "url": "https://www.larepublica.co/globoeconomia/calendario-electoral-de-2027-incluye-elecciones-en-argentina-y-francia-4551014",
         "fecha_portada": "21/12/2026",
         "titulo_fuente": "El calendario electoral de 2027 incluye comicios presidenciales en Argentina y Francia",
-        "capturado": "2026-12-21T02:58:18-05:00"
-      },
-      {
-        "titulo": "Miguel Gómez sostuvo un encuentro con los conciliadores de la Ley de Rescate de ambas cámaras",
-        "url": "https://www.larepublica.co/economia/conciliadores-de-la-ley-de-rescate-4551072",
-        "fecha_portada": "20/12/2026",
-        "titulo_fuente": "Miguel Gómez se reunió con los conciliadores de la Ley de Rescate de ambas cámaras",
         "capturado": "2026-12-21T02:58:18-05:00"
       }
     ],
