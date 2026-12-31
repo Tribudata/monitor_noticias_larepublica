@@ -1,7 +1,7 @@
 {
   "fuente": "https://www.larepublica.co/",
-  "actualizado": "2026-12-31T03:40:39-05:00",
-  "nuevos_en_esta_corrida": 6,
+  "actualizado": "2026-12-31T11:50:09-05:00",
+  "nuevos_en_esta_corrida": 5,
   "etiquetas": {
     "Hacienda": [
       {
@@ -427,6 +427,41 @@
     ],
     "Bolsas": [
       {
+        "titulo": "Al finalizar 2026, Moody's dio el pronóstico más aproximado a la TRM del dólar",
+        "url": "https://www.larepublica.co/finanzas/en-el-cierre-de-2026-moody-s-presento-la-proyeccion-mas-cercana-a-la-trm-del-dolar-4557080",
+        "fecha_portada": "31/12/2026",
+        "titulo_fuente": "En el cierre de 2026, Moody's presentó la proyección más cercana a la TRM del dólar",
+        "capturado": "2026-12-31T11:50:09-05:00"
+      },
+      {
+        "titulo": "El bitcoin se redujo 42% en 2026 y podría incrementar hasta US$99.000 el año siguiente",
+        "url": "https://www.larepublica.co/finanzas/el-bitcoin-cayo-42-en-2026-y-podria-subir-hasta-us-99-000-en-2027-4556500",
+        "fecha_portada": "",
+        "titulo_fuente": "El bitcoin cayó 42% en 2026 y podría subir hasta US$99.000 el próximo año",
+        "capturado": "2026-12-31T11:50:09-05:00"
+      },
+      {
+        "titulo": "El oro se encamina a su peor año desde 2013 tras incrementos de tasas de interés de la FED",
+        "url": "https://www.larepublica.co/finanzas/el-oro-va-hacia-su-peor-ano-desde-2013-ante-subidas-de-tasas-de-interes-de-la-fed-4557046",
+        "fecha_portada": "31/12/2026",
+        "titulo_fuente": "El oro va hacia su peor año desde 2013, ante subidas de tasas de interés de la FED",
+        "capturado": "2026-12-31T11:50:09-05:00"
+      },
+      {
+        "titulo": "Brent sube más de 6% al finalizar 2026 tras un año marcado por volatilidad geopolítica",
+        "url": "https://www.larepublica.co/finanzas/brent-salta-mas-de-6-al-cierre-de-2026-tras-ano-marcado-por-la-volatilidad-geopolitica-4557201",
+        "fecha_portada": "31/12/2026",
+        "titulo_fuente": "Brent salta más de 6% al cierre de 2026 tras año marcado por la volatilidad geopolítica",
+        "capturado": "2026-12-31T11:50:09-05:00"
+      },
+      {
+        "titulo": "Este fue el comportamiento del dólar, la usura, el bitcoin, el petróleo brent y el café colombiano en 2026",
+        "url": "https://www.larepublica.co/finanzas/asi-les-fue-al-dolar-la-usura-el-bitcoin-el-petroleo-brent-y-el-cafe-colombiano-en-2026-4556485",
+        "fecha_portada": "",
+        "titulo_fuente": "Así les fue al dólar, la usura, el bitcoin, el petróleo brent y el café colombiano en 2026",
+        "capturado": "2026-12-31T11:50:09-05:00"
+      },
+      {
         "titulo": "¿Qué valor tendría un bitcoin en 2027 y qué ocurriría con los inversionistas en Colombia?",
         "url": "https://www.larepublica.co/finanzas/cuanto-podria-valer-el-bitcoin-en-2027-y-que-pasaria-con-quienes-invirtieron-en-colombia-4556500",
         "fecha_portada": "",
@@ -810,41 +845,6 @@
         "fecha_portada": "",
         "titulo_fuente": "Precio del dólar cerró $28,29 por debajo de la TRM del día, a un valor promedio de $3.476",
         "capturado": "2026-12-16T17:25:06-05:00"
-      },
-      {
-        "titulo": "Incrementos en semiconductores encabezan Wall Street, mientras Europa retrocede por defensa",
-        "url": "https://www.larepublica.co/finanzas/alzas-en-semiconductores-lideran-wall-street-mientras-en-europa-retrocede-por-defensa-4548334",
-        "fecha_portada": "",
-        "titulo_fuente": "Alzas en semiconductores lideran Wall Street, mientras en Europa retrocede por defensa",
-        "capturado": "2026-12-16T17:25:06-05:00"
-      },
-      {
-        "titulo": "Bitcoin resulta el mayor perdedor de 2026 con un descenso del 50%, por encima del oro y los bonos",
-        "url": "https://www.larepublica.co/globoeconomia/bitcoin-es-el-gran-perdedor-de-2026-con-caida-de-50-mas-que-oro-y-bonos-4548381",
-        "fecha_portada": "16/12/2026",
-        "titulo_fuente": "Bitcoin es el gran perdedor de 2026 con una caída de 50%, más que el oro y los bonos",
-        "capturado": "2026-12-16T17:25:06-05:00"
-      },
-      {
-        "titulo": "El oro desciende tras el alza del dólar mientras inversionistas examinan las tasas de la FED",
-        "url": "https://www.larepublica.co/finanzas/oro-cae-ante-el-repunte-del-dolar-mientras-los-inversores-analizan-las-perspectivas-de-la-fed-4548043",
-        "fecha_portada": "",
-        "titulo_fuente": "Oro cae ante el repunte del dólar mientras los inversionistas analizan las tasas de la FED",
-        "capturado": "2026-12-16T17:25:06-05:00"
-      },
-      {
-        "titulo": "La cotización del dólar finalizó $7,57 sobre la TRM diaria, con un valor medio de $3.510",
-        "url": "https://www.larepublica.co/finanzas/precio-del-dolar-y-el-petroleo-hoy-15-de-diciembre-de-2026-4547112",
-        "fecha_portada": "15/12/2026",
-        "titulo_fuente": "El precio del dólar cerró $7,57 por encima de la TRM del día, a un valor promedio de $3.510",
-        "capturado": "2026-12-15T22:15:40-05:00"
-      },
-      {
-        "titulo": "Las bolsas del mundo bajan por dudas sobre la rentabilidad de la inteligencia artificial",
-        "url": "https://www.larepublica.co/finanzas/bolsas-globales-retroceden-ante-dudas-sobre-la-rentabilidad-de-la-ia-4547372",
-        "fecha_portada": "",
-        "titulo_fuente": "Las bolsas globales retroceden ante dudas sobre la rentabilidad de la inteligencia artificial",
-        "capturado": "2026-12-15T22:15:40-05:00"
       }
     ]
   }
