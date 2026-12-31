@@ -1,9 +1,44 @@
 {
   "fuente": "https://www.larepublica.co/",
-  "actualizado": "2026-12-30T20:49:16-05:00",
-  "nuevos_en_esta_corrida": 2,
+  "actualizado": "2026-12-31T03:40:39-05:00",
+  "nuevos_en_esta_corrida": 6,
   "etiquetas": {
     "Hacienda": [
+      {
+        "titulo": "En enero, Trump detuvo a Maduro y la Corte frenó la emergencia económica",
+        "url": "https://www.larepublica.co/especiales/resumen-del-ano-2026/en-enero-maduro-fue-capturado-por-trump-y-la-corte-suspendio-emergencia-economica-4544337",
+        "fecha_portada": "",
+        "titulo_fuente": "En enero, Maduro fue capturado por Trump y la Corte suspendió emergencia económica",
+        "capturado": "2026-12-31T03:40:39-05:00"
+      },
+      {
+        "titulo": "Aumento del mínimo y Ley de Rescate elevan precios y tarifas desde el 1 de enero",
+        "url": "https://www.larepublica.co/economia/precios-y-tarifas-que-suben-desde-el-1-de-enero-con-el-alza-del-minimo-y-la-ley-de-rescate-4556700",
+        "fecha_portada": "31/12/2026",
+        "titulo_fuente": "Alza del mínimo y Ley de Rescate empujan los precios y las tarifas desde el 1 de enero",
+        "capturado": "2026-12-31T03:40:39-05:00"
+      },
+      {
+        "titulo": "La ONU contará con su primer secretario general interino tras 65 años de trayectoria",
+        "url": "https://www.larepublica.co/globoeconomia/onu-tendra-su-primer-secretario-general-encargado-en-los-ultimos-65-anos-4556868",
+        "fecha_portada": "",
+        "titulo_fuente": "La ONU tendrá su primer secretario general encargado tras 65 años de trayectoria",
+        "capturado": "2026-12-31T03:40:39-05:00"
+      },
+      {
+        "titulo": "MinSalud modificó la Pila para implementar nuevas tarifas de cotización a salud desde 2027",
+        "url": "https://www.larepublica.co/economia/minsalud-ajusto-la-pila-para-aplicar-nuevas-tarifas-de-cotizacion-a-salud-desde-2027-4556899",
+        "fecha_portada": "30/12/2026",
+        "titulo_fuente": "MinSalud ajustó la Pila para aplicar nuevas tarifas de cotización a salud desde 2027",
+        "capturado": "2026-12-31T03:40:39-05:00"
+      },
+      {
+        "titulo": "Con una reducción del 50%, la Ley de Rescate podría suprimir más de 57.000 contratos",
+        "url": "https://www.larepublica.co/economia/recortando-50-del-gasto-la-ley-de-rescate-eliminaria-cerca-de-57-000-contratos-en-2027-4556132",
+        "fecha_portada": "",
+        "titulo_fuente": "Con un recorte de 50%, la Ley de Rescate podría eliminar más de 57.000 contratos",
+        "capturado": "2026-12-31T03:40:39-05:00"
+      },
       {
         "titulo": "Aprueban expedición de TES por $150,8 billones con el fin de costear el presupuesto de 2027",
         "url": "https://www.larepublica.co/economia/gobierno-autoriza-emision-de-tes-por-150-8-billones-para-financiar-el-presupuesto-de-2027-4556302",
@@ -388,44 +423,16 @@
         "fecha_portada": "",
         "titulo_fuente": "Promigas conservó calificación de Moody's pese a perspectiva negativa del Gobierno",
         "capturado": "2026-12-22T13:22:35-05:00"
-      },
-      {
-        "titulo": "Colombia contará con arancel cero para 16 líneas de productos provenientes de El Salvador",
-        "url": "https://www.larepublica.co/economia/colombia-tendra-arancel-cero-para-16-lineas-de-productos-industriales-en-el-salvador-4551988",
-        "fecha_portada": "",
-        "titulo_fuente": "Colombia tendrá arancel cero para 16 líneas de productos desde El Salvador",
-        "capturado": "2026-12-22T13:22:35-05:00"
-      },
-      {
-        "titulo": "Guía de tributos avalados en el Congreso de la República por la Ley de Rescate Económico",
-        "url": "https://www.larepublica.co/economia/abc-de-los-impuestos-aprobados-en-el-congreso-de-la-ley-de-rescate-economico-4551249",
-        "fecha_portada": "",
-        "titulo_fuente": "ABC de los impuestos aprobados en el Congreso de la República de la Ley de Rescate Económico",
-        "capturado": "2026-12-21T18:44:34-05:00"
-      },
-      {
-        "titulo": "Bogotá alcanzará temperaturas de hasta 22 °C el 21 de diciembre, según reportes del Ideam",
-        "url": "https://www.larepublica.co/economia/bogota-tendra-temperaturas-de-hasta-22-c-este-21-de-diciembre-segun-el-ideam-4551386",
-        "fecha_portada": "21/12/2026",
-        "titulo_fuente": "Bogotá tendrá temperaturas de hasta 22 °C este 21 de diciembre, según reportes de Ideam",
-        "capturado": "2026-12-21T18:44:34-05:00"
-      },
-      {
-        "titulo": "Supersalud remitió 123 hallazgos de las EPS intervenidas a entes de control",
-        "url": "https://www.larepublica.co/economia/supersalud-traslado-123-hallazgos-de-eps-y-hospitales-intervenidos-a-organismos-de-control-4551324",
-        "fecha_portada": "",
-        "titulo_fuente": "Supersalud trasladó 123 hallazgos de EPS intervenidos a organismos de control",
-        "capturado": "2026-12-21T18:44:34-05:00"
-      },
-      {
-        "titulo": "La Dian reportó medidas preventivas en algunos de sus servicios digitales",
-        "url": "https://www.larepublica.co/economia/la-dian-informo-de-acciones-preventivas-al-algunos-de-sus-servicios-digitales-4551683",
-        "fecha_portada": "21/12/2026",
-        "titulo_fuente": "La Dian informó de acciones preventivas en algunos de sus servicios digitales",
-        "capturado": "2026-12-21T18:44:34-05:00"
       }
     ],
     "Bolsas": [
+      {
+        "titulo": "¿Qué valor tendría un bitcoin en 2027 y qué ocurriría con los inversionistas en Colombia?",
+        "url": "https://www.larepublica.co/finanzas/cuanto-podria-valer-el-bitcoin-en-2027-y-que-pasaria-con-quienes-invirtieron-en-colombia-4556500",
+        "fecha_portada": "",
+        "titulo_fuente": "¿Cuánto costaría un bitcoin en 2027 y qué pasaría con quienes invirtieron en Colombia?",
+        "capturado": "2026-12-31T03:40:39-05:00"
+      },
       {
         "titulo": "CDT, Fondos de Inversión y ETF figuran entre las opciones para invertir el año entrante",
         "url": "https://www.larepublica.co/finanzas/cdt-fondos-de-inversion-y-etf-entre-las-alternativas-de-inversion-para-el-proximo-ano-4556179",
@@ -837,13 +844,6 @@
         "url": "https://www.larepublica.co/finanzas/bolsas-globales-retroceden-ante-dudas-sobre-la-rentabilidad-de-la-ia-4547372",
         "fecha_portada": "",
         "titulo_fuente": "Las bolsas globales retroceden ante dudas sobre la rentabilidad de la inteligencia artificial",
-        "capturado": "2026-12-15T22:15:40-05:00"
-      },
-      {
-        "titulo": "El oro aumenta mientras el petróleo hace que los operadores consideren un alza de tasas",
-        "url": "https://www.larepublica.co/finanzas/oro-sube-a-medida-que-el-petroleo-lleva-a-los-operadores-a-pensar-en-una-subida-de-tasas-4547106",
-        "fecha_portada": "",
-        "titulo_fuente": "Oro sube a medida que el petróleo lleva a los operadores a pensar en una subida de tasas",
         "capturado": "2026-12-15T22:15:40-05:00"
       }
     ]
