@@ -1,7 +1,7 @@
 {
   "fuente": "https://www.larepublica.co/",
-  "actualizado": "2026-12-30T16:29:24-05:00",
-  "nuevos_en_esta_corrida": 10,
+  "actualizado": "2026-12-30T20:49:16-05:00",
+  "nuevos_en_esta_corrida": 2,
   "etiquetas": {
     "Hacienda": [
       {
@@ -427,6 +427,20 @@
     ],
     "Bolsas": [
       {
+        "titulo": "CDT, Fondos de Inversión y ETF figuran entre las opciones para invertir el año entrante",
+        "url": "https://www.larepublica.co/finanzas/cdt-fondos-de-inversion-y-etf-entre-las-alternativas-de-inversion-para-el-proximo-ano-4556179",
+        "fecha_portada": "30/12/2026",
+        "titulo_fuente": "CDT, Fondos de Inversión y ETF, entre las alternativas de inversión para el próximo año",
+        "capturado": "2026-12-30T20:49:16-05:00"
+      },
+      {
+        "titulo": "Wall Street retrocede por tecnológicas y la expectativa de más aumentos de tasas de la FED",
+        "url": "https://www.larepublica.co/finanzas/wall-street-cae-por-tecnologicas-y-perspectivas-de-nuevas-alzas-de-tasas-de-la-fed-4556597",
+        "fecha_portada": "",
+        "titulo_fuente": "Wall Street cae por tecnológicas y perspectivas de nuevas alzas de tasas de la FED",
+        "capturado": "2026-12-30T20:49:16-05:00"
+      },
+      {
         "titulo": "El dólar finalizó $46,79 sobre la TRM en la última jornada cambiaria del año",
         "url": "https://www.larepublica.co/finanzas/precio-del-dolar-y-petroleo-hoy-30-de-diciembre-4556405",
         "fecha_portada": "",
@@ -831,20 +845,6 @@
         "fecha_portada": "",
         "titulo_fuente": "Oro sube a medida que el petróleo lleva a los operadores a pensar en una subida de tasas",
         "capturado": "2026-12-15T22:15:40-05:00"
-      },
-      {
-        "titulo": "De este modo ha fluctuado el precio de compra y venta del dólar en la primera mitad de diciembre",
-        "url": "https://www.larepublica.co/finanzas/asi-se-ha-movido-el-dolar-en-diciembre-entre-3-390-en-casas-de-cambio-y-3-530-en-trm-4546667",
-        "fecha_portada": "15/12/2026",
-        "titulo_fuente": "Así se ha movido el precio de compra y venta del dólar en la primera mitad de diciembre",
-        "capturado": "2026-12-15T22:15:40-05:00"
-      },
-      {
-        "titulo": "Un viaje por las principales ciudades europeas vale $2,2 millones menos que hace un año",
-        "url": "https://www.larepublica.co/finanzas/un-eurotrip-en-las-principales-ciudades-vale-hasta-2-2-millones-menos-que-hace-un-ano-4546907",
-        "fecha_portada": "",
-        "titulo_fuente": "Un eurotrip por las ciudades principales cuesta $2,2 millones menos que hace un año",
-        "capturado": "2026-12-15T02:47:46-05:00"
       }
     ]
   }
