@@ -1,9 +1,30 @@
 {
   "fuente": "https://www.larepublica.co/",
-  "actualizado": "2026-12-31T11:50:09-05:00",
-  "nuevos_en_esta_corrida": 5,
+  "actualizado": "2026-12-31T17:21:02-05:00",
+  "nuevos_en_esta_corrida": 6,
   "etiquetas": {
     "Hacienda": [
+      {
+        "titulo": "Gobierno oficializa Presupuesto de 2027 por $634,95 billones y desglosa el gasto de las entidades",
+        "url": "https://www.larepublica.co/economia/gobierno-liquida-presupuesto-de-2027-por-634-95-billones-y-detalla-gasto-de-las-entidades-4557161",
+        "fecha_portada": "31/12/2026",
+        "titulo_fuente": "Gobierno liquida Presupuesto de 2027 por $634,95 billones y detalla gasto de las entidades",
+        "capturado": "2026-12-31T17:21:02-05:00"
+      },
+      {
+        "titulo": "Bogotá captó $17,73 billones en tributos y sobrepasó en $930.000 millones la meta de 2026",
+        "url": "https://www.larepublica.co/economia/bogota-recaudo-17-73-billones-en-impuestos-y-supero-en-930-000-millones-meta-de-2026-4557091",
+        "fecha_portada": "",
+        "titulo_fuente": "Bogotá recaudó $17,73 billones en impuestos y superó en $930.000 millones meta de 2026",
+        "capturado": "2026-12-31T17:21:02-05:00"
+      },
+      {
+        "titulo": "Gobierno prevé destinar $2,97 billones a la modernización del Programa de Alimentación Escolar",
+        "url": "https://www.larepublica.co/economia/gobierno-proyecta-invertir-2-97-billones-en-modernizacion-del-programa-de-alimentacion-escolar-4557328",
+        "fecha_portada": "",
+        "titulo_fuente": "Gobierno proyecta invertir $2,97 billones en modernización del Programa de Alimentación Escolar",
+        "capturado": "2026-12-31T17:21:02-05:00"
+      },
       {
         "titulo": "En enero, Trump detuvo a Maduro y la Corte frenó la emergencia económica",
         "url": "https://www.larepublica.co/especiales/resumen-del-ano-2026/en-enero-maduro-fue-capturado-por-trump-y-la-corte-suspendio-emergencia-economica-4544337",
@@ -402,30 +423,30 @@
         "fecha_portada": "22/12/2026",
         "titulo_fuente": "Salarios desde $5 millones pagarán casi $700.000 en renta desde 2027",
         "capturado": "2026-12-23T12:38:59-05:00"
-      },
-      {
-        "titulo": "Dian dispone citas para pedir el reintegro del IVA en carros eléctricos e híbridos",
-        "url": "https://www.larepublica.co/economia/dian-habilita-turnos-para-solicitar-devolucion-del-iva-de-vehiculos-electricos-e-hibridos-4552255",
-        "fecha_portada": "",
-        "titulo_fuente": "Dian habilita turnos para solicitar devolución del IVA de vehículos eléctricos e híbridos",
-        "capturado": "2026-12-22T13:22:35-05:00"
-      },
-      {
-        "titulo": "El Consejo Directivo de Aliadas nombró a Ana Karina Quessep en la vicepresidencia",
-        "url": "https://www.larepublica.co/economia/consejo-directivo-de-aliadas-eligio-a-ana-karina-quessep-como-vicepresidente-4552302",
-        "fecha_portada": "",
-        "titulo_fuente": "Consejo Directivo de Aliadas eligió a Ana Karina Quessep como vicepresidente",
-        "capturado": "2026-12-22T13:22:35-05:00"
-      },
-      {
-        "titulo": "Promigas mantuvo nota de Moody's a pesar de la perspectiva negativa del Gobierno",
-        "url": "https://www.larepublica.co/empresas/promigas-conservo-el-grado-de-inversion-de-moody-s-pese-a-perspectiva-negativa-del-gobierno-4552205",
-        "fecha_portada": "",
-        "titulo_fuente": "Promigas conservó calificación de Moody's pese a perspectiva negativa del Gobierno",
-        "capturado": "2026-12-22T13:22:35-05:00"
       }
     ],
     "Bolsas": [
+      {
+        "titulo": "Dólar termina 2026 con baja de 7,73% después de un año influido por la geopolítica y la FED",
+        "url": "https://www.larepublica.co/finanzas/dolar-cierra-2026-con-caida-de-7-73-tras-un-ano-marcados-por-la-geopolitica-y-la-fed-4557167",
+        "fecha_portada": "31/12/2026",
+        "titulo_fuente": "Dólar cierra 2026 con caída de 7,73% tras un año marcados por la geopolítica y la FED",
+        "capturado": "2026-12-31T17:21:02-05:00"
+      },
+      {
+        "titulo": "Wall Street termina a la baja por cuarta jornada consecutiva en la última fecha del año",
+        "url": "https://www.larepublica.co/finanzas/wall-street-cierra-en-baja-por-cuarta-sesion-consecutiva-en-el-ultimo-dia-del-ano-4557313",
+        "fecha_portada": "",
+        "titulo_fuente": "Wall Street cierra en baja por cuarta sesión consecutiva en el último día del año",
+        "capturado": "2026-12-31T17:21:02-05:00"
+      },
+      {
+        "titulo": "Tasa de usura finalizó 2026 en 29,27%, pero comenzará 2027 con disminución de 87 puntos básicos",
+        "url": "https://www.larepublica.co/finanzas/tasa-de-usura-cerro-2026-en-29-27-pero-iniciara-2027-con-caida-de-87-puntos-basicos-4557225",
+        "fecha_portada": "",
+        "titulo_fuente": "Tasa de usura cerró 2026 en 29,27%, pero iniciará 2027 con caída de 87 puntos básicos",
+        "capturado": "2026-12-31T17:21:02-05:00"
+      },
       {
         "titulo": "Al finalizar 2026, Moody's dio el pronóstico más aproximado a la TRM del dólar",
         "url": "https://www.larepublica.co/finanzas/en-el-cierre-de-2026-moody-s-presento-la-proyeccion-mas-cercana-a-la-trm-del-dolar-4557080",
@@ -824,27 +845,6 @@
         "fecha_portada": "",
         "titulo_fuente": "El precio del dólar cotiza $25 por debajo de la TRM del día, a un valor promedio de $3.450",
         "capturado": "2026-12-17T10:34:23-05:00"
-      },
-      {
-        "titulo": "Oro aumenta mientras el alza del dólar se frena y la atención se enfoca en la FED",
-        "url": "https://www.larepublica.co/finanzas/oro-sube-mientras-repunte-del-dolar-se-estanca-y-la-atencion-se-centra-en-la-fed-4548895",
-        "fecha_portada": "",
-        "titulo_fuente": "Oro sube mientras repunte del dólar se estanca y la atención se centra en la FED",
-        "capturado": "2026-12-17T10:34:23-05:00"
-      },
-      {
-        "titulo": "Banco de Occidente y Corficolombiana encabezaron los títulos con mayor alza del día",
-        "url": "https://www.larepublica.co/finanzas/banco-de-occidente-y-corficolombiana-lideraron-acciones-mas-valorizadas-de-la-jornada-4548575",
-        "fecha_portada": "",
-        "titulo_fuente": "Banco de Occidente y Corficolombiana lideraron acciones más valorizadas de la jornada",
-        "capturado": "2026-12-16T21:35:23-05:00"
-      },
-      {
-        "titulo": "El valor del dólar finalizó $28,29 abajo de la TRM del día, con un precio promedio de $3.476",
-        "url": "https://www.larepublica.co/finanzas/precios-del-dolar-y-del-petroleo-hoy-16-de-diciembre-de-2026-4548042",
-        "fecha_portada": "",
-        "titulo_fuente": "Precio del dólar cerró $28,29 por debajo de la TRM del día, a un valor promedio de $3.476",
-        "capturado": "2026-12-16T17:25:06-05:00"
       }
     ]
   }
