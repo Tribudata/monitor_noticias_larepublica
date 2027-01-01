@@ -1,9 +1,23 @@
 {
   "fuente": "https://www.larepublica.co/",
-  "actualizado": "2027-01-01T05:27:17-05:00",
-  "nuevos_en_esta_corrida": 3,
+  "actualizado": "2027-01-01T13:22:22-05:00",
+  "nuevos_en_esta_corrida": 2,
   "etiquetas": {
     "Hacienda": [
+      {
+        "titulo": "Sepa cuáles son los ocho cisnes negros de Saxo Bank para la economía en este nuevo año",
+        "url": "https://www.larepublica.co/globoeconomia/los-ocho-cisnes-negros-de-saxo-bank-sobre-la-economia-para-el-proximo-ano-4538509",
+        "fecha_portada": "",
+        "titulo_fuente": "Conozca cuáles son los ocho cisnes negros de Saxo Bank sobre la economía para este nuevo año",
+        "capturado": "2027-01-01T13:22:22-05:00"
+      },
+      {
+        "titulo": "Colpensiones obtendrá billonaria transferencia para las mesadas de quienes provienen de las AFP",
+        "url": "https://www.larepublica.co/economia/colpensiones-recibira-billonaria-tranferencia-para-mesadas-de-quienes-vienen-de-las-afp-4557635",
+        "fecha_portada": "",
+        "titulo_fuente": "Colpensiones recibirá billonaria tranferencia para mesadas de quienes vienen de las AFP",
+        "capturado": "2027-01-01T13:22:22-05:00"
+      },
       {
         "titulo": "Expertos pronostican menor avance económico, inflación de 5,2% e intereses elevados para 2027",
         "url": "https://www.larepublica.co/economia/analistas-preven-menor-crecimiento-economico-inflacion-de-5-2-y-tasas-altas-para-2027-4557270",
@@ -408,20 +422,6 @@
         "url": "https://www.larepublica.co/economia/gobierno-aprobo-103-proyectos-de-paz-por-702-598-millones-en-nueve-subregiones-pdet-4553386",
         "fecha_portada": "",
         "titulo_fuente": "Gobierno aprobó 103 proyectos de paz por $702.598 millones en nueve subregiones Pdet",
-        "capturado": "2026-12-23T12:38:59-05:00"
-      },
-      {
-        "titulo": "El 31 de diciembre Bogotá suspenderá el pico y placa a vehículos particulares",
-        "url": "https://www.larepublica.co/economia/bogota-levantara-el-pico-y-placa-para-los-vehiculos-particulares-el-31-de-diciembre-4553246",
-        "fecha_portada": "23/12/2026",
-        "titulo_fuente": "Bogotá levantará el pico y placa para los vehículos particulares el 31 de diciembre",
-        "capturado": "2026-12-23T12:38:59-05:00"
-      },
-      {
-        "titulo": "Ecopetrol recortaría 30% de su personal de vigilancia afectando cerca de 900 trabajadores",
-        "url": "https://www.larepublica.co/economia/ecopetrol-reduciria-30-el-personal-de-vigilancia-recorte-afectaria-a-cerca-de-900-trabajadores-4553252",
-        "fecha_portada": "",
-        "titulo_fuente": "Ecopetrol reduciría 30% el personal de vigilancia afectando cerca de 900 trabajadores",
         "capturado": "2026-12-23T12:38:59-05:00"
       }
     ],
