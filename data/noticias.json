@@ -1,9 +1,30 @@
 {
   "fuente": "https://www.larepublica.co/",
-  "actualizado": "2026-12-31T21:56:13-05:00",
-  "nuevos_en_esta_corrida": 0,
+  "actualizado": "2027-01-01T05:27:17-05:00",
+  "nuevos_en_esta_corrida": 3,
   "etiquetas": {
     "Hacienda": [
+      {
+        "titulo": "Expertos pronostican menor avance económico, inflación de 5,2% e intereses elevados para 2027",
+        "url": "https://www.larepublica.co/economia/analistas-preven-menor-crecimiento-economico-inflacion-de-5-2-y-tasas-altas-para-2027-4557270",
+        "fecha_portada": "01/01/2027",
+        "titulo_fuente": "Analistas prevén menor crecimiento económico, 5,2% de inflación y tasas altas para este 2027",
+        "capturado": "2027-01-01T05:27:17-05:00"
+      },
+      {
+        "titulo": "Elon Musk lideró el listado de utilidades de Bloomberg de multimillonarios durante todo el 2026",
+        "url": "https://www.larepublica.co/globoeconomia/elon-musk-lidero-las-ganancias-de-los-multimillonarios-de-bloomberg-en-2026-4557421",
+        "fecha_portada": "",
+        "titulo_fuente": "Elon Musk encabezó la lista de ganancias de Bloomberg en todo el 2026 de los multimillonarios",
+        "capturado": "2027-01-01T05:27:17-05:00"
+      },
+      {
+        "titulo": "Andi apoyó el incremento del 12,1% en la UPC para 2027 ante los desafíos del sistema",
+        "url": "https://www.larepublica.co/economia/andi-respaldo-el-aumento-de-12-1-de-la-upc-para-2027-4557216",
+        "fecha_portada": "31/12/2026",
+        "titulo_fuente": "Andi respaldó el aumento de 12,1% de la UPC para 2027, en medio de los retos del sistema",
+        "capturado": "2027-01-01T05:27:17-05:00"
+      },
       {
         "titulo": "Gobierno oficializa Presupuesto de 2027 por $634,95 billones y desglosa el gasto de las entidades",
         "url": "https://www.larepublica.co/economia/gobierno-liquida-presupuesto-de-2027-por-634-95-billones-y-detalla-gasto-de-las-entidades-4557161",
@@ -401,27 +422,6 @@
         "url": "https://www.larepublica.co/economia/ecopetrol-reduciria-30-el-personal-de-vigilancia-recorte-afectaria-a-cerca-de-900-trabajadores-4553252",
         "fecha_portada": "",
         "titulo_fuente": "Ecopetrol reduciría 30% el personal de vigilancia afectando cerca de 900 trabajadores",
-        "capturado": "2026-12-23T12:38:59-05:00"
-      },
-      {
-        "titulo": "La nueva tributaria brindaría una mejora fiscal equivalente a 2% del PIB para 2027",
-        "url": "https://www.larepublica.co/economia/la-nueva-tributaria-generaria-una-mejora-fiscal-equivalente-a-2-del-pib-en-2027-segun-bancolombia-y-grupo-cibest-4552461",
-        "fecha_portada": "23/12/2026",
-        "titulo_fuente": "La nueva tributaria generaría una mejora fiscal equivalente a 2% del PIB para 2027",
-        "capturado": "2026-12-23T12:38:59-05:00"
-      },
-      {
-        "titulo": "Aerocivil prevé inversiones por $1 billón para modernizar los sistemas de navegación",
-        "url": "https://www.larepublica.co/economia/aerocivil-proyecta-inversiones-por-1-billon-para-modernizar-los-sistemas-de-navegacion-4553331",
-        "fecha_portada": "",
-        "titulo_fuente": "Aerocivil proyecta inversiones por $1 billón para modernizar los sistemas de navegación",
-        "capturado": "2026-12-23T12:38:59-05:00"
-      },
-      {
-        "titulo": "Sueldos desde $5 millones tributarán casi $700.000 en renta a partir de 2027",
-        "url": "https://www.larepublica.co/especiales/la-cascada-tributaria/salarios-desde-5-millones-al-mes-pagaran-casi-700-000-en-impuesto-de-renta-desde-2027-con-la-nueva-tributaria-4551222",
-        "fecha_portada": "22/12/2026",
-        "titulo_fuente": "Salarios desde $5 millones pagarán casi $700.000 en renta desde 2027",
         "capturado": "2026-12-23T12:38:59-05:00"
       }
     ],
