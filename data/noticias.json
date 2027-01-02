@@ -1,9 +1,16 @@
 {
   "fuente": "https://www.larepublica.co/",
-  "actualizado": "2027-01-02T05:55:25-05:00",
-  "nuevos_en_esta_corrida": 0,
+  "actualizado": "2027-01-02T12:10:43-05:00",
+  "nuevos_en_esta_corrida": 1,
   "etiquetas": {
     "Hacienda": [
+      {
+        "titulo": "Irán contesta con contraataques mientras Trump asegura que continuará la guerra",
+        "url": "https://www.larepublica.co/globoeconomia/iran-lanza-contraataques-mientras-trump-promete-seguir-adelante-con-la-guerra-4557766",
+        "fecha_portada": "",
+        "titulo_fuente": "Irán responde con contraataques mientras Trump promete seguir adelante con la guerra",
+        "capturado": "2027-01-02T12:10:43-05:00"
+      },
       {
         "titulo": "Sepa cuáles son los ocho cisnes negros de Saxo Bank para la economía en este nuevo año",
         "url": "https://www.larepublica.co/globoeconomia/los-ocho-cisnes-negros-de-saxo-bank-sobre-la-economia-para-el-proximo-ano-4538509",
@@ -415,13 +422,6 @@
         "url": "https://www.larepublica.co/especiales/la-gran-encuesta-empresarial-xxxi/asi-les-fue-a-altos-funcionarios-del-gobierno-de-la-espriella-en-la-primera-encuesta-empresarial-del-diario-la-republica-4552620",
         "fecha_portada": "",
         "titulo_fuente": "Así les fue a altos funcionarios en la Gran Encuesta Empresarial",
-        "capturado": "2026-12-23T12:38:59-05:00"
-      },
-      {
-        "titulo": "Gobierno avaló 103 proyectos de paz por $702.598 millones en nueve subregiones Pdet",
-        "url": "https://www.larepublica.co/economia/gobierno-aprobo-103-proyectos-de-paz-por-702-598-millones-en-nueve-subregiones-pdet-4553386",
-        "fecha_portada": "",
-        "titulo_fuente": "Gobierno aprobó 103 proyectos de paz por $702.598 millones en nueve subregiones Pdet",
         "capturado": "2026-12-23T12:38:59-05:00"
       }
     ],
